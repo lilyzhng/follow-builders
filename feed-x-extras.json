@@ -1,67 +1,7 @@
 {
-  "generatedAt": "2026-11-21T08:13:44.297Z",
+  "generatedAt": "2026-11-22T07:57:01.644Z",
   "lookbackHours": 24,
   "x": [
-    {
-      "source": "x",
-      "name": "Nous Research",
-      "handle": "NousResearch",
-      "bio": "A bunch of nerds making progress\n\nhttps://t.co/vrD0aDIGDQ",
-      "tweets": [
-        {
-          "id": "2123882452410106125",
-          "text": "8th place: Promise Keeper, by @smohiths\nhttps://t.co/VkjCBEjvFI",
-          "createdAt": "2026-11-20T20:53:31.000Z",
-          "url": "https://x.com/NousResearch/status/2123882452410106125",
-          "likes": 48,
-          "retweets": 1,
-          "replies": 3,
-          "isQuote": true,
-          "quotedTweetId": "2119775264297378208"
-        },
-        {
-          "id": "2123882450413924579",
-          "text": "7th place: safe-swap, by @olaph_lol\nhttps://t.co/pvByP3luF2",
-          "createdAt": "2026-11-20T20:53:30.000Z",
-          "url": "https://x.com/NousResearch/status/2123882450413924579",
-          "likes": 39,
-          "retweets": 1,
-          "replies": 2,
-          "isQuote": true,
-          "quotedTweetId": "2119039617697730791"
-        }
-      ]
-    },
-    {
-      "source": "x",
-      "name": "Thinking Machines",
-      "handle": "thinkymachines",
-      "bio": "Thinking, beeping, and booping.\n@tinkerapi",
-      "tweets": [
-        {
-          "id": "2123871647371501591",
-          "text": "Inkling 2 Mini runs on Macs with 32GB of RAM through @ollama, and on NVIDIA's DGX Spark. It's on Tinker for inference and fine-tuning, and in the Tinker Playground.",
-          "createdAt": "2026-11-20T20:10:35.000Z",
-          "url": "https://x.com/thinkymachines/status/2123871647371501591",
-          "likes": 690,
-          "retweets": 15,
-          "replies": 10,
-          "isQuote": false,
-          "quotedTweetId": null
-        },
-        {
-          "id": "2123871646176166358",
-          "text": "We found that no-CoT capability rises with more passes. At this scale, the chain of thought gets shorter but stays legible; we saw no meaningful drop in monitorability.\n\nWe’re also releasing a variable-loop research model so others can run their own experiments.",
-          "createdAt": "2026-11-20T20:10:34.000Z",
-          "url": "https://x.com/thinkymachines/status/2123871646176166358",
-          "likes": 592,
-          "retweets": 5,
-          "replies": 2,
-          "isQuote": false,
-          "quotedTweetId": null
-        }
-      ]
-    },
     {
       "source": "x",
       "name": "Deedy Das",
@@ -69,76 +9,115 @@
       "bio": "Partner at @MenloVentures. Investor: Anthropic, OpenRouter, Modal, Wispr, Pangram, Greptile, Inception, Goodfire.\n\nprior: Glean, Google Search. Cornell CS.",
       "tweets": [
         {
-          "id": "2123797568589275319",
-          "text": "Link: https://t.co/zWP1Sja13l",
-          "createdAt": "2026-11-20T15:16:13.000Z",
-          "url": "https://x.com/deedydas/status/2123797568589275319",
-          "likes": 59,
-          "retweets": 7,
+          "id": "2124330373891182768",
+          "text": "6.2 Astra came close but couldn’t quite get the final answer. Kept searching the internet even when asked not to.\n\nGemini Neon could not crop to even decipher the puzzle",
+          "createdAt": "2026-11-22T02:33:23.000Z",
+          "url": "https://x.com/deedydas/status/2124330373891182768",
+          "likes": 9,
+          "retweets": 0,
           "replies": 2,
           "isQuote": false,
           "quotedTweetId": null
         },
         {
-          "id": "2123797546741232063",
-          "text": "Holy shit. Levent Alpöge from Anthropic just claimed Claude has resolved the General Reimann Hypothesis!!!\n\nProof is 250,000+ pages long. Lean is released.\n\nGRH is the 2nd of 6 Millenium prizes solved by AI, after Navier-Stokes. This may be the biggest AI math result of all time. https://t.co/SqENWU7rU7",
-          "createdAt": "2026-11-20T15:16:08.000Z",
-          "url": "https://x.com/deedydas/status/2123797546741232063",
-          "likes": 4090,
-          "retweets": 352,
-          "replies": 199,
+          "id": "2124329273519649012",
+          "text": "Here is the rough step by step solution.\n\nIt was absolutely incredible seeing AI solve a puzzle with no solution on the internet where the game show answer hasn’t even been revealed yet!\n\nThe last panel isn’t technically solved because in the show it involves rearranging dominoes with clues on the underside of it to decipher the meaning (and it still got incredibly far). But it isn’t relevant to finishing.",
+          "createdAt": "2026-11-22T02:29:01.000Z",
+          "url": "https://x.com/deedydas/status/2124329273519649012",
+          "likes": 10,
+          "retweets": 0,
+          "replies": 2,
           "isQuote": false,
           "quotedTweetId": null,
           "media": [
             {
               "type": "photo",
-              "url": "https://pbs.twimg.com/media/HXk-j2abQAAUSWR.jpg"
+              "url": "https://pbs.twimg.com/media/HXsiNv-bYAAkdbA.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HXsiNwCaQAANZh_.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HXsiNv-bIAALpsc.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HXsiNwDboAApfnC.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HXsiNwDaAAAJeC-.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HXsiNwDaEAADoYB.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HXsiNwGa0AEXmY_.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HXsiNwAa8AAnxy5.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HXsiNwCbEAAAR_S.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HXsiNwDbUAAZXi8.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HXsiNwObEAAib-r.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HXsiNwAbMAABtSB.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HXsiNwBbIAA0_uo.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HXsiNwFa4AAwMyC.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HXsiNwEaAAABod9.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HXsiNwEasAAXR_x.jpg"
             }
           ]
-        }
-      ]
-    },
-    {
-      "source": "x",
-      "name": "Junyang Lin",
-      "handle": "JustinLin610",
-      "bio": "building p7k @pragmatik_labs | ❤️ 🍵 ☕️",
-      "tweets": [
+        },
         {
-          "id": "2123967373250298028",
-          "text": "robo osworld! cong! https://t.co/LwRjNosI1R",
-          "createdAt": "2026-11-21T02:30:57.000Z",
-          "url": "https://x.com/JustinLin610/status/2123967373250298028",
-          "likes": 46,
-          "retweets": 3,
-          "replies": 2,
-          "isQuote": true,
-          "quotedTweetId": "2123881231465222655"
-        }
-      ]
-    },
-    {
-      "source": "x",
-      "name": "Lance Martin",
-      "handle": "RLanceMartin",
-      "bio": "MTS @anthropicai",
-      "tweets": [
-        {
-          "id": "2123823660641493223",
-          "text": "https://t.co/vVgMQl3AL4",
-          "createdAt": "2026-11-20T16:59:54.000Z",
-          "url": "https://x.com/RLanceMartin/status/2123823660641493223",
-          "likes": 1,
-          "retweets": 0,
-          "replies": 0,
+          "id": "2124329265688989779",
+          "text": "This crazy hieroglyphics puzzle was “The Exile game” on Korean puzzle show Devil’s Plan S3, one of the highest IQ shows ever.\n\nThe answer still hasn’t been found in the show despite 4+ people trying for 3+ days!\n\nFable 5.2 one-shotted the answer. \n\nHere it is [spoiler]: https://t.co/Q6z90Wcees",
+          "createdAt": "2026-11-22T02:28:59.000Z",
+          "url": "https://x.com/deedydas/status/2124329265688989779",
+          "likes": 88,
+          "retweets": 6,
+          "replies": 15,
           "isQuote": false,
-          "quotedTweetId": null
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HXsiNV5bQAA43xk.jpg"
+            }
+          ]
         }
       ]
     }
   ],
   "stats": {
-    "xBuilders": 5,
-    "totalTweets": 8
+    "xBuilders": 1,
+    "totalTweets": 3
   }
 }
