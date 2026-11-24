@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T08:56:44.441Z",
+  "generatedAt": "2026-11-24T10:51:01.490Z",
   "lookbackHours": 24,
   "x": [
     {
@@ -9,15 +9,21 @@
       "bio": "Partner at @MenloVentures. Investor: Anthropic, OpenRouter, Modal, Wispr, Pangram, Greptile, Inception, Goodfire.\n\nprior: Glean, Google Search. Cornell CS.",
       "tweets": [
         {
-          "id": "2124655797879894316",
-          "text": "The rate of change of technology is so quick these days that being on X very quickly compounds to a huge amount of alpha. \n\nTalking to people who aren’t feels like stepping in a time machine into the distant past.\n\nX is truly the town square for discussing technological progress.",
-          "createdAt": "2026-11-23T00:06:31.000Z",
-          "url": "https://x.com/deedydas/status/2124655797879894316",
-          "likes": 4604,
-          "retweets": 382,
-          "replies": 275,
+          "id": "2124922311136735379",
+          "text": "King Jensen’s return to Nvidia is the single biggest change to market cap from a news event for any company in all of history:\n\n+$1T https://t.co/ABKwrJjvTr",
+          "createdAt": "2026-11-23T17:45:32.000Z",
+          "url": "https://x.com/deedydas/status/2124922311136735379",
+          "likes": 1035,
+          "retweets": 78,
+          "replies": 30,
           "isQuote": false,
-          "quotedTweetId": null
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HX09lMoacAAMy0E.jpg"
+            }
+          ]
         }
       ]
     },
@@ -28,32 +34,21 @@
       "bio": "building p7k @pragmatik_labs | ❤️ 🍵 ☕️",
       "tweets": [
         {
-          "id": "2124766317458923840",
-          "text": "to pretrain or not to pretrain, this is often how people separate research teams, which is super funny https://t.co/XZFQie6T6z",
-          "createdAt": "2026-11-23T07:25:40.000Z",
-          "url": "https://x.com/JustinLin610/status/2124766317458923840",
-          "likes": 45,
-          "retweets": 0,
-          "replies": 2,
-          "isQuote": true,
-          "quotedTweetId": "2124588982117781808"
-        },
-        {
-          "id": "2124763213095113213",
-          "text": "i do support the idea of viewing things from an end to end perspective, and in p7k we have been spending a lot of time building a monorepo to make all training, inference, rl & eval & rollout, even harness & product and infra (k8s, network, sandboxes, etc), live together to enable more possible codesign and smoothen dev experience and collab",
-          "createdAt": "2026-11-23T07:13:20.000Z",
-          "url": "https://x.com/JustinLin610/status/2124763213095113213",
-          "likes": 76,
-          "retweets": 4,
-          "replies": 9,
-          "isQuote": true,
-          "quotedTweetId": "2124615770349121953"
+          "id": "2124866776827924498",
+          "text": "he's back!",
+          "createdAt": "2026-11-23T14:04:52.000Z",
+          "url": "https://x.com/JustinLin610/status/2124866776827924498",
+          "likes": 480,
+          "retweets": 9,
+          "replies": 8,
+          "isQuote": false,
+          "quotedTweetId": null
         }
       ]
     }
   ],
   "stats": {
     "xBuilders": 2,
-    "totalTweets": 3
+    "totalTweets": 2
   }
 }
