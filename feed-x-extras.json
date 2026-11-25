@@ -1,27 +1,44 @@
 {
-  "generatedAt": "2026-11-24T10:51:01.490Z",
+  "generatedAt": "2026-11-25T09:46:11.210Z",
   "lookbackHours": 24,
   "x": [
     {
       "source": "x",
-      "name": "Deedy Das",
-      "handle": "deedydas",
-      "bio": "Partner at @MenloVentures. Investor: Anthropic, OpenRouter, Modal, Wispr, Pangram, Greptile, Inception, Goodfire.\n\nprior: Glean, Google Search. Cornell CS.",
+      "name": "Cognition (Devin)",
+      "handle": "cognition",
+      "bio": "Makers of Devin, the first AI software engineer. We are an applied AI lab building end-to-end software agents. Join us: https://t.co/4Ss9hvpjRG",
       "tweets": [
         {
-          "id": "2124922311136735379",
-          "text": "King Jensen’s return to Nvidia is the single biggest change to market cap from a news event for any company in all of history:\n\n+$1T https://t.co/ABKwrJjvTr",
-          "createdAt": "2026-11-23T17:45:32.000Z",
-          "url": "https://x.com/deedydas/status/2124922311136735379",
-          "likes": 1035,
-          "retweets": 78,
-          "replies": 30,
+          "id": "2125305351985934345",
+          "text": "We are also introducing our first model specialized for cybersecurity: SWE-2.1 Cyber.\n\nSWE-2.1 ships with safeguards that target a narrow set of high-harm activities, calibrated to leave most legitimate work, including cyber defense, unaffected. But some advanced defensive work needs capabilities those safeguards restrict.\n\nSWE-2.1 Cyber has more permissive safeguards, and is available for customers in Devin Security.",
+          "createdAt": "2026-11-24T19:07:36.000Z",
+          "url": "https://x.com/cognition/status/2125305351985934345",
+          "likes": 199,
+          "retweets": 7,
+          "replies": 9,
           "isQuote": false,
           "quotedTweetId": null,
           "media": [
             {
               "type": "photo",
-              "url": "https://pbs.twimg.com/media/HX09lMoacAAMy0E.jpg"
+              "url": "https://pbs.twimg.com/media/HX6V-gIXsAIx1ft.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2125305349414523061",
+          "text": "Introducing SWE-2.1, our latest coding model.\n\nLike its predecessor, SWE-2.1 is trained with pure reinforcement learning on Kimi K3. It delivers large gains over SWE-2 across a wide range of benchmarks.\n\nSWE-2.1 is free for all Devin Pro, Max, and Teams for the next two weeks.",
+          "createdAt": "2026-11-24T19:07:36.000Z",
+          "url": "https://x.com/cognition/status/2125305349414523061",
+          "likes": 2807,
+          "retweets": 246,
+          "replies": 197,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HX6Zir5XYAAdQlK.jpg"
             }
           ]
         }
@@ -29,26 +46,132 @@
     },
     {
       "source": "x",
-      "name": "Junyang Lin",
-      "handle": "JustinLin610",
-      "bio": "building p7k @pragmatik_labs | ❤️ 🍵 ☕️",
+      "name": "Modal",
+      "handle": "modal",
+      "bio": "Building blocks for production AI",
       "tweets": [
         {
-          "id": "2124866776827924498",
-          "text": "he's back!",
-          "createdAt": "2026-11-23T14:04:52.000Z",
-          "url": "https://x.com/JustinLin610/status/2124866776827924498",
-          "likes": 480,
-          "retweets": 9,
-          "replies": 8,
+          "id": "2125316296967627129",
+          "text": "We're heading to NeurIPS 2026! Visit us at our booth in either Sydney or Paris, or find us at one of our events throughout the week. More info below. https://t.co/Bdp4x5yUnY",
+          "createdAt": "2026-11-24T19:51:06.000Z",
+          "url": "https://x.com/modal/status/2125316296967627129",
+          "likes": 70,
+          "retweets": 5,
+          "replies": 3,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HX6fsbMW8AAHEOX.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Deedy Das",
+      "handle": "deedydas",
+      "bio": "Partner at @MenloVentures. Investor: Anthropic, OpenRouter, Modal, Wispr, Pangram, Greptile, Inception, Goodfire.\n\nprior: Glean, Google Search. Cornell CS.",
+      "tweets": [
+        {
+          "id": "2125445773152465222",
+          "text": "Link: https://t.co/kXOu3ZBacE\nProofAtlas rankings: https://t.co/us0oP8bPnO",
+          "createdAt": "2026-11-25T04:25:35.000Z",
+          "url": "https://x.com/deedydas/status/2125445773152465222",
+          "likes": 18,
+          "retweets": 1,
+          "replies": 1,
           "isQuote": false,
           "quotedTweetId": null
+        },
+        {
+          "id": "2125445769629204816",
+          "text": "OpenAI just dropped a 111-page proof of a 57-year old math problem: the matrix multiplication exponent (ω) is exactly 9/4.\n\nThis problem ranks #31 on ProofAtlas’ top 500 open problems in math and is arguably 2nd only to P = NP in algorithms. \n\nThe problem:\nHow many steps does it take to multiply two n×n matrices? The schoolbook method takes n^3. The true cost is n^ω. What is ω?\n\nThe history:\n- 1969: Strassen beats 3 for the first time: 2.807\n- 1981: Schönhage, 2.522\n- 1990: Coppersmith-Winograd, 2.376\n- 1990 to Aug 2026: 36 years to shave off 0.005, 2.3712\n- Nov 2026: OpenAI proves the upper and lower bound is 2.25\n\nWild to see things we were taught in university be changed right before our very eyes.",
+          "createdAt": "2026-11-25T04:25:35.000Z",
+          "url": "https://x.com/deedydas/status/2125445769629204816",
+          "likes": 2716,
+          "retweets": 248,
+          "replies": 100,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HX8ZqacawAA6Ubt.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2125435584596635705",
+          "text": "Total Goodfire victory.\n\nGoodfire's Nick Cammarata a month ago showed 90% of neuron poles have one main job.\n Anthropic today agrees, saying ~1% or fewer mix unrelated concepts, across 3.4M neurons.\n\nSuperposition explains less than we thought. https://t.co/o6SfamUCM2",
+          "createdAt": "2026-11-25T03:45:06.000Z",
+          "url": "https://x.com/deedydas/status/2125435584596635705",
+          "likes": 362,
+          "retweets": 15,
+          "replies": 21,
+          "isQuote": true,
+          "quotedTweetId": "2125365268381929637"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Felix Rieseberg (Claude Cowork)",
+      "handle": "felixrieseberg",
+      "bio": "I build things @AnthropicAI, Co-Maintainer https://t.co/g4potti8nq",
+      "tweets": [
+        {
+          "id": "2125341947179290938",
+          "text": "If you want to get started with our little apps feature, may I suggest building a desktop pet? It only takes a few minutes.\n\n\"Build me a desktop pet as an artifact app. Make it a cat/dog/bunny/enterprise-ready CRM\"\n\nhttps://t.co/B3kenvAZsC https://t.co/NAyi2mQZV9",
+          "createdAt": "2026-11-24T21:33:01.000Z",
+          "url": "https://x.com/felixrieseberg/status/2125341947179290938",
+          "likes": 265,
+          "retweets": 13,
+          "replies": 31,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2125341529061609472/img/idivUAr0gF-GaeSG.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2125310113078812902",
+          "text": "I've been using it to build my own versions of terminals, file managers, video editors, comms tools, and even little desktop pets.\n\nThese apps can do native things, like adding menu bar items, creating transparent windows, or sending notifications.\n\nUpdate to the latest version of Claude for macOS & Windows to try it out.",
+          "createdAt": "2026-11-24T19:26:31.000Z",
+          "url": "https://x.com/felixrieseberg/status/2125310113078812902",
+          "likes": 90,
+          "retweets": 1,
+          "replies": 7,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2125310111149416682",
+          "text": "Big news: You can now build and share Mac &amp; Windows apps with Claude. No coding skills needed!\n\nThese apps can use OS APIs, connectors, and Claude. If you got ideas, you can now make Claude-powered apps! \n\nI made some fun demos: https://t.co/aKzHuVxYZ3 https://t.co/0BuddittfE",
+          "createdAt": "2026-11-24T19:26:31.000Z",
+          "url": "https://x.com/felixrieseberg/status/2125310111149416682",
+          "likes": 1673,
+          "retweets": 109,
+          "replies": 115,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2125301935746289664/img/hpzl2LpDgdTy3D8Z.jpg"
+            }
+          ]
         }
       ]
     }
   ],
   "stats": {
-    "xBuilders": 2,
-    "totalTweets": 2
+    "xBuilders": 4,
+    "totalTweets": 9
   }
 }
