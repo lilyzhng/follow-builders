@@ -1,34 +1,51 @@
 {
-  "generatedAt": "2026-11-26T09:25:54.195Z",
+  "generatedAt": "2026-11-27T09:37:35.856Z",
   "lookbackHours": 24,
   "x": [
     {
       "source": "x",
-      "name": "Thinking Machines",
-      "handle": "thinkymachines",
-      "bio": "Thinking, beeping, and booping.\n@tinkerapi",
+      "name": "Deedy Das",
+      "handle": "deedydas",
+      "bio": "Partner at @MenloVentures. Investor: Anthropic, OpenRouter, Modal, Wispr, Pangram, Greptile, Inception, Goodfire.\n\nprior: Glean, Google Search. Cornell CS.",
       "tweets": [
         {
-          "id": "2125691649888334056",
-          "text": "@exolabs has been pushing Inkling 2 Mini's inference speed on Apple silicon. That acceleration makes on-device engineering work practical: our model built a complete weather app on an M5 Ultra in under 8 minutes!\nhttps://t.co/zOp6FVmzyu",
-          "createdAt": "2026-11-25T20:42:37.000Z",
-          "url": "https://x.com/thinkymachines/status/2125691649888334056",
-          "likes": 71,
-          "retweets": 6,
-          "replies": 3,
-          "isQuote": true,
-          "quotedTweetId": "2123953913342935486"
+          "id": "2126182313864335369",
+          "text": "Diljit Dosanjh is this close to pivoting into AI. https://t.co/pGJwsMGSAI",
+          "createdAt": "2026-11-27T05:12:20.000Z",
+          "url": "https://x.com/deedydas/status/2126182313864335369",
+          "likes": 1225,
+          "retweets": 36,
+          "replies": 43,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYG3jCSakAAcOtc.jpg"
+            }
+          ]
         },
         {
-          "id": "2125691648256713203",
-          "text": "The @ollama team made it easy to run Inkling 2 Mini on your laptop, with day-0 support for Macs. Just let ollama run inkling-2-mini and plug it into your favorite harness.\nhttps://t.co/CaVd4rssJq",
-          "createdAt": "2026-11-25T20:42:37.000Z",
-          "url": "https://x.com/thinkymachines/status/2125691648256713203",
-          "likes": 93,
-          "retweets": 6,
+          "id": "2126156830502191612",
+          "text": "btw, for those who are chess engine nerds, Chaturanga has\n - no polyglot opening book\n - no pondering (thinking while opponent is working)\n - syzygy endgame tablebases\n\nvery purist still",
+          "createdAt": "2026-11-27T03:31:05.000Z",
+          "url": "https://x.com/deedydas/status/2126156830502191612",
+          "likes": 12,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2126141181751070732",
+          "text": "I do believe that if I 10x’d the dollars I put into this I could beat Stockfish, but maybe that is naive",
+          "createdAt": "2026-11-27T02:28:54.000Z",
+          "url": "https://x.com/deedydas/status/2126141181751070732",
+          "likes": 8,
+          "retweets": 0,
           "replies": 4,
-          "isQuote": true,
-          "quotedTweetId": "2123889582303281557"
+          "isQuote": false,
+          "quotedTweetId": null
         }
       ]
     },
@@ -39,90 +56,44 @@
       "bio": "building p7k @pragmatik_labs | ❤️ 🍵 ☕️",
       "tweets": [
         {
-          "id": "2125846900637413852",
-          "text": "human in the loop: find a new problem and figure out a new idea -&gt; try to make it happen (at least prototype) -&gt; learn the first principle -&gt; hand it off to your mates/agents",
-          "createdAt": "2026-11-26T06:59:32.000Z",
-          "url": "https://x.com/JustinLin610/status/2125846900637413852",
-          "likes": 128,
-          "retweets": 5,
-          "replies": 10,
+          "id": "2126174979792531879",
+          "text": "😌 https://t.co/WpiKVJIGKu",
+          "createdAt": "2026-11-27T04:43:12.000Z",
+          "url": "https://x.com/JustinLin610/status/2126174979792531879",
+          "likes": 39,
+          "retweets": 2,
+          "replies": 2,
           "isQuote": false,
-          "quotedTweetId": null
-        },
-        {
-          "id": "2125801918211764568",
-          "text": "what??? https://t.co/83DJFDHvJ7",
-          "createdAt": "2026-11-26T04:00:47.000Z",
-          "url": "https://x.com/JustinLin610/status/2125801918211764568",
-          "likes": 116,
-          "retweets": 0,
-          "replies": 7,
-          "isQuote": true,
-          "quotedTweetId": "2125627317263466739"
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYGw36qaEAAJskU.jpg"
+            }
+          ]
         }
       ]
     },
     {
       "source": "x",
-      "name": "Lance Martin",
-      "handle": "RLanceMartin",
-      "bio": "MTS @anthropicai",
+      "name": "Felix Rieseberg (Claude Cowork)",
+      "handle": "felixrieseberg",
+      "bio": "I build things @AnthropicAI, Co-Maintainer https://t.co/g4potti8nq",
       "tweets": [
         {
-          "id": "2125695414569730551",
-          "text": "related post on memory:\n\nhttps://t.co/yQpHVjYHuy\n\nand FLT:\n\nhttps://t.co/IIsNzYJBeQ",
-          "createdAt": "2026-11-25T20:57:35.000Z",
-          "url": "https://x.com/RLanceMartin/status/2125695414569730551",
-          "likes": 9,
-          "retweets": 0,
-          "replies": 0,
+          "id": "2126008112033534392",
+          "text": "One my favorite ways to use AI is to ask kids what kind of game they'd like to see. They can just dictate their ideas straight into Claude.\n\nToday, we made a little leaf blower game. It's most fun as an app but you can play it in your browser, too.\n\nhttps://t.co/9H7gYnbgQx https://t.co/oSQ3dfzrfv",
+          "createdAt": "2026-11-26T17:40:07.000Z",
+          "url": "https://x.com/felixrieseberg/status/2126008112033534392",
+          "likes": 152,
+          "retweets": 4,
+          "replies": 27,
           "isQuote": false,
-          "quotedTweetId": null
-        },
-        {
-          "id": "2125695412321538242",
-          "text": "my talk from @aiDotEngineer is now up :)\n\ni talk about scaling 1,000 Fable 5.2 agents to formalize Fermat’s Last Theorem. \n\ni also talk about “dreaming” to help Claude build, organize + correct its memory. \n\nhttps://t.co/1JdGCnog2h",
-          "createdAt": "2026-11-25T20:57:34.000Z",
-          "url": "https://x.com/RLanceMartin/status/2125695412321538242",
-          "likes": 139,
-          "retweets": 14,
-          "replies": 12,
-          "isQuote": false,
-          "quotedTweetId": null
-        },
-        {
-          "id": "2125627070084796562",
-          "text": "we recently migrated the Claude Messages API from Python to Rust. \n\nin this new eng blog, we share how we used the Python API as an oracle, set up verification loops, and had a team of agents fix diffs until Rust matched production's observable behavior.\n\nhttps://t.co/IFqXTXZybM",
-          "createdAt": "2026-11-25T16:26:00.000Z",
-          "url": "https://x.com/RLanceMartin/status/2125627070084796562",
-          "likes": 440,
-          "retweets": 33,
-          "replies": 38,
-          "isQuote": false,
-          "quotedTweetId": null
-        }
-      ]
-    },
-    {
-      "source": "x",
-      "name": "Cognition (Devin)",
-      "handle": "cognition",
-      "bio": "Makers of Devin, the first AI software engineer. We are an applied AI lab building end-to-end software agents. Join us: https://t.co/4Ss9hvpjRG",
-      "tweets": [
-        {
-          "id": "2125616479936639150",
-          "text": "Over the past week, we've loved seeing what everyone has built with Devin Bots. \n\nOne of our favorites: electrical engineering student @sagecadence_ is building hardware with a team of Devin Bots that research components, work on the firmware and check her work. https://t.co/LTqQbIkkAT https://t.co/Z3GOEXwuuj",
-          "createdAt": "2026-11-25T15:43:55.000Z",
-          "url": "https://x.com/cognition/status/2125616479936639150",
-          "likes": 168,
-          "retweets": 18,
-          "replies": 14,
-          "isQuote": true,
-          "quotedTweetId": "2122737511684587551",
+          "quotedTweetId": null,
           "media": [
             {
               "type": "video",
-              "url": "https://pbs.twimg.com/amplify_video_thumb/2125615027784683522/img/dbQQ-f_-jSxOmSTy.jpg"
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2126001745801404416/img/J9N2xi3OlJbknBvz.jpg"
             }
           ]
         }
@@ -130,7 +101,7 @@
     }
   ],
   "stats": {
-    "xBuilders": 4,
-    "totalTweets": 8
+    "xBuilders": 3,
+    "totalTweets": 5
   }
 }
