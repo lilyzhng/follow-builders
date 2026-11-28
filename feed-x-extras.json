@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T09:37:35.856Z",
+  "generatedAt": "2026-11-28T08:52:22.185Z",
   "lookbackHours": 24,
   "x": [
     {
@@ -9,91 +9,55 @@
       "bio": "Partner at @MenloVentures. Investor: Anthropic, OpenRouter, Modal, Wispr, Pangram, Greptile, Inception, Goodfire.\n\nprior: Glean, Google Search. Cornell CS.",
       "tweets": [
         {
-          "id": "2126182313864335369",
-          "text": "Diljit Dosanjh is this close to pivoting into AI. https://t.co/pGJwsMGSAI",
-          "createdAt": "2026-11-27T05:12:20.000Z",
-          "url": "https://x.com/deedydas/status/2126182313864335369",
-          "likes": 1225,
-          "retweets": 36,
-          "replies": 43,
+          "id": "2126555384651604476",
+          "text": "That's $26.4M/employee/yr run rate by SALP's own estimate which, with some assumptions, works out to &gt;25B tokens/employee/day.\n\n... which implies everyone's running massive agent swarms",
+          "createdAt": "2026-11-28T05:54:47.000Z",
+          "url": "https://x.com/deedydas/status/2126555384651604476",
+          "likes": 145,
+          "retweets": 6,
+          "replies": 14,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2126553596762497485",
+          "text": "\"We estimate the total compute used for Anthropic's internal use of Claude is 1/3rd of worldwide usage\"\n\nInsane new stat drop from Leopold's Situational Awareness letter. https://t.co/v90nnjAXSF",
+          "createdAt": "2026-11-28T05:47:41.000Z",
+          "url": "https://x.com/deedydas/status/2126553596762497485",
+          "likes": 2345,
+          "retweets": 130,
+          "replies": 116,
           "isQuote": false,
           "quotedTweetId": null,
           "media": [
             {
               "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYG3jCSakAAcOtc.jpg"
+              "url": "https://pbs.twimg.com/media/HYMI2J7bYAA8mn-.jpg"
             }
           ]
         },
         {
-          "id": "2126156830502191612",
-          "text": "btw, for those who are chess engine nerds, Chaturanga has\n - no polyglot opening book\n - no pondering (thinking while opponent is working)\n - syzygy endgame tablebases\n\nvery purist still",
-          "createdAt": "2026-11-27T03:31:05.000Z",
-          "url": "https://x.com/deedydas/status/2126156830502191612",
-          "likes": 12,
-          "retweets": 0,
-          "replies": 0,
-          "isQuote": false,
-          "quotedTweetId": null
-        },
-        {
-          "id": "2126141181751070732",
-          "text": "I do believe that if I 10x’d the dollars I put into this I could beat Stockfish, but maybe that is naive",
-          "createdAt": "2026-11-27T02:28:54.000Z",
-          "url": "https://x.com/deedydas/status/2126141181751070732",
-          "likes": 8,
-          "retweets": 0,
-          "replies": 4,
-          "isQuote": false,
-          "quotedTweetId": null
-        }
-      ]
-    },
-    {
-      "source": "x",
-      "name": "Junyang Lin",
-      "handle": "JustinLin610",
-      "bio": "building p7k @pragmatik_labs | ❤️ 🍵 ☕️",
-      "tweets": [
-        {
-          "id": "2126174979792531879",
-          "text": "😌 https://t.co/WpiKVJIGKu",
-          "createdAt": "2026-11-27T04:43:12.000Z",
-          "url": "https://x.com/JustinLin610/status/2126174979792531879",
-          "likes": 39,
-          "retweets": 2,
-          "replies": 2,
+          "id": "2126478553613295651",
+          "text": "Google's AI plans page is hilariously frustrating and an awesome example of how big companies routinely cede their power because of Conway's Law. \n\nRule #1 might be your plan ought to fit into a screenshot without zooming out. \n\nNot to mention, there's actually 2 plans pages, one for Gemini (sensible) and one for Google One (no one still knows what this is)\n\nThe plan includes Flow (no one knows this), Search (why is this in the plan), Gemini Notebook (hilarious rename, and no, no one knows this), Storage (?!?), Youtube (!!?). Why are you sabotaging yourself like this?\n\nHydrogen / Neon / Carbon - no one knows what these are! Notice how Claude and OpenAI barely name their models in their plans pages. \n\nAccess to advanced features \"in select countries\" must be the most Google thing ever. \n\nThe highest tier plan, $199/mo is in fine print. You wouldn't even notice it, and they don't stack any features on it! I thought entire teams of 20 people work on Google pricing. \n\nFlow \"Credits\". No one knows what your unit of credit is. \n\nGoogle, we all like you and we want you to do well but for christ's sake, please love your users as much as you hate offending VPs in other orgs.",
+          "createdAt": "2026-11-28T00:49:29.000Z",
+          "url": "https://x.com/deedydas/status/2126478553613295651",
+          "likes": 977,
+          "retweets": 23,
+          "replies": 130,
           "isQuote": false,
           "quotedTweetId": null,
           "media": [
             {
               "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYGw36qaEAAJskU.jpg"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "source": "x",
-      "name": "Felix Rieseberg (Claude Cowork)",
-      "handle": "felixrieseberg",
-      "bio": "I build things @AnthropicAI, Co-Maintainer https://t.co/g4potti8nq",
-      "tweets": [
-        {
-          "id": "2126008112033534392",
-          "text": "One my favorite ways to use AI is to ask kids what kind of game they'd like to see. They can just dictate their ideas straight into Claude.\n\nToday, we made a little leaf blower game. It's most fun as an app but you can play it in your browser, too.\n\nhttps://t.co/9H7gYnbgQx https://t.co/oSQ3dfzrfv",
-          "createdAt": "2026-11-26T17:40:07.000Z",
-          "url": "https://x.com/felixrieseberg/status/2126008112033534392",
-          "likes": 152,
-          "retweets": 4,
-          "replies": 27,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "media": [
+              "url": "https://pbs.twimg.com/media/HYLB4C7awAAUjN9.jpg"
+            },
             {
-              "type": "video",
-              "url": "https://pbs.twimg.com/amplify_video_thumb/2126001745801404416/img/J9N2xi3OlJbknBvz.jpg"
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYLB4C8bcAAwtFD.png"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYLB4C-b0AA2wkt.jpg"
             }
           ]
         }
@@ -101,7 +65,7 @@
     }
   ],
   "stats": {
-    "xBuilders": 3,
-    "totalTweets": 5
+    "xBuilders": 1,
+    "totalTweets": 3
   }
 }
