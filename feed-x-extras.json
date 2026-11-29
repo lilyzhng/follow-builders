@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T08:52:22.185Z",
+  "generatedAt": "2026-11-29T08:40:26.146Z",
   "lookbackHours": 24,
   "x": [
     {
@@ -9,55 +9,47 @@
       "bio": "Partner at @MenloVentures. Investor: Anthropic, OpenRouter, Modal, Wispr, Pangram, Greptile, Inception, Goodfire.\n\nprior: Glean, Google Search. Cornell CS.",
       "tweets": [
         {
-          "id": "2126555384651604476",
-          "text": "That's $26.4M/employee/yr run rate by SALP's own estimate which, with some assumptions, works out to &gt;25B tokens/employee/day.\n\n... which implies everyone's running massive agent swarms",
-          "createdAt": "2026-11-28T05:54:47.000Z",
-          "url": "https://x.com/deedydas/status/2126555384651604476",
-          "likes": 145,
-          "retweets": 6,
-          "replies": 14,
-          "isQuote": false,
-          "quotedTweetId": null
+          "id": "2126919151549837746",
+          "text": "Gotta give it to Aravind. Despite constant speculation about Perplexity, he’s just continues to put his head down and ship.\n\nPast $1B in run rate and kicking! https://t.co/ckrYpqQ4Mj",
+          "createdAt": "2026-11-29T06:00:16.000Z",
+          "url": "https://x.com/deedydas/status/2126919151549837746",
+          "likes": 489,
+          "retweets": 9,
+          "replies": 31,
+          "isQuote": true,
+          "quotedTweetId": "2126900633471246499"
         },
         {
-          "id": "2126553596762497485",
-          "text": "\"We estimate the total compute used for Anthropic's internal use of Claude is 1/3rd of worldwide usage\"\n\nInsane new stat drop from Leopold's Situational Awareness letter. https://t.co/v90nnjAXSF",
-          "createdAt": "2026-11-28T05:47:41.000Z",
-          "url": "https://x.com/deedydas/status/2126553596762497485",
-          "likes": 2345,
-          "retweets": 130,
-          "replies": 116,
-          "isQuote": false,
-          "quotedTweetId": null,
+          "id": "2126893128645063077",
+          "text": "why would you ai generate a picture of yourself watching football with your dad https://t.co/6ISRVh9P2F https://t.co/SAr3EdS9a7",
+          "createdAt": "2026-11-29T04:16:52.000Z",
+          "url": "https://x.com/deedydas/status/2126893128645063077",
+          "likes": 3480,
+          "retweets": 61,
+          "replies": 99,
+          "isQuote": true,
+          "quotedTweetId": "2126744131066384840",
           "media": [
             {
               "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYMI2J7bYAA8mn-.jpg"
+              "url": "https://pbs.twimg.com/media/HYQ9eB7a4AAf6BI.jpg"
             }
           ]
         },
         {
-          "id": "2126478553613295651",
-          "text": "Google's AI plans page is hilariously frustrating and an awesome example of how big companies routinely cede their power because of Conway's Law. \n\nRule #1 might be your plan ought to fit into a screenshot without zooming out. \n\nNot to mention, there's actually 2 plans pages, one for Gemini (sensible) and one for Google One (no one still knows what this is)\n\nThe plan includes Flow (no one knows this), Search (why is this in the plan), Gemini Notebook (hilarious rename, and no, no one knows this), Storage (?!?), Youtube (!!?). Why are you sabotaging yourself like this?\n\nHydrogen / Neon / Carbon - no one knows what these are! Notice how Claude and OpenAI barely name their models in their plans pages. \n\nAccess to advanced features \"in select countries\" must be the most Google thing ever. \n\nThe highest tier plan, $199/mo is in fine print. You wouldn't even notice it, and they don't stack any features on it! I thought entire teams of 20 people work on Google pricing. \n\nFlow \"Credits\". No one knows what your unit of credit is. \n\nGoogle, we all like you and we want you to do well but for christ's sake, please love your users as much as you hate offending VPs in other orgs.",
-          "createdAt": "2026-11-28T00:49:29.000Z",
-          "url": "https://x.com/deedydas/status/2126478553613295651",
-          "likes": 977,
-          "retweets": 23,
-          "replies": 130,
+          "id": "2126881922303574373",
+          "text": "Food and film might be the biggest cultural artifacts of a nation. Only 6 countries stand out as exceptional outliers on both:\n\n- USA\n- France\n- Italy\n- India\n- Japan\n- South Korea https://t.co/cAP7QJ2Fa2",
+          "createdAt": "2026-11-29T03:32:20.000Z",
+          "url": "https://x.com/deedydas/status/2126881922303574373",
+          "likes": 953,
+          "retweets": 80,
+          "replies": 70,
           "isQuote": false,
           "quotedTweetId": null,
           "media": [
             {
               "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYLB4C7awAAUjN9.jpg"
-            },
-            {
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYLB4C8bcAAwtFD.png"
-            },
-            {
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYLB4C-b0AA2wkt.jpg"
+              "url": "https://pbs.twimg.com/media/HYQz1j6bgAAeWW0.jpg"
             }
           ]
         }
