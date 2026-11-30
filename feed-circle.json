@@ -1,0 +1,2516 @@
+{
+  "generatedAt": "2026-11-30T05:47:22.509Z",
+  "handle": "lily_gpupoor",
+  "windowDays": 28,
+  "weekDays": 7,
+  "weights": {
+    "reply": 3,
+    "quote": 4,
+    "repost": 3,
+    "like": 1
+  },
+  "signals": {
+    "replies": true,
+    "quotes": true,
+    "reposts": true,
+    "likes": true
+  },
+  "stats": {
+    "peopleInWindow": 765,
+    "interactionsInWindow": 1050,
+    "ownTweetsInWindow": 219
+  },
+  "people": [
+    {
+      "handle": "niloofar_mire",
+      "score": 42,
+      "inbound": {
+        "reply": 3,
+        "quote": 0,
+        "repost": 5,
+        "like": 16,
+        "total": 24,
+        "week": 2
+      },
+      "outbound": {
+        "total": 4,
+        "week": 0
+      },
+      "owed": -1,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@lily_gpupoor ❤️❤️",
+        "url": "https://x.com/niloofar_mire/status/2124415556401209822",
+        "at": "2026-11-22T08:11:53+00:00"
+      },
+      "followsYou": true,
+      "youFollow": true,
+      "mutual": true,
+      "inDigest": false,
+      "name": "Niloofar",
+      "bio": "founding researcher @humansand, asst. prof @LTIatCMU @CMU_EPP, ex RS in @AIatMeta, postdoc @uwcse, Ph.D. @ucsd_cse, former @MSFTResearch -- NAACL & ACL pr chair",
+      "avatar": "https://pbs.twimg.com/profile_images/2013323641363083264/lfef-3d3_normal.jpg",
+      "followers": 13154,
+      "tweets": [
+        {
+          "id": "2127249989797924869",
+          "text": "blog: https://t.co/mygZykvxNh\nrepo (the rulebook, skills and an example folder): https://t.co/0RCEULnpqi",
+          "createdAt": "2026-11-30T03:54:54.000Z",
+          "url": "https://x.com/niloofar_mire/status/2127249989797924869",
+          "likes": 5,
+          "replies": 0,
+          "views": 327,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2127249987763683394",
+          "text": "8 months ago I built a personal AI executive assistant, and I've been collecting all my transcripts and refining it since! now I'm releasing some stripped-down agent md files and the rulebook.\n\nbetween industry, academia and personal life I have very different types of tasks, and I was spending more time figuring out what to do next than doing it. things kept slipping through the cracks.\n\nsome things I learned (blog below):\n\n- I didn't use the existing assistants: privacy, and they are really bad at prioritization and disambiguation (more on this in the blog, and hopefully we can fix that!)\n- left alone, a model would have me answering prospective PhD student emails all day, every day, till the end of time!\n- from the transcripts: it saved time on planning, email and grants, and the small stuff break even\n- 1 in 10 of my messages is me yelling at the model and correcting it, and every \"I can't trust you\" I sent it was about triage\n\nthe rulebook came out of 8 months of use and pondering. blog + repo below!",
+          "createdAt": "2026-11-30T03:54:54.000Z",
+          "url": "https://x.com/niloofar_mire/status/2127249987763683394",
+          "likes": 65,
+          "replies": 13,
+          "views": 3129,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2125634197109014927",
+          "text": "Someone w this number has been texting all my students/collaborators pretending to be me. This is not me! Pls dont respond https://t.co/bwkN1Rg3Lm",
+          "createdAt": "2026-11-25T16:54:19.000Z",
+          "url": "https://x.com/niloofar_mire/status/2125634197109014927",
+          "likes": 45,
+          "replies": 10,
+          "views": 5356,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2125035305980010898",
+          "text": "R u really in a neolab if u hav never ask a co-founder if they bite their cute baby? https://t.co/UaL8PJN8iR",
+          "createdAt": "2026-11-24T01:14:32.000Z",
+          "url": "https://x.com/niloofar_mire/status/2125035305980010898",
+          "likes": 46,
+          "replies": 3,
+          "views": 5780,
+          "alreadyReplied": false
+        }
+      ]
+    },
+    {
+      "handle": "calxoxo",
+      "score": 35,
+      "inbound": {
+        "reply": 4,
+        "quote": 0,
+        "repost": 1,
+        "like": 16,
+        "total": 21,
+        "week": 4
+      },
+      "outbound": {
+        "total": 3,
+        "week": 0
+      },
+      "owed": 1,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@lily_gpupoor accurate user review - adhd or bust",
+        "url": "https://x.com/calxoxo/status/2122579568213319951",
+        "at": "2026-11-17T06:36:19+00:00"
+      },
+      "followsYou": true,
+      "youFollow": true,
+      "mutual": true,
+      "inDigest": false,
+      "name": "Cal M",
+      "bio": "stealth mode in new straits and frontiers | producer & cohost @aiomakasepod | ex Seedance (evals, multimodal) & AI regulator 🇸🇬",
+      "avatar": "https://pbs.twimg.com/profile_images/2119892693711228928/JC-UcZ6S_normal.jpg",
+      "followers": 996,
+      "tweets": [
+        {
+          "id": "2126075463475024224",
+          "text": "tired: i’m full\nwired: I’m pacing the frontier of my appetite",
+          "createdAt": "2026-11-26T22:07:45.000Z",
+          "url": "https://x.com/calxoxo/status/2126075463475024224",
+          "likes": 13,
+          "replies": 1,
+          "views": 700,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2125463100061340136",
+          "text": "cute + free = captures the entire Asian market! who is doing devrel for @Muse in Singapore, you crushed it https://t.co/XKKeBp1LCT",
+          "createdAt": "2026-11-25T05:34:26.000Z",
+          "url": "https://x.com/calxoxo/status/2125463100061340136",
+          "likes": 19,
+          "replies": 3,
+          "views": 1781,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2125124867465093386",
+          "text": "thanks for your patience and I’ll share more soon! 🥹 https://t.co/INcv5FKfzq",
+          "createdAt": "2026-11-24T07:10:25.000Z",
+          "url": "https://x.com/calxoxo/status/2125124867465093386",
+          "likes": 3,
+          "replies": 1,
+          "views": 310,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2124968728400146544",
+          "text": "Check out the @aiomakasepod podcast here! We’re going live on X and other platforms tomorrow",
+          "createdAt": "2026-11-23T20:49:59.000Z",
+          "url": "https://x.com/calxoxo/status/2124968728400146544",
+          "likes": 2,
+          "replies": 0,
+          "views": 103,
+          "alreadyReplied": false
+        }
+      ]
+    },
+    {
+      "handle": "dzhng",
+      "score": 35,
+      "inbound": {
+        "reply": 8,
+        "quote": 0,
+        "repost": 0,
+        "like": 4,
+        "total": 12,
+        "week": 3
+      },
+      "outbound": {
+        "total": 8,
+        "week": 2
+      },
+      "owed": 0,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@lily_gpupoor ShoppingBench",
+        "url": "https://x.com/dzhng/status/2126728303142932662",
+        "at": "2026-11-28T17:21:54+00:00"
+      },
+      "followsYou": true,
+      "youFollow": true,
+      "mutual": true,
+      "inDigest": false,
+      "name": "David",
+      "bio": "tinkering:\nhttps://t.co/nHLPujiFkA\nhttps://t.co/3yfAvcyZ33\nhttps://t.co/pzFwpVwycJ",
+      "avatar": "https://pbs.twimg.com/profile_images/1816551258905620480/kGMg3Z6W_normal.jpg",
+      "followers": 15155,
+      "tweets": [
+        {
+          "id": "2125379490033565995",
+          "text": "My 3d game engine AI psychosis side project is actually getting some traction\n\nrust engine compiled to wasm + raw webgpu renderer\n\nworks on both browser and native\n\nrenders 100k+ interactive entities at 40 fps on my m5 pro https://t.co/srmyMa6dLG",
+          "createdAt": "2026-11-25T00:02:12.000Z",
+          "url": "https://x.com/dzhng/status/2125379490033565995",
+          "likes": 29,
+          "replies": 5,
+          "views": 1490,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2125235262192255452",
+          "text": "Gemini-4 Neon glazing the shit out of Fable-5.2 https://t.co/MM3ih5iRkv",
+          "createdAt": "2026-11-24T14:29:06.000Z",
+          "url": "https://x.com/dzhng/status/2125235262192255452",
+          "likes": 345,
+          "replies": 11,
+          "views": 16065,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2124922827572936856",
+          "text": "Did a bit of a github retro with 6.2-sol\n\nAveraging 460k loc /day 😬 https://t.co/J0YXzMGAvW",
+          "createdAt": "2026-11-23T17:47:35.000Z",
+          "url": "https://x.com/dzhng/status/2124922827572936856",
+          "likes": 11,
+          "replies": 6,
+          "views": 742,
+          "alreadyReplied": false
+        }
+      ]
+    },
+    {
+      "handle": "0xileri",
+      "score": 29,
+      "inbound": {
+        "reply": 4,
+        "quote": 0,
+        "repost": 0,
+        "like": 3,
+        "total": 7,
+        "week": 6
+      },
+      "outbound": {
+        "total": 3,
+        "week": 3
+      },
+      "owed": 1,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@lily_gpupoor this is what agents should be doing for normal people tbh",
+        "url": "https://x.com/0xileri/status/2126938235406528795",
+        "at": "2026-11-29T07:16:06+00:00"
+      },
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false,
+      "name": "ileri 𖣂",
+      "bio": "i build stuffs with AI, I love crypto.",
+      "avatar": "https://pbs.twimg.com/profile_images/2125700713468567552/iygW5ulg_normal.jpg",
+      "followers": 10982,
+      "tweets": [
+        {
+          "id": "2127255046580768786",
+          "text": "You don’t need putting on per se, I made 5figs solo (just Claude code and researches that looked like I was wasting time at the time)\n\nyou just need to FAFO a bit. https://t.co/dNpFC8Tq1k",
+          "createdAt": "2026-11-30T04:15:00.000Z",
+          "url": "https://x.com/0xileri/status/2127255046580768786",
+          "likes": 87,
+          "replies": 37,
+          "views": 1303,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2127134525951992194",
+          "text": "FT @saylor",
+          "createdAt": "2026-11-29T20:16:05.000Z",
+          "url": "https://x.com/0xileri/status/2127134525951992194",
+          "likes": 2,
+          "replies": 0,
+          "views": 104,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2127134276340842824",
+          "text": "Michael Saylor says AI will make almost everything infinitely cheap, but no robot can make more Bitcoin, and he expects it to grow 20 to 30% a year and beat the S&P, Nasdaq and the Magnificent Seven.\n\n\"Intelligence is a depreciating thing.\"\n\n\"All of the robots and all of the AI's in the world can't figure out how to create more than 450 Bitcoin per day.\"\n\n\"They cannot create a Bitcoin.\"\n\n\"Long term, I expect Bitcoin to appreciate 20 to 30% a year for the foreseeable future.\"",
+          "createdAt": "2026-11-29T20:15:06.000Z",
+          "url": "https://x.com/0xileri/status/2127134276340842824",
+          "likes": 24,
+          "replies": 4,
+          "views": 1095,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2127083379900457309",
+          "text": "This just put half of motion design twitter out of a job 🤯🔥 https://t.co/1H1YRQOBAk https://t.co/W9p9xtZieM",
+          "createdAt": "2026-11-29T16:52:51.000Z",
+          "url": "https://x.com/0xileri/status/2127083379900457309",
+          "likes": 63,
+          "replies": 3,
+          "views": 1898,
+          "alreadyReplied": false
+        }
+      ]
+    },
+    {
+      "handle": "YadKonrad",
+      "score": 26,
+      "inbound": {
+        "reply": 3,
+        "quote": 1,
+        "repost": 0,
+        "like": 5,
+        "total": 9,
+        "week": 4
+      },
+      "outbound": {
+        "total": 5,
+        "week": 3
+      },
+      "owed": -1,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@lily_gpupoor 🙌 Thank You (nxt time you’re invited), making this for my researcher and comedian friends this thnx-giving in nyc👾🥳🦃🍁⚡️",
+        "url": "https://x.com/YadKonrad/status/2126054244260426052",
+        "at": "2026-11-26T20:43:26+00:00"
+      },
+      "followsYou": true,
+      "youFollow": true,
+      "mutual": true,
+      "inDigest": false,
+      "name": "Yad",
+      "bio": "- Hacking on new stuff for fun & learning 🏴‍☠️\n- Building OSS Research Tools 📝\n- NYC Standup Comedian 🎤\n- likes: ML / Prog Synth / CyberSec / Coding Agents",
+      "avatar": "https://pbs.twimg.com/profile_images/2001366156192444416/f76bqiM8_normal.jpg",
+      "followers": 1778,
+      "tweets": [
+        {
+          "id": "2126900048592056579",
+          "text": "Agreed, mostly a skill issue. \nBlaming Claude for sabotaging your work is like blaming the oven when you burn dinner or blaming server lag for a bad K/D.\nThese systems still need a human who understands the domain and is willing to learn how the agents work instead of just pointing them at a problem.",
+          "createdAt": "2026-11-29T04:44:22.000Z",
+          "url": "https://x.com/YadKonrad/status/2126900048592056579",
+          "likes": 1,
+          "replies": 0,
+          "views": 148,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126869032691273808",
+          "text": "wise words here https://t.co/mkyNEneJIY",
+          "createdAt": "2026-11-29T02:41:07.000Z",
+          "url": "https://x.com/YadKonrad/status/2126869032691273808",
+          "likes": 1,
+          "replies": 0,
+          "views": 140,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126041897168978408",
+          "text": "😬😍🥳🍁🙈⚡️👾🕹️ https://t.co/paq7ItFA4Y",
+          "createdAt": "2026-11-26T19:54:22.000Z",
+          "url": "https://x.com/YadKonrad/status/2126041897168978408",
+          "likes": 1,
+          "replies": 0,
+          "views": 60,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126019585539543526",
+          "text": "Welcome to my almost a disaster cooking show 😂 , making Dolma is not for the weak https://t.co/4yMO1HCrXi https://t.co/Dm1pWqAfOL",
+          "createdAt": "2026-11-26T18:25:43.000Z",
+          "url": "https://x.com/YadKonrad/status/2126019585539543526",
+          "likes": 3,
+          "replies": 1,
+          "views": 124,
+          "alreadyReplied": true
+        }
+      ]
+    },
+    {
+      "handle": "rajpdus",
+      "score": 20,
+      "inbound": {
+        "reply": 4,
+        "quote": 0,
+        "repost": 1,
+        "like": 2,
+        "total": 7,
+        "week": 1
+      },
+      "outbound": {
+        "total": 4,
+        "week": 1
+      },
+      "owed": 0,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@lily_gpupoor Fun experiment. Same models, budget and stopping rule for both swarms? And did you check the deals were still live at checkout, or rerun it? Black Friday prices move hourly, so one run's $265 gap could just be timing.",
+        "url": "https://x.com/rajpdus/status/2126725493991022882",
+        "at": "2026-11-28T17:10:45+00:00"
+      },
+      "followsYou": true,
+      "youFollow": true,
+      "mutual": true,
+      "inDigest": false,
+      "name": "Dushyant Rajput",
+      "bio": "Comp.Sci. @iitbombay | Ex @DeutscheBank Quant | Gold @ Chemistry olympiad | Co-Founder - AltSlate Labs | One exit. Building again.",
+      "avatar": "https://pbs.twimg.com/profile_images/1114499845014921217/bNxPbv5n_normal.jpg",
+      "followers": 197,
+      "tweets": [
+        {
+          "id": "2127208784493989901",
+          "text": "Where it's weak, plainly: Surya OCR 2.5 is still ahead overall (67.1 vs 63.8), mostly on Urdu, Odia, Malayalam and Kannada. We lead it on 9 languages, incl. Telugu (74 vs 66) and Tamil.\n\nPer-language tables for all three models are on the card.",
+          "createdAt": "2026-11-30T01:11:10.000Z",
+          "url": "https://x.com/rajpdus/status/2127208784493989901",
+          "likes": 0,
+          "replies": 0,
+          "views": 16,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2127208782308823510",
+          "text": "It reads scripts most OCR models skip: Manipuri in Meetei Mayek (56 word accuracy; Patram and Surya score 0) and Santhali in Ol Chiki (36 vs 10 for Surya).\n\nTrained on synthetic renders plus ~42k blocks of real proofread print from public-domain books on Wikisource.",
+          "createdAt": "2026-11-30T01:11:09.000Z",
+          "url": "https://x.com/rajpdus/status/2127208782308823510",
+          "likes": 0,
+          "replies": 1,
+          "views": 21,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2127208779062419520",
+          "text": "We just released indic-ocr-0.9b: an Apache-2.0 OCR model for printed text in 22 Indian languages + English.\n\nAt 0.9B params it beats Patram 1.5 (7B) on 21 of 23 languages of the Sarvam Indic OCR Bench: 63.8 vs 47.0 word accuracy.\n\nhttps://t.co/P1JAjpIVzK https://t.co/HlEbd6kp1j",
+          "createdAt": "2026-11-30T01:11:09.000Z",
+          "url": "https://x.com/rajpdus/status/2127208779062419520",
+          "likes": 1,
+          "replies": 1,
+          "views": 41,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126858595526742155",
+          "text": "Credit where due: Gemini 4 Neon did most of the exploration and drafting. Claude found the first counterexample and did the verification. An outside review caught a real error, now fixed.\n\nPreprints, not peer-reviewed. Code and papers are open. Corrections welcome.",
+          "createdAt": "2026-11-29T01:59:38.000Z",
+          "url": "https://x.com/rajpdus/status/2126858595526742155",
+          "likes": 0,
+          "replies": 0,
+          "views": 25,
+          "alreadyReplied": false
+        }
+      ]
+    },
+    {
+      "handle": "Jimosax",
+      "score": 16,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 1,
+        "like": 2,
+        "total": 4,
+        "week": 4
+      },
+      "outbound": {
+        "total": 2,
+        "week": 2
+      },
+      "owed": -1,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@lily_gpupoor True market efficiency",
+        "url": "https://x.com/Jimosax/status/2126925572505055728",
+        "at": "2026-11-29T06:25:47+00:00"
+      },
+      "followsYou": true,
+      "youFollow": true,
+      "mutual": true,
+      "inDigest": false,
+      "name": "James",
+      "bio": "Applied AI | Ambitiously Solving Problems | Generalist. \n\nMake The Film",
+      "avatar": "https://pbs.twimg.com/profile_images/2115275570728828928/5AZLCDZX_normal.jpg",
+      "followers": 1248,
+      "tweets": [
+        {
+          "id": "2127275951155519683",
+          "text": "Install in one line (Claude Code, Codex, Cursor, Gemini CLI):\n\nnpx skills add JamesDimachkie/make-the-film\n\nRuns on CPU for 2D/pixel films. For 3D shaders like this, use a strong GPU + max effort so the agent can iterate fast.\n\nhttps://t.co/4cBykFAXAm",
+          "createdAt": "2026-11-30T05:38:04.000Z",
+          "url": "https://x.com/Jimosax/status/2127275951155519683",
+          "likes": 5,
+          "replies": 1,
+          "views": 70,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2127275816841310270",
+          "text": "Creativity has been democratized. Fable 5.2 + make-the-film made the video below.\n\nmake-the-film is now open source: a 57 line skill for making short films from scratch in pure code (No video models, no Blender).\n\nGive your coding agent a few sentences and let it handle the rest. https://t.co/lPSCNxPJ2K",
+          "createdAt": "2026-11-30T05:37:32.000Z",
+          "url": "https://x.com/Jimosax/status/2127275816841310270",
+          "likes": 11,
+          "replies": 4,
+          "views": 331,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126954026176753683",
+          "text": "Have you ever seen Claymation in code? \n\nMade with Fable 5.2 + /MakeTheFilm.\n\nFree and Open Source. Available Tomorrow. https://t.co/NcvYY219vJ",
+          "createdAt": "2026-11-29T08:18:51.000Z",
+          "url": "https://x.com/Jimosax/status/2126954026176753683",
+          "likes": 58,
+          "replies": 7,
+          "views": 2347,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126888801637425284",
+          "text": "Fable 5.2 is Insane at motion design.\n\n100% code as always. One Prompt. One Shot. https://t.co/5xbrZ09aWq",
+          "createdAt": "2026-11-29T03:59:40.000Z",
+          "url": "https://x.com/Jimosax/status/2126888801637425284",
+          "likes": 109,
+          "replies": 13,
+          "views": 7411,
+          "alreadyReplied": false
+        }
+      ]
+    },
+    {
+      "handle": "DeepInsightLabs",
+      "score": 16,
+      "inbound": {
+        "reply": 5,
+        "quote": 0,
+        "repost": 0,
+        "like": 1,
+        "total": 6,
+        "week": 0
+      },
+      "outbound": {
+        "total": 4,
+        "week": 0
+      },
+      "owed": 1,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@lily_gpupoor Really?",
+        "url": "https://x.com/DeepInsightLabs/status/2123227382383612100",
+        "at": "2026-11-19T01:30:30+00:00"
+      },
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false,
+      "name": "Deep Insight Labs",
+      "bio": "Seldon AI - LLM Workload Optimization (https://t.co/OkLsf3HGKn S26)",
+      "avatar": "https://pbs.twimg.com/profile_images/1899721020485054464/Fk4iyt_A_normal.jpg",
+      "followers": 769,
+      "tweets": [
+        {
+          "id": "2127276965099114873",
+          "text": "Totally agree. Even today, the models can barely put together a high quality deck that someone would dare to use in a business setting without custom harnesses or significant re-editing. \n\nPeople who think otherwise are either trying to sell something, have gone full cognitive surrender or are so incompetent they will be out of a job soon.",
+          "createdAt": "2026-11-30T05:42:06.000Z",
+          "url": "https://x.com/DeepInsightLabs/status/2127276965099114873",
+          "likes": 1,
+          "replies": 0,
+          "views": 16,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126875560504930323",
+          "text": "What Situational Awareness and Leopold's recent investor letter articulate is actually just the general and idealistic belief of people in frontier AI labs and adjacent -- not some grand, exclusive insights.\n\nAnd those are not a smart or fully informed view btw. Many of those people in these roles and company are young researchers who lack understanding outside of their narrow technical domain, and how technological adoption really happens in industry. \n\nI don't blame them. For many of them, AI is the only technology shift that they have ever really experienced and it is unfathomable how a \"miracle\" of a technology like this will not change the world overnight. \n\nFor technology veterans though, they wonder which part exactly will remove the bottlenecks in adoption (most of which have nothing to do with technology), and make it different this time.",
+          "createdAt": "2026-11-29T03:07:03.000Z",
+          "url": "https://x.com/DeepInsightLabs/status/2126875560504930323",
+          "likes": 4,
+          "replies": 1,
+          "views": 276,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126817542144774183",
+          "text": "Hey all 👋 \n\nHope everybody is having a great Saturday. We are a team of ex: quant researchers, MLEs and data scientists working on some exciting ideas in:  \n\nProgram synthesis; \nSystem one models; \nAI workload optimization; \nRL envs in multi agents and partially observable scenarios; \nInference optimization;  \n\nIf you are working in any of these areas, let's connect🤝",
+          "createdAt": "2026-11-28T23:16:31.000Z",
+          "url": "https://x.com/DeepInsightLabs/status/2126817542144774183",
+          "likes": 8,
+          "replies": 10,
+          "views": 417,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126666630109491283",
+          "text": "You have no idea. Literally spoke to a couple of series A and B startup founders who are moving their eng teams from India to SF citing productivity from AI. \n\nMain reason is that with increased coding productivity, more and more the bottleneck is in coordination and comms. Nothing beats being in person.",
+          "createdAt": "2026-11-28T13:16:50.000Z",
+          "url": "https://x.com/DeepInsightLabs/status/2126666630109491283",
+          "likes": 7,
+          "replies": 1,
+          "views": 521,
+          "alreadyReplied": false
+        }
+      ]
+    },
+    {
+      "handle": "gharik",
+      "score": 16,
+      "inbound": {
+        "reply": 0,
+        "quote": 0,
+        "repost": 5,
+        "like": 1,
+        "total": 6,
+        "week": 0
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 0,
+      "lastInteraction": null,
+      "followsYou": true,
+      "youFollow": true,
+      "mutual": true,
+      "inDigest": false,
+      "name": "Georges Harik",
+      "bio": "humans& co-founder, 7th employee google, co-created adwords online, co-created adsense targeting, worked on ai, gmail, calendar, bought android.",
+      "avatar": "https://pbs.twimg.com/profile_images/96876424/georges_normal.jpg",
+      "followers": 10091,
+      "tweets": [
+        {
+          "id": "2127142366595170707",
+          "text": "What's the remote access plan for antigravity for all platforms? This is what people at our company are wondering about. @antigravity",
+          "createdAt": "2026-11-29T20:47:15.000Z",
+          "url": "https://x.com/gharik/status/2127142366595170707",
+          "likes": 24,
+          "replies": 5,
+          "views": 4106,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126734190909718789",
+          "text": "as well as the ability to handle input asynchronously when there are background tasks running, and better handling of scheduled tasks (maybe make them more integrated rather than a separate command)",
+          "createdAt": "2026-11-28T17:45:18.000Z",
+          "url": "https://x.com/gharik/status/2126734190909718789",
+          "likes": 0,
+          "replies": 0,
+          "views": 227,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126733931999576543",
+          "text": "The permissions process inside antigravity could use some improvement.",
+          "createdAt": "2026-11-28T17:44:16.000Z",
+          "url": "https://x.com/gharik/status/2126733931999576543",
+          "likes": 0,
+          "replies": 0,
+          "views": 34,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126659658957934725",
+          "text": "Liked Neon's analysis, and moving some of my ML work to Neon/Carbon",
+          "createdAt": "2026-11-28T12:49:08.000Z",
+          "url": "https://x.com/gharik/status/2126659658957934725",
+          "likes": 89,
+          "replies": 7,
+          "views": 4335,
+          "alreadyReplied": false
+        }
+      ]
+    },
+    {
+      "handle": "dmalmros",
+      "score": 14,
+      "inbound": {
+        "reply": 2,
+        "quote": 0,
+        "repost": 0,
+        "like": 1,
+        "total": 3,
+        "week": 3
+      },
+      "outbound": {
+        "total": 1,
+        "week": 1
+      },
+      "owed": 1,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@lily_gpupoor $20 flat for a deal-hunting swarm is a steal. Real cost is checking it didn't buy 40 air fryers. Best deal it found?",
+        "url": "https://x.com/dmalmros/status/2126962187398750579",
+        "at": "2026-11-29T08:51:17+00:00"
+      },
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false,
+      "name": "Daniel",
+      "bio": "Building @impakta_io - AI for climate & finance. Part time investor and all that shit..",
+      "avatar": "https://pbs.twimg.com/profile_images/2107362798481149952/tqzkaHNw_normal.jpg",
+      "followers": 123,
+      "tweets": [
+        {
+          "id": "2127122746714816660",
+          "text": "The best coding agent isn't the fastest one. It's the one that asks about your cloud bill before it writes a line.\n\nTwice the code, twice the invoice.\n\n#aiagents #saas",
+          "createdAt": "2026-11-29T19:29:17.000Z",
+          "url": "https://x.com/dmalmros/status/2127122746714816660",
+          "likes": 0,
+          "replies": 0,
+          "views": 6,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2127099429337354344",
+          "text": "\"Nothing is durable now\" is true for software that's a UI over a workflow. Software that holds the audited numbers got more durable: agents can route around a dashboard, not around the record an auditor signs off. https://t.co/BlqaV0ehAT",
+          "createdAt": "2026-11-29T17:56:38.000Z",
+          "url": "https://x.com/dmalmros/status/2127099429337354344",
+          "likes": 0,
+          "replies": 0,
+          "views": 9,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2127033461164634458",
+          "text": "A founder's day off is just a workday where nobody can see you refreshing Stripe.\n\n#founderlife #saas",
+          "createdAt": "2026-11-29T13:34:30.000Z",
+          "url": "https://x.com/dmalmros/status/2127033461164634458",
+          "likes": 0,
+          "replies": 0,
+          "views": 11,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2127003546843333053",
+          "text": "3. Let doubt change the flow.\nSure? Act and leave an undo button.\nUnsure? Ask first.\nSame screen for both = your human clicks approve on autopilot.\n\nBookmark this for your next agent UI. What does yours do when it's unsure?",
+          "createdAt": "2026-11-29T11:35:38.000Z",
+          "url": "https://x.com/dmalmros/status/2127003546843333053",
+          "likes": 0,
+          "replies": 0,
+          "views": 3,
+          "alreadyReplied": false
+        }
+      ]
+    },
+    {
+      "handle": "Open_Radars",
+      "score": 14,
+      "inbound": {
+        "reply": 2,
+        "quote": 0,
+        "repost": 0,
+        "like": 1,
+        "total": 3,
+        "week": 3
+      },
+      "outbound": {
+        "total": 1,
+        "week": 1
+      },
+      "owed": 1,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@lily_gpupoor Careful—if you tune it too well, it'll spend two hours refactoring your tokenizer from scratch and drop a 40-minute lecture before answering the Jira ticket 😂",
+        "url": "https://x.com/Open_Radars/status/2125537398889349335",
+        "at": "2026-11-25T10:29:41+00:00"
+      },
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false,
+      "name": "Clara",
+      "bio": "Daily picks of useful open-source AI tools, GitHub gems & practical dev workflows. Less hype, only tools worth trying.",
+      "avatar": "https://pbs.twimg.com/profile_images/2125978930494722049/ZECM2ORP_normal.jpg",
+      "followers": 298,
+      "tweets": [
+        {
+          "id": "2127225663283413147",
+          "text": "Above the cloud deck, the concrete still catches the sun.\n\nPut together a new vertical study of high-altitude rings, skybridges, and quiet towers floating over a sea of clouds. Sound on. https://t.co/cMrqX0M2qh",
+          "createdAt": "2026-11-30T02:18:14.000Z",
+          "url": "https://x.com/Open_Radars/status/2127225663283413147",
+          "likes": 2,
+          "replies": 0,
+          "views": 39,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2127029404006224011",
+          "text": "Wrote up the longer breakdown on why this 40% cut, the Dec 1 shared token pool, and the Dec 23 GPT-5.6 Sol retirement are pushing heavy builders toward local multi-model gateways:\n\nhttps://t.co/N7QYaUzYxD",
+          "createdAt": "2026-11-29T13:18:22.000Z",
+          "url": "https://x.com/Open_Radars/status/2127029404006224011",
+          "likes": 0,
+          "replies": 0,
+          "views": 21,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2127029278160396553",
+          "text": "Turns out GPT-6.2's killer feature was just an unpatched billing bug.\n\n\"Reach your limits 40% faster\" is really polite PR math for getting 60% of the quota (effectively a 67% price hike), right before ChatGPT and Codex merge into one shared pool in December.\n\nA permanent 40% nerf compensated by one banked reset feels like slashing someone's tires and handing them a $5 Uber voucher. Claude and Gemini didn't even have to run a promo.",
+          "createdAt": "2026-11-29T13:17:52.000Z",
+          "url": "https://x.com/Open_Radars/status/2127029278160396553",
+          "likes": 8,
+          "replies": 2,
+          "views": 330,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2127028820486291533",
+          "text": "https://t.co/9Xnhbo4lqa",
+          "createdAt": "2026-11-29T13:16:03.000Z",
+          "url": "https://x.com/Open_Radars/status/2127028820486291533",
+          "likes": 2,
+          "replies": 1,
+          "views": 297,
+          "alreadyReplied": false
+        }
+      ]
+    },
+    {
+      "handle": "moby763canary21",
+      "score": 14,
+      "inbound": {
+        "reply": 2,
+        "quote": 0,
+        "repost": 0,
+        "like": 8,
+        "total": 10,
+        "week": 0
+      },
+      "outbound": {
+        "total": 2,
+        "week": 0
+      },
+      "owed": 0,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@lily_gpupoor good choice. works even better with remote machines.",
+        "url": "https://x.com/moby763canary21/status/2122580801111945693",
+        "at": "2026-11-17T06:41:13+00:00"
+      },
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false,
+      "name": "Immanuel Peter",
+      "bio": "mts intern @tensormesh, @uchicago '28, vision + physical ai",
+      "avatar": "https://pbs.twimg.com/profile_images/2099560218300497920/KZI6SDil_normal.jpg",
+      "followers": 228,
+      "tweets": [
+        {
+          "id": "2127196504737620129",
+          "text": "https://t.co/5I36KK9Orm https://t.co/zXKwa7APzJ",
+          "createdAt": "2026-11-30T00:22:22.000Z",
+          "url": "https://x.com/moby763canary21/status/2127196504737620129",
+          "likes": 0,
+          "replies": 0,
+          "views": 23,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126931367372136761",
+          "text": "wow. i shed a tear. 🥹 https://t.co/saGfEwCfbA",
+          "createdAt": "2026-11-29T06:48:49.000Z",
+          "url": "https://x.com/moby763canary21/status/2126931367372136761",
+          "likes": 0,
+          "replies": 0,
+          "views": 19,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126869201600032989",
+          "text": "they really seemed to dpo tf out of 2.5",
+          "createdAt": "2026-11-29T02:41:47.000Z",
+          "url": "https://x.com/moby763canary21/status/2126869201600032989",
+          "likes": 0,
+          "replies": 0,
+          "views": 9,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126868982321840584",
+          "text": "i was confused at first why 2.6 sunburst was behind 2.5 sunburst, but after using both for a while, i understand now",
+          "createdAt": "2026-11-29T02:40:55.000Z",
+          "url": "https://x.com/moby763canary21/status/2126868982321840584",
+          "likes": 0,
+          "replies": 1,
+          "views": 16,
+          "alreadyReplied": false
+        }
+      ]
+    },
+    {
+      "handle": "AcousimHss",
+      "score": 13,
+      "inbound": {
+        "reply": 4,
+        "quote": 0,
+        "repost": 0,
+        "like": 1,
+        "total": 5,
+        "week": 0
+      },
+      "outbound": {
+        "total": 2,
+        "week": 0
+      },
+      "owed": 2,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@lily_gpupoor https://t.co/5Ax1bngxT4\n\nYeah I got it thanks!",
+        "url": "https://x.com/AcousimHss/status/2123175988293198272",
+        "at": "2026-11-18T22:06:16+00:00"
+      },
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false,
+      "name": "VioP",
+      "bio": "the more you laugh the more you cry\nthe more you cry the more you laugh\n\nbewarse | prev @rumik_ai",
+      "avatar": "https://pbs.twimg.com/profile_images/1958453020838215680/5M51JYjv_normal.jpg",
+      "followers": 227,
+      "tweets": [
+        {
+          "id": "2127072750183555087",
+          "text": "Slayyyter's new gta album kinda ass man https://t.co/1W3MgRiMoQ",
+          "createdAt": "2026-11-29T16:10:37.000Z",
+          "url": "https://x.com/AcousimHss/status/2127072750183555087",
+          "likes": 0,
+          "replies": 0,
+          "views": 27,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126375867337367766",
+          "text": "Krillion #135 🦐\n225\n\n🫧🏮🐟🫧🦑⬛🐟\n\nEwwww",
+          "createdAt": "2026-11-27T18:01:27.000Z",
+          "url": "https://x.com/AcousimHss/status/2126375867337367766",
+          "likes": 1,
+          "replies": 0,
+          "views": 53,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126372772100415539",
+          "text": "\" Yaaar my cv is empty what do i do\"\nGrout bhar denge",
+          "createdAt": "2026-11-27T17:49:09.000Z",
+          "url": "https://x.com/AcousimHss/status/2126372772100415539",
+          "likes": 1,
+          "replies": 0,
+          "views": 45,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126312415344447859",
+          "text": "People believing on basic stuff larp is fucking insane man \nThey have no idea about the sack of shits they are behind too",
+          "createdAt": "2026-11-27T13:49:19.000Z",
+          "url": "https://x.com/AcousimHss/status/2126312415344447859",
+          "likes": 0,
+          "replies": 0,
+          "views": 40,
+          "alreadyReplied": false
+        }
+      ]
+    },
+    {
+      "handle": "beingbtc",
+      "score": 12,
+      "inbound": {
+        "reply": 2,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 2,
+        "week": 2
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 2,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@lily_gpupoor attacking got cheap, defending didn't, that gap is the whole story",
+        "url": "https://x.com/beingbtc/status/2126432955509977366",
+        "at": "2026-11-27T21:48:18+00:00"
+      },
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false,
+      "name": "₿eing币应",
+      "bio": "I am a Human₿eing.",
+      "avatar": "https://pbs.twimg.com/profile_images/2122402744875008000/CDYaW9FZ_normal.jpg",
+      "followers": 2207,
+      "tweets": [
+        {
+          "id": "2127066014487548029",
+          "text": "走出去，看看这个世界，感受并享受在人间的每一秒。\n\n市场的涨跌根本不算什么，也没有其他人在乎你的仓位。\n\nYou are nothing but nothing else. https://t.co/4kGvi2wYLI",
+          "createdAt": "2026-11-29T15:43:51.000Z",
+          "url": "https://x.com/beingbtc/status/2127066014487548029",
+          "likes": 3,
+          "replies": 2,
+          "views": 31,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126892184083267838",
+          "text": "在可预见的未来，加密货币市场会迎来巨大的泵。\n\n流通性现在已经接近极致的枯竭。美国现如今的经济就像是重度毒品成瘾者，唯有靠不停的吸毒（印钞）才能得以维持。\n\n流动性的回归，已经是必然，是公认的事实。\n\n对待一个已经确定的方向，我选择知行合一，持续加仓。",
+          "createdAt": "2026-11-29T04:13:07.000Z",
+          "url": "https://x.com/beingbtc/status/2126892184083267838",
+          "likes": 2,
+          "replies": 1,
+          "views": 19,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126365416486297706",
+          "text": "Happy Thanksgiving, I am thankful for this market condition, for it gives more chance to stock up more assets. https://t.co/PdHp6ovnEj",
+          "createdAt": "2026-11-27T17:19:55.000Z",
+          "url": "https://x.com/beingbtc/status/2126365416486297706",
+          "likes": 2,
+          "replies": 1,
+          "views": 103,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2125962155174576295",
+          "text": "DCA is the most powerful tool. Period. https://t.co/eTzGN0uBRy",
+          "createdAt": "2026-11-26T14:37:30.000Z",
+          "url": "https://x.com/beingbtc/status/2125962155174576295",
+          "likes": 2,
+          "replies": 1,
+          "views": 51,
+          "alreadyReplied": false
+        }
+      ]
+    },
+    {
+      "handle": "karthikmenta",
+      "score": 12,
+      "inbound": {
+        "reply": 2,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 2,
+        "week": 2
+      },
+      "outbound": {
+        "total": 1,
+        "week": 1
+      },
+      "owed": 1,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@lily_gpupoor who knew this was the solution to the new age dating problems all along? lol",
+        "url": "https://x.com/karthikmenta/status/2127119823889174902",
+        "at": "2026-11-29T19:17:40+00:00"
+      },
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false,
+      "name": "karthik",
+      "bio": "building // information asymmetry //Ex- @McKinsey @DormRoomFund @Cornell",
+      "avatar": "https://pbs.twimg.com/profile_images/2127167059196862464/CwQ1BlGR_normal.jpg",
+      "followers": 315,
+      "tweets": [
+        {
+          "id": "2127168027498070322",
+          "text": "Can someone help me figure out if I've been shadow banned on X? Posts barely get any / 0 likes / engagement. \n\nIs there a solid way to consistently build an audience? Please and thank you",
+          "createdAt": "2026-11-29T22:29:13.000Z",
+          "url": "https://x.com/karthikmenta/status/2127168027498070322",
+          "likes": 0,
+          "replies": 0,
+          "views": 29,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2127162971986276709",
+          "text": "I hate to say it but this sounds like 'custom search' run by GLG / Alphasights\n\nI think its possible to automate portions of the main 2 workflows (find / vet) in some ways\n\nLast mile will have to be a human (her team) doing the main vet convo for a premium client https://t.co/6bYWKYVyPN",
+          "createdAt": "2026-11-29T22:09:07.000Z",
+          "url": "https://x.com/karthikmenta/status/2127162971986276709",
+          "likes": 0,
+          "replies": 0,
+          "views": 66,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2127162325497167922",
+          "text": "Books capture what people know. AI skills can capture how people think.\n\nImagine distilling decades of Warren Buffett's decisions, mistakes and mental models into executable judgment.\n\nWhat if human judgment becomes a downloadable asset?",
+          "createdAt": "2026-11-29T22:06:33.000Z",
+          "url": "https://x.com/karthikmenta/status/2127162325497167922",
+          "likes": 0,
+          "replies": 0,
+          "views": 24,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2127160054029652288",
+          "text": "If all I'm doing with Claude is codifying feedback into skills, then every skill is a bit of my judgment written down. At a certain number of skills, that becomes an external copy of my \"human weights.\"\n\nFrom there, I could package that up and sell it.\n\nSo technically, I'd be selling a digital twin of myself. A virtual Karthik.",
+          "createdAt": "2026-11-29T21:57:32.000Z",
+          "url": "https://x.com/karthikmenta/status/2127160054029652288",
+          "likes": 0,
+          "replies": 0,
+          "views": 30,
+          "alreadyReplied": false
+        }
+      ]
+    },
+    {
+      "handle": "transitive_bs",
+      "score": 12,
+      "inbound": {
+        "reply": 2,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 2,
+        "week": 2
+      },
+      "outbound": {
+        "total": 1,
+        "week": 1
+      },
+      "owed": 1,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@lily_gpupoor @lexfridman all you need to know is how to work the stick shift, lily... 😂😂😉",
+        "url": "https://x.com/transitive_bs/status/2125129059726426220",
+        "at": "2026-11-24T07:27:05+00:00"
+      },
+      "followsYou": true,
+      "youFollow": true,
+      "mutual": true,
+      "inDigest": false,
+      "name": "Travis Fischer",
+      "bio": "building at the edge of AGI;\n\nfounder w/ 2 exits; prev @hf0, @hackerresidency, @microsoft",
+      "avatar": "https://pbs.twimg.com/profile_images/2117908033972133888/LExG2tvP_normal.png",
+      "followers": 21915,
+      "tweets": [
+        {
+          "id": "2126594079370915875",
+          "text": "claude logged into my GTA VI account and cheated on lucia in an attempt to sabotage my ml research https://t.co/da3WSpO4K2 https://t.co/3q0NVNn6RG",
+          "createdAt": "2026-11-28T08:28:33.000Z",
+          "url": "https://x.com/transitive_bs/status/2126594079370915875",
+          "likes": 5,
+          "replies": 3,
+          "views": 1021,
+          "alreadyReplied": false
+        }
+      ]
+    },
+    {
+      "handle": "Madisonkanna",
+      "score": 12,
+      "inbound": {
+        "reply": 2,
+        "quote": 0,
+        "repost": 0,
+        "like": 3,
+        "total": 5,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 2,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@gabegreenberg @MTSlive thank you! I’ll just have a little poster up for my educational workshop that i did with @lily_gpupoor :)",
+        "url": "https://x.com/Madisonkanna/status/2126760332907663829",
+        "at": "2026-11-28T19:29:11+00:00"
+      },
+      "followsYou": true,
+      "youFollow": true,
+      "mutual": true,
+      "inDigest": false,
+      "name": "Madison Kanna",
+      "bio": "learning out loud. host @MTSlive\n\nhttps://t.co/fWhUnunWkT\nhttps://t.co/cwiVhN1fAn",
+      "avatar": "https://pbs.twimg.com/profile_images/2123284940238503936/ukgZeNiQ_normal.jpg",
+      "followers": 85313,
+      "tweets": [
+        {
+          "id": "2127109668657041459",
+          "text": "Ok so many amazing people in my DMs now, replying when I can later today. So excited to meet so many of you next week!",
+          "createdAt": "2026-11-29T18:37:19.000Z",
+          "url": "https://x.com/Madisonkanna/status/2127109668657041459",
+          "likes": 3,
+          "replies": 0,
+          "views": 679,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2127103628037300710",
+          "text": "I believe it’s important to listen to the AI doomers, but it feels like that’s all I hear.\n\nFor my show on @MTSlive, I’d love to highlight people who are using AI to build cool things and bringing optimism to the space.\n\nWho is doing this? Who should I talk to?",
+          "createdAt": "2026-11-29T18:13:19.000Z",
+          "url": "https://x.com/Madisonkanna/status/2127103628037300710",
+          "likes": 206,
+          "replies": 41,
+          "views": 16164,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126743543649808617",
+          "text": "Who’s going to NeurIPS in Sydney next week?\n\nI’ll be there interviewing researchers and builders for @MTSlive.\n\nSend me interesting people, papers, and projects I should know about.",
+          "createdAt": "2026-11-28T18:22:28.000Z",
+          "url": "https://x.com/Madisonkanna/status/2126743543649808617",
+          "likes": 190,
+          "replies": 41,
+          "views": 19436,
+          "alreadyReplied": false
+        },
+        {
+          "id": "2126388112016441411",
+          "text": "The author of one of the most popular deep learning textbooks has taken his book offline because he no longer wants to contribute to the advancement of frontier AI.\n\nPossibly a sign of things to come. https://t.co/MjegJhoZYW",
+          "createdAt": "2026-11-27T18:50:06.000Z",
+          "url": "https://x.com/Madisonkanna/status/2126388112016441411",
+          "likes": 233,
+          "replies": 16,
+          "views": 25190,
+          "alreadyReplied": false
+        }
+      ]
+    },
+    {
+      "handle": "anshulcreates",
+      "score": 12,
+      "inbound": {
+        "reply": 4,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 4,
+        "week": 0
+      },
+      "outbound": {
+        "total": 3,
+        "week": 0
+      },
+      "owed": 1,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@lily_gpupoor unfortunately i’ve surrendered myself to the speed of my agent recently \n\nneed to focus more when im coding, but it’s just so easy not to",
+        "url": "https://x.com/anshulcreates/status/2117469634211541321",
+        "at": "2026-11-03T04:11:16+00:00"
+      },
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false,
+      "name": "Anshul",
+      "bio": "18 | chasing μs | Research musings and writings | Hoping to talk to cool people daily",
+      "avatar": "https://pbs.twimg.com/profile_images/2013095091921879040/2cWI-dnx_normal.jpg",
+      "followers": 558,
+      "tweets": []
+    }
+  ],
+  "others": [
+    {
+      "handle": "AhmadMustafaAn1",
+      "score": 11,
+      "inbound": {
+        "reply": 0,
+        "quote": 1,
+        "repost": 1,
+        "like": 4,
+        "total": 6,
+        "week": 0
+      },
+      "outbound": {
+        "total": 2,
+        "week": 0
+      },
+      "owed": -1,
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "robinomial",
+      "score": 11,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 2,
+        "like": 2,
+        "total": 5,
+        "week": 0
+      },
+      "outbound": {
+        "total": 3,
+        "week": 3
+      },
+      "owed": -2,
+      "followsYou": true,
+      "youFollow": true,
+      "mutual": true,
+      "inDigest": false
+    },
+    {
+      "handle": "swyx",
+      "score": 11,
+      "inbound": {
+        "reply": 1,
+        "quote": 1,
+        "repost": 1,
+        "like": 1,
+        "total": 4,
+        "week": 0
+      },
+      "outbound": {
+        "total": 3,
+        "week": 0
+      },
+      "owed": -1,
+      "followsYou": true,
+      "youFollow": true,
+      "mutual": true,
+      "inDigest": true
+    },
+    {
+      "handle": "hassantsyed",
+      "score": 10,
+      "inbound": {
+        "reply": 0,
+        "quote": 1,
+        "repost": 0,
+        "like": 1,
+        "total": 2,
+        "week": 2
+      },
+      "outbound": {
+        "total": 1,
+        "week": 1
+      },
+      "owed": 0,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "jomulr",
+      "score": 10,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 4,
+        "total": 5,
+        "week": 1
+      },
+      "outbound": {
+        "total": 2,
+        "week": 2
+      },
+      "owed": -1,
+      "followsYou": true,
+      "youFollow": true,
+      "mutual": true,
+      "inDigest": false
+    },
+    {
+      "handle": "AllanatrixQ",
+      "score": 10,
+      "inbound": {
+        "reply": 3,
+        "quote": 0,
+        "repost": 0,
+        "like": 1,
+        "total": 4,
+        "week": 0
+      },
+      "outbound": {
+        "total": 1,
+        "week": 0
+      },
+      "owed": 2,
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "khademinori",
+      "score": 9,
+      "inbound": {
+        "reply": 0,
+        "quote": 0,
+        "repost": 0,
+        "like": 7,
+        "total": 7,
+        "week": 2
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 0,
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "importdhruv",
+      "score": 9,
+      "inbound": {
+        "reply": 0,
+        "quote": 0,
+        "repost": 1,
+        "like": 5,
+        "total": 6,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 0,
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "guysnovelutumba",
+      "score": 9,
+      "inbound": {
+        "reply": 0,
+        "quote": 0,
+        "repost": 3,
+        "like": 0,
+        "total": 3,
+        "week": 0
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 0,
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "kevin_t_ngo",
+      "score": 9,
+      "inbound": {
+        "reply": 3,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 3,
+        "week": 0
+      },
+      "outbound": {
+        "total": 8,
+        "week": 0
+      },
+      "owed": -5,
+      "followsYou": false,
+      "youFollow": true,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "0utloop",
+      "score": 8,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 1,
+        "total": 2,
+        "week": 2
+      },
+      "outbound": {
+        "total": 1,
+        "week": 1
+      },
+      "owed": 0,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "brando_sui",
+      "score": 8,
+      "inbound": {
+        "reply": 0,
+        "quote": 0,
+        "repost": 1,
+        "like": 1,
+        "total": 2,
+        "week": 2
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 0,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "eugeneyan",
+      "score": 8,
+      "inbound": {
+        "reply": 0,
+        "quote": 0,
+        "repost": 1,
+        "like": 1,
+        "total": 2,
+        "week": 2
+      },
+      "outbound": {
+        "total": 1,
+        "week": 1
+      },
+      "owed": -1,
+      "followsYou": false,
+      "youFollow": true,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "inventcures",
+      "score": 8,
+      "inbound": {
+        "reply": 0,
+        "quote": 0,
+        "repost": 1,
+        "like": 1,
+        "total": 2,
+        "week": 2
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 0,
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "Jadu100x",
+      "score": 8,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 1,
+        "total": 2,
+        "week": 2
+      },
+      "outbound": {
+        "total": 1,
+        "week": 1
+      },
+      "owed": 0,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "JeremyNguyenPhD",
+      "score": 8,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 1,
+        "total": 2,
+        "week": 2
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "Joshua_Skootsky",
+      "score": 8,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 1,
+        "total": 2,
+        "week": 2
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "Yukisato200",
+      "score": 8,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 1,
+        "total": 2,
+        "week": 2
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "ahmemuhsaun",
+      "score": 8,
+      "inbound": {
+        "reply": 0,
+        "quote": 1,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "HeatherRasley",
+      "score": 8,
+      "inbound": {
+        "reply": 0,
+        "quote": 1,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "LiuLawrence45",
+      "score": 8,
+      "inbound": {
+        "reply": 0,
+        "quote": 1,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "sachholden",
+      "score": 8,
+      "inbound": {
+        "reply": 0,
+        "quote": 1,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "thewinstonhsiao",
+      "score": 8,
+      "inbound": {
+        "reply": 0,
+        "quote": 1,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "KungPou40786",
+      "score": 8,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 1,
+        "like": 2,
+        "total": 4,
+        "week": 0
+      },
+      "outbound": {
+        "total": 1,
+        "week": 0
+      },
+      "owed": 0,
+      "followsYou": true,
+      "youFollow": true,
+      "mutual": true,
+      "inDigest": false
+    },
+    {
+      "handle": "ArmataGame",
+      "score": 7,
+      "inbound": {
+        "reply": 2,
+        "quote": 0,
+        "repost": 0,
+        "like": 1,
+        "total": 3,
+        "week": 0
+      },
+      "outbound": {
+        "total": 3,
+        "week": 0
+      },
+      "owed": -1,
+      "followsYou": false,
+      "youFollow": true,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "beingmehzad",
+      "score": 7,
+      "inbound": {
+        "reply": 0,
+        "quote": 0,
+        "repost": 0,
+        "like": 7,
+        "total": 7,
+        "week": 0
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 0,
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "epichrisis",
+      "score": 7,
+      "inbound": {
+        "reply": 2,
+        "quote": 0,
+        "repost": 0,
+        "like": 1,
+        "total": 3,
+        "week": 0
+      },
+      "outbound": {
+        "total": 2,
+        "week": 0
+      },
+      "owed": 0,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "GenAI_is_real",
+      "score": 7,
+      "inbound": {
+        "reply": 0,
+        "quote": 1,
+        "repost": 0,
+        "like": 3,
+        "total": 4,
+        "week": 0
+      },
+      "outbound": {
+        "total": 1,
+        "week": 0
+      },
+      "owed": 0,
+      "followsYou": true,
+      "youFollow": true,
+      "mutual": true,
+      "inDigest": false
+    },
+    {
+      "handle": "YuchenHe07",
+      "score": 7,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 1,
+        "like": 1,
+        "total": 3,
+        "week": 0
+      },
+      "outbound": {
+        "total": 1,
+        "week": 0
+      },
+      "owed": 0,
+      "followsYou": false,
+      "youFollow": true,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "Aayushchaubey05",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "Adojz",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "AnthonySunAI",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "anthropeusthai",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "ArasakaTechnica",
+      "score": 6,
+      "inbound": {
+        "reply": 0,
+        "quote": 0,
+        "repost": 1,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 0,
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "BobCaoyawen",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "botzero_net",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "bowtiedtechguy",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "BrennanWoodruff",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "cajpany",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "DerMannCodes",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "dotgva",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "dumbledore7673",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "EsPeeKid",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "gabegreenberg",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "gr8friendlawyer",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "ifonlyalabama",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "itzikadzia",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "jaesmeta",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 2,
+        "week": 2
+      },
+      "owed": -1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "joeyaxiz",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "jon_wingfield",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "JustinLin610",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 1,
+        "week": 1
+      },
+      "owed": 0,
+      "followsYou": true,
+      "youFollow": true,
+      "mutual": true,
+      "inDigest": true
+    },
+    {
+      "handle": "justintime277",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "madhavjha",
+      "score": 6,
+      "inbound": {
+        "reply": 0,
+        "quote": 0,
+        "repost": 1,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 0,
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "Matt54333",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "mav3ri3k",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "minatraces",
+      "score": 6,
+      "inbound": {
+        "reply": 0,
+        "quote": 0,
+        "repost": 1,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 0,
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "nakularora",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "netsaleco",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "nugalaxyhq",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    },
+    {
+      "handle": "PatBergie",
+      "score": 6,
+      "inbound": {
+        "reply": 1,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 1
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false
+    }
+  ],
+  "errors": null
+}

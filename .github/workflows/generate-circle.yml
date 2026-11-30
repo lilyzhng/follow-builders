@@ -1,0 +1,52 @@
+name: Generate Weekly Circle
+
+on:
+  schedule:
+    # Intent: Monday morning PT. Nominal 15:23 UTC (7:23 AM PST); scheduled crons in this
+    # repo drift ~95 min late, so it lands around 9 AM PT. Odd minute on purpose.
+    - cron: '23 15 * * 1'
+  workflow_dispatch:
+
+concurrency:
+  group: generate-circle
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    # The generator waits out X rate-limit windows (up to 16 min each) instead of dropping data.
+    timeout-minutes: 90
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Unit tests
+        run: cd scripts && node --test circle-lib.test.js
+
+      - name: Rank the circle and pull this week's tweets
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          # Optional. All four are needed to count likes; without them the feed says likes are off.
+          TWITTER_API_KEY: ${{ secrets.TWITTER_API_KEY }}
+          TWITTER_API_SECRET: ${{ secrets.TWITTER_API_SECRET }}
+          TWITTER_ACCESS_TOKEN: ${{ secrets.TWITTER_ACCESS_TOKEN }}
+          TWITTER_ACCESS_SECRET: ${{ secrets.TWITTER_ACCESS_SECRET }}
+        run: cd scripts && node generate-circle.js
+
+      - name: Commit and push the circle feed
+        run: |
+          mkdir -p archive
+          cp feed-circle.json "archive/circle-$(TZ=America/Los_Angeles date +%F).json"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add feed-circle.json archive/
+          git diff --cached --quiet || git commit -m "chore: update circle feed [skip ci]"
+          # The daily feed job pushes to the same branch; rebase so a near-simultaneous push does not reject this one.
+          git pull --rebase
+          git push
