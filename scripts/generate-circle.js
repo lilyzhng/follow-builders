@@ -1,14 +1,18 @@
 #!/usr/bin/env node
 
 // ============================================================================
-// Follow Builders — Weekly Circle
+// Follow Builders — Circle
 // ============================================================================
-// Ranks who interacted with one account over the last few weeks (replies and
-// mentions, quotes, reposts, and likes when user-level keys are set), marks
-// mutuals and who is owed a reply, then pulls this week's tweets from the top
-// people so there is something concrete to reply to. Writes feed-circle.json.
+// Sorts the people around one account into relationship tabs (going well, owed
+// a reply, still reaching out, gone quiet, big accounts) and pulls their recent
+// posts so there is something concrete to reply to. Writes feed-circle.json.
 //
 // Usage: node generate-circle.js [--output ../feed-circle.json]
+//                                [--tweets-only] [--raw <file>]
+//   --tweets-only  keep the people already in the feed, refresh only their posts
+//                  (the daily run; no like, repost or quote lookups)
+//   --raw <file>   replay the collected X data from <file> if it exists, else
+//                  collect it and save it there (debugging without new X reads)
 // Env:   X_BEARER_TOKEN (required)
 //        TWITTER_API_KEY, TWITTER_API_SECRET, TWITTER_ACCESS_TOKEN,
 //        TWITTER_ACCESS_SECRET (optional, all four needed to read likes)
@@ -18,19 +22,24 @@
 // ============================================================================
 
 import { readFile, writeFile } from 'fs/promises';
+import { existsSync } from 'fs';
 import { join } from 'path';
-import { aggregateInbound, rankCircle, tallyOutbound, pickTweets, oauth1Header } from './circle-lib.js';
+import {
+  aggregateInbound, rankCircle, tallyOutbound, pickTweets, classify, buildTabs, oauth1Header,
+} from './circle-lib.js';
 
 const X_API_BASE = 'https://api.x.com/2';
 const DAY_MS = 86400 * 1000;
 const STALE_REACHBACK_DAYS = 3;
-const TAIL_SIZE = 60;
 const MAX_RATE_WAIT_MS = 16 * 60 * 1000;
+const MAX_FOLLOWER_LOOKUPS = 300;
 const SCRIPT_DIR = decodeURIComponent(new URL('.', import.meta.url).pathname);
 
 const args = process.argv.slice(2);
 const argValue = (flag, fallback) => { const i = args.indexOf(flag); return i !== -1 ? args[i + 1] : fallback; };
 const OUTPUT = argValue('--output', join(SCRIPT_DIR, '..', 'feed-circle.json'));
+const RAW_PATH = argValue('--raw', null);
+const TWEETS_ONLY = args.includes('--tweets-only');
 
 const readJson = async (rel) => JSON.parse(await readFile(join(SCRIPT_DIR, '..', rel), 'utf-8'));
 const config = await readJson('config/circle.json');
@@ -50,11 +59,12 @@ const windowStart = new Date(NOW - config.windowDays * DAY_MS).toISOString();
 const weekStart = new Date(NOW - config.weekDays * DAY_MS).toISOString();
 const errors = [];
 const lower = (s) => String(s || '').toLowerCase();
+const USER_FIELDS = 'user.fields=name,description,profile_image_url,public_metrics';
 
 // -- X API -------------------------------------------------------------------
 
-// On a rate limit, wait for the window X reports and try once more. The weekly
-// job has no deadline, and a skipped call would silently undercount people.
+// On a rate limit, wait for the window X reports and try once more. The job
+// has no deadline, and a skipped call would silently undercount people.
 async function xGet(path, { userContext = false, retried = false } = {}) {
   const url = `${X_API_BASE}${path}`;
   const auth = userContext ? oauth1Header(url, OAUTH) : `Bearer ${BEARER}`;
@@ -106,11 +116,17 @@ async function sbAll(query) {
   return rows;
 }
 
-// -- Steps -------------------------------------------------------------------
+// -- Collect -----------------------------------------------------------------
 
-async function fetchOwnTweets(me) {
+async function fetchMe() {
+  const me = (await xGet(`/users/by/username/${config.handle}?user.fields=public_metrics`)).data;
+  if (!me) { console.error(`User @${config.handle} not found`); process.exit(1); }
+  return me;
+}
+
+async function fetchOwnTweets(me, since) {
   const pages = await xPages(
-    `/users/${me.id}/tweets?max_results=100&start_time=${windowStart}` +
+    `/users/${me.id}/tweets?max_results=100&start_time=${since}` +
     `&tweet.fields=created_at,public_metrics,referenced_tweets,in_reply_to_user_id` +
     `&expansions=in_reply_to_user_id,referenced_tweets.id.author_id&user.fields=username`,
     { maxPages: 10 },
@@ -141,27 +157,24 @@ async function fetchOwnTweets(me) {
   return out;
 }
 
-async function fetchReplyEvents() {
+// Every stored reply or mention, all time: the window's ones become events, the
+// rest tell us who used to show up.
+async function fetchMentions() {
   const rows = await sbAll(
-    `twitter_reachbacks?select=tweet_id,author_handle,text,created_at&created_at=gte.${windowStart}&order=created_at.desc`,
+    'twitter_reachbacks?select=tweet_id,author_handle,author_followers,text,created_at&order=created_at.desc',
   );
   const newest = rows[0] ? Date.parse(rows[0].created_at) : 0;
   if (NOW - newest > STALE_REACHBACK_DAYS * DAY_MS) {
     errors.push(`Replies look stale: newest stored mention is ${rows[0]?.created_at || 'missing'}. Check the daily twitter-eval snapshot.`);
   }
-  return rows.map((r) => ({
-    id: r.tweet_id,
-    handle: r.author_handle,
-    kind: 'reply',
-    at: r.created_at,
-    text: r.text,
-    url: `https://x.com/${r.author_handle}/status/${r.tweet_id}`,
-  }));
+  return rows;
 }
 
-// Reposts, quotes and likes on the account's own most-engaged posts.
-async function fetchEngagementEvents(me, ownTweets, seenIds) {
+// Reposts, quotes and likes on the account's own most-engaged posts. Also
+// records the follower count of everyone seen, into followerCounts.
+async function fetchEngagementEvents(me, ownTweets, seenIds, followerCounts) {
   const events = [];
+  const note = (u) => { followerCounts[lower(u.username)] = u.public_metrics?.followers_count ?? null; };
   const originals = ownTweets.filter((t) => t.kind === 'post' || t.kind === 'quote');
   const top = (field) => originals.filter((t) => t[field] > 0).sort((a, b) => b[field] - a[field]).slice(0, config.engagementTweetCap);
   const guarded = async (label, tweet, fn) => {
@@ -170,25 +183,26 @@ async function fetchEngagementEvents(me, ownTweets, seenIds) {
 
   for (const t of top('reposts')) {
     await guarded('reposts', t, async () => {
-      const pages = await xPages(`/tweets/${t.id}/retweeted_by?max_results=100&user.fields=username`, { maxPages: 3 });
-      for (const u of pages.flatMap((p) => p.data || [])) events.push({ handle: u.username, kind: 'repost', at: t.createdAt });
+      const pages = await xPages(`/tweets/${t.id}/retweeted_by?max_results=100&user.fields=public_metrics`, { maxPages: 3 });
+      for (const u of pages.flatMap((p) => p.data || [])) { note(u); events.push({ handle: u.username, kind: 'repost', at: t.createdAt }); }
     });
   }
 
   for (const t of top('quotes')) {
     await guarded('quotes', t, async () => {
       const pages = await xPages(
-        `/tweets/${t.id}/quote_tweets?max_results=100&tweet.fields=created_at,referenced_tweets&expansions=author_id&user.fields=username`,
+        `/tweets/${t.id}/quote_tweets?max_results=100&tweet.fields=created_at,referenced_tweets&expansions=author_id&user.fields=public_metrics`,
         { maxPages: 2 },
       );
       for (const page of pages) {
-        const users = Object.fromEntries((page.includes?.users || []).map((u) => [u.id, u.username]));
+        const users = Object.fromEntries((page.includes?.users || []).map((u) => [u.id, u]));
         for (const q of page.data || []) {
-          const handle = users[q.author_id];
+          const author = users[q.author_id];
           // The endpoint also returns plain reposts of a quote; those are already counted as reposts.
           const isRepost = (q.referenced_tweets || []).some((r) => r.type === 'retweeted');
-          if (!handle || isRepost || seenIds.has(q.id)) continue;
-          events.push({ handle, kind: 'quote', at: q.created_at, text: q.text, url: `https://x.com/${handle}/status/${q.id}` });
+          if (!author || isRepost || seenIds.has(q.id)) continue;
+          note(author);
+          events.push({ handle: author.username, kind: 'quote', at: q.created_at, text: q.text, url: `https://x.com/${author.username}/status/${q.id}` });
         }
       }
     });
@@ -197,49 +211,57 @@ async function fetchEngagementEvents(me, ownTweets, seenIds) {
   if (HAS_OAUTH) {
     for (const t of top('likes')) {
       await guarded('likes', t, async () => {
-        const pages = await xPages(`/tweets/${t.id}/liking_users?max_results=100&user.fields=username`, { maxPages: 3, userContext: true });
-        for (const u of pages.flatMap((p) => p.data || [])) events.push({ handle: u.username, kind: 'like', at: t.createdAt });
+        const pages = await xPages(`/tweets/${t.id}/liking_users?max_results=100&user.fields=public_metrics`, { maxPages: 3, userContext: true });
+        for (const u of pages.flatMap((p) => p.data || [])) { note(u); events.push({ handle: u.username, kind: 'like', at: t.createdAt }); }
       });
     }
   }
   return events.filter((e) => lower(e.handle) !== lower(me.username));
 }
 
-async function fetchFollowerSet() {
+async function fetchFollowerHandles() {
   const rows = await sbAll('twitter_followers?select=handle,last_seen&order=handle');
   const newest = rows.map((r) => r.last_seen).filter(Boolean).sort().pop();
-  if (!newest) { errors.push('No stored followers: cannot mark who follows the account.'); return new Set(); }
+  if (!newest) { errors.push('No stored followers: cannot mark who follows the account.'); return []; }
   // Keep anyone seen in the two days before the latest snapshot, so one partial snapshot does not drop real followers.
   const floor = new Date(Date.parse(newest) - 2 * DAY_MS).toISOString().slice(0, 10);
-  return new Set(rows.filter((r) => r.last_seen >= floor).map((r) => lower(r.handle)));
-}
-
-async function fetchFollowingSet(me) {
-  const pages = await xPages(`/users/${me.id}/following?max_results=1000&user.fields=username`, { maxPages: 5 });
-  return new Set(pages.flatMap((p) => p.data || []).map((u) => lower(u.username)));
+  return rows.filter((r) => r.last_seen >= floor).map((r) => lower(r.handle));
 }
 
 async function fetchProfiles(handles) {
   const profiles = {};
   for (let i = 0; i < handles.length; i += 100) {
-    const data = await xGet(
-      `/users/by?usernames=${handles.slice(i, i + 100).join(',')}&user.fields=name,description,profile_image_url,public_metrics`,
-    );
+    const data = await xGet(`/users/by?usernames=${handles.slice(i, i + 100).join(',')}&${USER_FIELDS}`);
     for (const u of data.data || []) profiles[lower(u.username)] = u;
   }
   return profiles;
 }
 
-async function fetchWeekTweets(profile, repliedTo) {
+// Everything the ranking needs, gathered once. Saved to --raw for replay.
+async function collect() {
+  const me = await fetchMe();
+  const ownTweets = await fetchOwnTweets(me, windowStart);
+  const mentions = await fetchMentions();
+  const followerCounts = {};
+  for (const m of mentions) followerCounts[lower(m.author_handle)] ??= m.author_followers ?? null;
+  const windowMentions = mentions.filter((m) => m.created_at >= windowStart);
+  const engagementEvents = await fetchEngagementEvents(me, ownTweets, new Set(windowMentions.map((m) => m.tweet_id)), followerCounts);
+  const followerHandles = await fetchFollowerHandles();
+  const followingPages = await xPages(`/users/${me.id}/following?max_results=1000&${USER_FIELDS}`, { maxPages: 5 });
+  const profiles = Object.fromEntries(followingPages.flatMap((p) => p.data || []).map((u) => [lower(u.username), u]));
+  return { ownTweets, mentions, engagementEvents, followerCounts, followerHandles, following: Object.keys(profiles), profiles };
+}
+
+async function fetchRecentTweets(person, repliedTo) {
   const data = await xGet(
-    `/users/${profile.id}/tweets?max_results=10&exclude=replies,retweets&start_time=${weekStart}` +
+    `/users/${person.id}/tweets?max_results=10&exclude=replies,retweets&start_time=${weekStart}` +
     `&tweet.fields=created_at,public_metrics,note_tweet`,
   );
   const tweets = (data.data || []).map((t) => ({
     id: t.id,
     text: t.note_tweet?.text || t.text,
     createdAt: t.created_at,
-    url: `https://x.com/${profile.username}/status/${t.id}`,
+    url: `https://x.com/${person.handle}/status/${t.id}`,
     likes: t.public_metrics?.like_count || 0,
     replies: t.public_metrics?.reply_count || 0,
     views: t.public_metrics?.impression_count || 0,
@@ -247,74 +269,135 @@ async function fetchWeekTweets(profile, repliedTo) {
   return pickTweets(tweets, { limit: config.tweetsPerPerson, repliedTo });
 }
 
-// -- Main --------------------------------------------------------------------
-
-const me = (await xGet(`/users/by/username/${config.handle}?user.fields=public_metrics`)).data;
-if (!me) { console.error(`User @${config.handle} not found`); process.exit(1); }
-
-const ownTweets = await fetchOwnTweets(me);
-const replyEvents = await fetchReplyEvents();
-const engagementEvents = await fetchEngagementEvents(me, ownTweets, new Set(replyEvents.map((e) => e.id)));
-
-const scoring = { now: NOW, weekDays: config.weekDays, weights: config.weights, recentMultiplier: config.recentMultiplier };
-const people = aggregateInbound([...replyEvents, ...engagementEvents], { ...scoring, exclude: [...config.exclude, config.handle] });
-const { outbound, repliedTo } = tallyOutbound(ownTweets, { now: NOW, weekDays: config.weekDays, self: config.handle });
-const ranked = rankCircle(people, outbound, scoring);
-
-const [followers, following, defaults, extras] = await Promise.all([
-  fetchFollowerSet(),
-  fetchFollowingSet(me),
-  readJson('config/default-sources.json'),
-  readJson('config/extra-sources.json'),
-]);
-const digestHandles = new Set([...(defaults.x_accounts || []), ...(extras.x_accounts || [])].map((a) => lower(a.handle)));
-const flags = (handle) => {
-  const followsYou = followers.has(lower(handle));
-  const youFollow = following.has(lower(handle));
-  return { followsYou, youFollow, mutual: followsYou && youFollow, inDigest: digestHandles.has(lower(handle)) };
-};
-
-const top = ranked.slice(0, config.topN);
-const profiles = await fetchProfiles(top.map((r) => r.handle));
-const topPeople = [];
-for (const row of top) {
-  const profile = profiles[lower(row.handle)];
-  let tweets = [];
-  if (!profile) {
-    errors.push(`@${row.handle}: profile not found (suspended, renamed or deleted).`);
-  } else {
-    try { tweets = await fetchWeekTweets(profile, repliedTo); }
-    catch (e) { errors.push(`@${row.handle} tweets: ${e.message}`); }
+async function attachTweets(people, repliedTo) {
+  for (const person of people) {
+    if (!person.id) continue;
+    try { person.tweets = await fetchRecentTweets(person, repliedTo); }
+    catch (e) { errors.push(`@${person.handle} tweets: ${e.message}`); }
   }
-  topPeople.push({
-    ...row,
-    ...flags(row.handle),
-    name: profile?.name || row.handle,
-    bio: profile?.description || '',
-    avatar: profile?.profile_image_url || null,
-    followers: profile?.public_metrics?.followers_count ?? null,
-    tweets,
-  });
 }
 
-const feed = {
+async function save(feed) {
+  feed.errors = errors.length ? errors : null;
+  await writeFile(OUTPUT, JSON.stringify(feed, null, 2));
+}
+
+// -- Daily: refresh posts only -----------------------------------------------
+
+if (TWEETS_ONLY) {
+  const feed = JSON.parse(await readFile(OUTPUT, 'utf-8'));
+  const me = await fetchMe();
+  const { repliedTo } = tallyOutbound(await fetchOwnTweets(me, weekStart), { now: NOW, weekDays: config.weekDays, self: config.handle });
+  await attachTweets(feed.people, repliedTo);
+  feed.tweetsAt = new Date(NOW).toISOString();
+  await save(feed);
+  console.error(`Circle: refreshed posts for ${feed.people.length} people` + (errors.length ? `, ${errors.length} warnings` : ''));
+  process.exit(0);
+}
+
+// -- Weekly: rebuild the tabs ------------------------------------------------
+
+let raw;
+if (RAW_PATH && existsSync(RAW_PATH)) {
+  raw = JSON.parse(await readFile(RAW_PATH, 'utf-8'));
+} else {
+  raw = await collect();
+  if (RAW_PATH) await writeFile(RAW_PATH, JSON.stringify(raw));
+}
+const { ownTweets, mentions, engagementEvents, followerCounts, profiles } = raw;
+
+const excluded = new Set([...config.exclude, config.handle].map(lower));
+const replyEvents = mentions.filter((m) => m.created_at >= windowStart).map((m) => ({
+  handle: m.author_handle,
+  kind: 'reply',
+  at: m.created_at,
+  text: m.text,
+  url: `https://x.com/${m.author_handle}/status/${m.tweet_id}`,
+}));
+const history = {};
+for (const m of mentions) history[lower(m.author_handle)] = (history[lower(m.author_handle)] || 0) + 1;
+
+const scoring = { now: NOW, weekDays: config.weekDays, weights: config.weights, recentMultiplier: config.recentMultiplier };
+const inbound = aggregateInbound([...replyEvents, ...engagementEvents], { ...scoring, exclude: [...excluded] });
+const { outbound, repliedTo } = tallyOutbound(ownTweets, { now: NOW, weekDays: config.weekDays, self: config.handle });
+const ranked = rankCircle(inbound, outbound, scoring);
+
+const followers = new Set(raw.followerHandles);
+const following = new Set(raw.following);
+const defaults = await readJson('config/default-sources.json');
+const extras = await readJson('config/extra-sources.json');
+const digestHandles = new Set([...(defaults.x_accounts || []), ...(extras.x_accounts || [])].map((a) => lower(a.handle)));
+
+// Add the people with no inbound activity in the window: those the account
+// reached out to, its mutuals, and anyone who replied before the window.
+const cased = {};
+for (const t of ownTweets) if (t.targetHandle) cased[lower(t.targetHandle)] = t.targetHandle;
+for (const m of mentions) cased[lower(m.author_handle)] = m.author_handle;
+for (const [h, u] of Object.entries(profiles)) cased[h] = u.username;
+const rankedHandles = new Set(ranked.map((r) => lower(r.handle)));
+const mutualHandles = [...following].filter((h) => followers.has(h));
+const silent = [...new Set([...Object.keys(outbound), ...Object.keys(history), ...mutualHandles])]
+  .filter((h) => !rankedHandles.has(h) && !excluded.has(h))
+  .map((h) => ({
+    handle: cased[h] || h,
+    score: 0,
+    inbound: { reply: 0, quote: 0, repost: 0, like: 0, total: 0, week: 0 },
+    outbound: outbound[h] || { total: 0, week: 0 },
+    owed: 0,
+    lastInteraction: null,
+  }));
+
+// Follower counts decide the tabs. Look up the ones no earlier call returned.
+const followerOf = (h) => profiles[h]?.public_metrics?.followers_count ?? followerCounts[h] ?? null;
+const worded = (r) => r.inbound.reply + r.inbound.quote + r.inbound.repost + r.outbound.total;
+const unknown = [...ranked, ...silent].filter((r) => worded(r) > 0).map((r) => lower(r.handle))
+  .filter((h) => followerOf(h) == null).slice(0, MAX_FOLLOWER_LOOKUPS);
+Object.assign(profiles, await fetchProfiles(unknown));
+
+const rows = [...ranked, ...silent].map((row) => {
+  const h = lower(row.handle);
+  const followsYou = followers.has(h);
+  const youFollow = following.has(h);
+  const mutual = followsYou && youFollow;
+  return {
+    ...row,
+    followsYou,
+    youFollow,
+    mutual,
+    inDigest: digestHandles.has(h),
+    followers: followerOf(h),
+    history: history[h] || 0,
+    status: classify({ inbound: row.inbound, outbound: row.outbound, mutual, history: history[h] || 0 }),
+  };
+});
+
+const { tabs, counts } = buildTabs(rows, config);
+const shownHandles = new Set(Object.values(tabs).flat().map(lower));
+const shown = rows.filter((r) => shownHandles.has(lower(r.handle)));
+Object.assign(profiles, await fetchProfiles(shown.map((r) => lower(r.handle)).filter((h) => !profiles[h])));
+
+// An account that no longer resolves (suspended, renamed or deleted) is left out.
+const feedPeople = shown.filter((row) => profiles[lower(row.handle)]).map((row) => {
+  const profile = profiles[lower(row.handle)];
+  return { ...row, id: profile.id, name: profile.name, bio: profile.description || '', avatar: profile.profile_image_url || null, tweets: [] };
+});
+const resolved = new Set(feedPeople.map((p) => p.handle));
+for (const name of Object.keys(tabs)) tabs[name] = tabs[name].filter((h) => resolved.has(h));
+await attachTweets(feedPeople, repliedTo);
+
+await save({
   generatedAt: new Date(NOW).toISOString(),
+  tweetsAt: new Date(NOW).toISOString(),
   handle: config.handle,
   windowDays: config.windowDays,
   weekDays: config.weekDays,
-  weights: config.weights,
+  freshHours: config.freshHours,
+  minFollowers: config.minFollowers,
+  bigAccountFollowers: config.bigAccountFollowers,
   signals: { replies: true, quotes: true, reposts: true, likes: HAS_OAUTH },
-  stats: {
-    peopleInWindow: ranked.length,
-    interactionsInWindow: ranked.reduce((s, r) => s + r.inbound.total, 0),
-    ownTweetsInWindow: ownTweets.length,
-  },
-  people: topPeople,
-  others: ranked.slice(config.topN, config.topN + TAIL_SIZE).map((r) => ({
-    handle: r.handle, score: r.score, inbound: r.inbound, outbound: r.outbound, owed: r.owed, ...flags(r.handle),
-  })),
-  errors: errors.length ? errors : null,
-};
-
-await writeFile(OUTPUT, JSON.stringify(feed, null, 2));
-console.error(`Circle: ${ranked.length} people, top ${topPeople.length} written to ${OUTPUT}` + (errors.length ? `, ${errors.length} warnings` : ''));
+  stats: { peopleInWindow: ranked.length, interactionsInWindow: ranked.reduce((s, r) => s + r.inbound.total, 0) },
+  tabs,
+  counts,
+  people: feedPeople,
+});
+console.error(`Circle: ${rows.filter((r) => r.status).length} relationships, ${feedPeople.length} shown, written to ${OUTPUT}` + (errors.length ? `, ${errors.length} warnings` : ''));

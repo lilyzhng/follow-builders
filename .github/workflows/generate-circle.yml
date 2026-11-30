@@ -1,11 +1,19 @@
-name: Generate Weekly Circle
+name: Generate Circle
 
 on:
   schedule:
-    # Intent: Monday morning PT. Nominal 15:23 UTC (7:23 AM PST); scheduled crons in this
-    # repo drift ~95 min late, so it lands around 9 AM PT. Odd minute on purpose.
-    - cron: '23 15 * * 1'
+    # Every day: refresh the posts of the people already on the page (cheap, timeline reads only).
+    # Mondays: also rebuild who is on the page (likes, reposts, quotes, relationship tabs).
+    # Nominal 15:23 UTC (7:23 AM PST); scheduled crons in this repo drift ~95 min late,
+    # so it lands around 9 AM PT. Odd minute on purpose.
+    - cron: '23 15 * * *'
   workflow_dispatch:
+    inputs:
+      mode:
+        description: 'full = rebuild the tabs, tweets = refresh posts only'
+        type: choice
+        options: [full, tweets]
+        default: full
 
 concurrency:
   group: generate-circle
@@ -29,7 +37,7 @@ jobs:
       - name: Unit tests
         run: cd scripts && node --test circle-lib.test.js
 
-      - name: Rank the circle and pull this week's tweets
+      - name: Build the circle feed
         env:
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
           # Optional. All four are needed to count likes; without them the feed says likes are off.
@@ -37,15 +45,26 @@ jobs:
           TWITTER_API_SECRET: ${{ secrets.TWITTER_API_SECRET }}
           TWITTER_ACCESS_TOKEN: ${{ secrets.TWITTER_ACCESS_TOKEN }}
           TWITTER_ACCESS_SECRET: ${{ secrets.TWITTER_ACCESS_SECRET }}
-        run: cd scripts && node generate-circle.js
+          MODE: ${{ inputs.mode }}
+        run: |
+          # Scheduled runs: full on Mondays (PT), posts only on other days.
+          if [ -z "$MODE" ]; then
+            if [ "$(TZ=America/Los_Angeles date +%u)" = "1" ]; then MODE=full; else MODE=tweets; fi
+          fi
+          echo "mode: $MODE"
+          cd scripts
+          if [ "$MODE" = "full" ]; then node generate-circle.js; else node generate-circle.js --tweets-only; fi
 
       - name: Commit and push the circle feed
         run: |
-          mkdir -p archive
-          cp feed-circle.json "archive/circle-$(TZ=America/Los_Angeles date +%F).json"
+          if [ "$(TZ=America/Los_Angeles date +%u)" = "1" ]; then
+            mkdir -p archive
+            cp feed-circle.json "archive/circle-$(TZ=America/Los_Angeles date +%F).json"
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add feed-circle.json archive/
+          git add feed-circle.json
+          [ -d archive ] && git add archive/
           git diff --cached --quiet || git commit -m "chore: update circle feed [skip ci]"
           # The daily feed job pushes to the same branch; rebase so a near-simultaneous push does not reject this one.
           git pull --rebase

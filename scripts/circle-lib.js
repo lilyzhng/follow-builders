@@ -89,6 +89,59 @@ export function tallyOutbound(ownTweets, { now, weekDays, self }) {
   return { outbound, repliedTo };
 }
 
+// Where a relationship stands over the window. "Worded" inbound = replies,
+// quotes and reposts; likes alone do not count as a conversation.
+//   well     both sides showed up at least twice
+//   owe      they showed up more than the account answered
+//   reaching the account showed up at least as much as they did (they have not matched it yet)
+//   quiet    nothing either way in the window, but connected (mutual or earlier history)
+// Returns null for someone with no activity and no connection.
+export function classify({ inbound, outbound, mutual, history }) {
+  const theirs = inbound.reply + inbound.quote + inbound.repost;
+  const mine = outbound.total;
+  if (theirs >= 2 && mine >= 2) return 'well';
+  if (theirs > mine) return 'owe';
+  if (mine > 0) return 'reaching';
+  return mutual || history > 0 ? 'quiet' : null;
+}
+
+const byFollowers = (a, b) => (b.followers ?? -1) - (a.followers ?? -1) || b.score - a.score || a.handle.localeCompare(b.handle);
+const worded = (r) => r.inbound.reply + r.inbound.quote + r.inbound.repost;
+// How much someone has ever shown up: all-time replies plus this window's quotes and reposts.
+const warmth = (r) => (r.history || 0) + r.inbound.quote + r.inbound.repost;
+
+// Builds the page's tabs from rows carrying { status, followers, score, history, inbound, outbound }.
+//   big       accounts over bigAccountFollowers with a real connection (they showed up at
+//             least once, or are a mutual), warmest first: the realistic ones to deepen
+//   owe       biggest accounts first
+//   reaching  the ones the account invested in most first
+//   quiet     the ones who used to show up most first
+//   well      highest score first, any size
+// owe, reaching and quiet hide accounts under minFollowers. Returns each tab's top
+// handles and its full count.
+export function buildTabs(rows, { listSize, minFollowers, bigAccountFollowers }) {
+  const known = rows.filter((r) => r.status);
+  const sized = (r) => (r.followers ?? 0) >= minFollowers;
+  const connected = (r) => r.mutual || warmth(r) > 0 || worded(r) > 0;
+  const lists = {
+    big: known.filter((r) => (r.followers ?? 0) >= bigAccountFollowers && connected(r))
+      .sort((a, b) => warmth(b) - warmth(a) || byFollowers(a, b)),
+    owe: known.filter((r) => r.status === 'owe' && sized(r)).sort(byFollowers),
+    reaching: known.filter((r) => r.status === 'reaching' && sized(r))
+      .sort((a, b) => b.outbound.total - a.outbound.total || byFollowers(a, b)),
+    quiet: known.filter((r) => r.status === 'quiet' && sized(r))
+      .sort((a, b) => (b.history || 0) - (a.history || 0) || byFollowers(a, b)),
+    well: known.filter((r) => r.status === 'well').sort((a, b) => b.score - a.score || byFollowers(a, b)),
+  };
+  const tabs = {};
+  const counts = {};
+  for (const [name, list] of Object.entries(lists)) {
+    tabs[name] = list.slice(0, listSize).map((r) => r.handle);
+    counts[name] = list.length;
+  }
+  return { tabs, counts };
+}
+
 // Newest first: a reply lands best on a fresh tweet.
 export function pickTweets(tweets, { limit, repliedTo = new Set() }) {
   return [...tweets]
