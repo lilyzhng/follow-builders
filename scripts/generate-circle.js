@@ -26,7 +26,7 @@ import { readFile, writeFile } from 'fs/promises';
 import { existsSync } from 'fs';
 import { join } from 'path';
 import {
-  aggregateInbound, rankCircle, tallyOutbound, pickTweets, classify, buildTabs, oauth1Header,
+  aggregateInbound, rankCircle, tallyOutbound, pickTweets, classify, nextMove, buildTabs, oauth1Header,
 } from './circle-lib.js';
 
 const X_API_BASE = 'https://api.x.com/2';
@@ -34,6 +34,7 @@ const DAY_MS = 86400 * 1000;
 const STALE_REACHBACK_DAYS = 3;
 const MAX_RATE_WAIT_MS = 16 * 60 * 1000;
 const MAX_FOLLOWER_LOOKUPS = 300;
+const MY_LIKES_PAGES = 3;
 const SCRIPT_DIR = decodeURIComponent(new URL('.', import.meta.url).pathname);
 
 const args = process.argv.slice(2);
@@ -253,7 +254,31 @@ async function collect() {
   return { ownTweets, mentions, engagementEvents, followerCounts, followerHandles, following: Object.keys(profiles), profiles };
 }
 
-async function fetchRecentTweets(person, repliedTo) {
+// The account's own recent likes (needs user keys): who it liked, and which tweets.
+// X returns the newest likes first but no like time, so the tweet's own date stands in.
+async function fetchMyLikes(me) {
+  if (!HAS_OAUTH) return { byHandle: {}, names: {}, tweetIds: new Set() };
+  const pages = await xPages(
+    `/users/${me.id}/liked_tweets?max_results=100&tweet.fields=created_at,author_id&expansions=author_id&user.fields=username`,
+    { maxPages: MY_LIKES_PAGES, userContext: true },
+  );
+  const byHandle = {};
+  const names = {};
+  const tweetIds = new Set();
+  for (const page of pages) {
+    const users = Object.fromEntries((page.includes?.users || []).map((u) => [u.id, u.username]));
+    for (const t of page.data || []) {
+      tweetIds.add(t.id);
+      const h = lower(users[t.author_id]);
+      if (!h || h === lower(config.handle) || t.created_at < windowStart) continue;
+      names[h] = users[t.author_id];
+      byHandle[h] = (byHandle[h] || 0) + 1;
+    }
+  }
+  return { byHandle, names, tweetIds };
+}
+
+async function fetchRecentTweets(person, repliedTo, liked) {
   const data = await xGet(
     `/users/${person.id}/tweets?max_results=10&exclude=replies,retweets&start_time=${weekStart}` +
     `&tweet.fields=created_at,public_metrics,note_tweet`,
@@ -267,13 +292,13 @@ async function fetchRecentTweets(person, repliedTo) {
     replies: t.public_metrics?.reply_count || 0,
     views: t.public_metrics?.impression_count || 0,
   }));
-  return pickTweets(tweets, { limit: config.tweetsPerPerson, repliedTo });
+  return pickTweets(tweets, { limit: config.tweetsPerPerson, repliedTo, liked });
 }
 
-async function attachTweets(people, repliedTo) {
+async function attachTweets(people, repliedTo, liked) {
   for (const person of people) {
     if (!person.id) continue;
-    try { person.tweets = await fetchRecentTweets(person, repliedTo); }
+    try { person.tweets = await fetchRecentTweets(person, repliedTo, liked); }
     catch (e) { errors.push(`@${person.handle} tweets: ${e.message}`); }
   }
 }
@@ -289,7 +314,7 @@ if (TWEETS_ONLY) {
   const feed = JSON.parse(await readFile(OUTPUT, 'utf-8'));
   const me = await fetchMe();
   const { repliedTo } = tallyOutbound(await fetchOwnTweets(me, weekStart), { now: NOW, weekDays: config.weekDays, self: config.handle });
-  await attachTweets(feed.people, repliedTo);
+  await attachTweets(feed.people, repliedTo, (await fetchMyLikes(me)).tweetIds);
   feed.tweetsAt = new Date(NOW).toISOString();
   await save(feed);
   console.error(`Circle: refreshed posts for ${feed.people.length} people` + (errors.length ? `, ${errors.length} warnings` : ''));
@@ -306,6 +331,7 @@ if (RAW_PATH && existsSync(RAW_PATH)) {
   if (RAW_PATH) await writeFile(RAW_PATH, JSON.stringify(raw));
 }
 const { ownTweets, mentions, engagementEvents, followerCounts, profiles } = raw;
+const myLikes = await fetchMyLikes(await fetchMe());
 
 // CIRCLE_EXCLUDE (comma-separated handles) adds to the list without naming anyone in this public repo.
 const privateExclude = (process.env.CIRCLE_EXCLUDE || '').split(',').map((h) => h.trim()).filter(Boolean);
@@ -336,10 +362,11 @@ const digestHandles = new Set([...(defaults.x_accounts || []), ...(extras.x_acco
 const cased = {};
 for (const t of ownTweets) if (t.targetHandle) cased[lower(t.targetHandle)] = t.targetHandle;
 for (const m of mentions) cased[lower(m.author_handle)] = m.author_handle;
+Object.assign(cased, myLikes.names);
 for (const [h, u] of Object.entries(profiles)) cased[h] = u.username;
 const rankedHandles = new Set(ranked.map((r) => lower(r.handle)));
 const mutualHandles = [...following].filter((h) => followers.has(h));
-const silent = [...new Set([...Object.keys(outbound), ...Object.keys(history), ...mutualHandles])]
+const silent = [...new Set([...Object.keys(outbound), ...Object.keys(myLikes.byHandle), ...Object.keys(history), ...mutualHandles])]
   .filter((h) => !rankedHandles.has(h) && !excluded.has(h))
   .map((h) => ({
     handle: cased[h] || h,
@@ -352,7 +379,7 @@ const silent = [...new Set([...Object.keys(outbound), ...Object.keys(history), .
 
 // Follower counts decide the tabs. Look up the ones no earlier call returned.
 const followerOf = (h) => profiles[h]?.public_metrics?.followers_count ?? followerCounts[h] ?? null;
-const worded = (r) => r.inbound.reply + r.inbound.quote + r.inbound.repost + r.outbound.total;
+const worded = (r) => r.inbound.reply + r.inbound.quote + r.inbound.repost + r.outbound.total + (myLikes.byHandle[lower(r.handle)] || 0);
 const unknown = [...ranked, ...silent].filter((r) => worded(r) > 0).map((r) => lower(r.handle))
   .filter((h) => followerOf(h) == null).slice(0, MAX_FOLLOWER_LOOKUPS);
 Object.assign(profiles, await fetchProfiles(unknown));
@@ -370,8 +397,11 @@ const rows = [...ranked, ...silent].map((row) => {
     inDigest: digestHandles.has(h),
     followers: followerOf(h),
     history: history[h] || 0,
-    status: classify({ inbound: row.inbound, outbound: row.outbound, mutual, history: history[h] || 0 }),
+    myLikes: myLikes.byHandle[h] || 0,
   };
+}).map((row) => {
+  const status = classify(row);
+  return { ...row, status, move: status === 'owe' ? nextMove(row) : null };
 });
 
 const { tabs, counts } = buildTabs(rows, config);
@@ -386,7 +416,7 @@ const feedPeople = shown.filter((row) => profiles[lower(row.handle)]).map((row) 
 });
 const resolved = new Set(feedPeople.map((p) => p.handle));
 for (const name of Object.keys(tabs)) tabs[name] = tabs[name].filter((h) => resolved.has(h));
-await attachTweets(feedPeople, repliedTo);
+await attachTweets(feedPeople, repliedTo, myLikes.tweetIds);
 
 await save({
   generatedAt: new Date(NOW).toISOString(),
@@ -397,7 +427,7 @@ await save({
   freshHours: config.freshHours,
   minFollowers: config.minFollowers,
   bigAccountFollowers: config.bigAccountFollowers,
-  signals: { replies: true, quotes: true, reposts: true, likes: HAS_OAUTH },
+  signals: { replies: true, quotes: true, reposts: true, likes: HAS_OAUTH, myLikes: HAS_OAUTH },
   stats: { peopleInWindow: ranked.length, interactionsInWindow: ranked.reduce((s, r) => s + r.inbound.total, 0) },
   tabs,
   counts,
