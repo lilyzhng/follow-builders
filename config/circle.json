@@ -4,7 +4,7 @@
   "weekDays": 7,
   "topN": 20,
   "tweetsPerPerson": 4,
-  "engagementTweetCap": 30,
+  "engagementTweetCap": 10,
   "weights": { "reply": 3, "quote": 4, "repost": 3, "like": 1 },
   "recentMultiplier": 2,
   "exclude": ["sotatv_"],
