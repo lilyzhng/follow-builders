@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:40:26.146Z",
+  "generatedAt": "2026-11-30T09:47:02.973Z",
   "lookbackHours": 24,
   "x": [
     {
@@ -9,47 +9,44 @@
       "bio": "Partner at @MenloVentures. Investor: Anthropic, OpenRouter, Modal, Wispr, Pangram, Greptile, Inception, Goodfire.\n\nprior: Glean, Google Search. Cornell CS.",
       "tweets": [
         {
-          "id": "2126919151549837746",
-          "text": "Gotta give it to Aravind. Despite constant speculation about Perplexity, he’s just continues to put his head down and ship.\n\nPast $1B in run rate and kicking! https://t.co/ckrYpqQ4Mj",
-          "createdAt": "2026-11-29T06:00:16.000Z",
-          "url": "https://x.com/deedydas/status/2126919151549837746",
-          "likes": 489,
-          "retweets": 9,
-          "replies": 31,
-          "isQuote": true,
-          "quotedTweetId": "2126900633471246499"
-        },
-        {
-          "id": "2126893128645063077",
-          "text": "why would you ai generate a picture of yourself watching football with your dad https://t.co/6ISRVh9P2F https://t.co/SAr3EdS9a7",
-          "createdAt": "2026-11-29T04:16:52.000Z",
-          "url": "https://x.com/deedydas/status/2126893128645063077",
-          "likes": 3480,
-          "retweets": 61,
-          "replies": 99,
-          "isQuote": true,
-          "quotedTweetId": "2126744131066384840",
-          "media": [
-            {
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYQ9eB7a4AAf6BI.jpg"
-            }
-          ]
-        },
-        {
-          "id": "2126881922303574373",
-          "text": "Food and film might be the biggest cultural artifacts of a nation. Only 6 countries stand out as exceptional outliers on both:\n\n- USA\n- France\n- Italy\n- India\n- Japan\n- South Korea https://t.co/cAP7QJ2Fa2",
-          "createdAt": "2026-11-29T03:32:20.000Z",
-          "url": "https://x.com/deedydas/status/2126881922303574373",
-          "likes": 953,
-          "retweets": 80,
-          "replies": 70,
+          "id": "2127260032601612490",
+          "text": "- Half of all of the profs did undergrad internationally\n- Overall, India and China is half of all the internationals, followed by Canada, Israel and Germany\n- 42% of them had PhDs from either MIT, Berkeley, Stanford or CMU\n\nTop 20 universities for Computer Science considered: MIT, Stanford, CMU, Berkeley, Princeton, Caltech, Cornell, Columbia, Harvard, Penn, UIUC, GTech, UWash, UT Austin, Michigan, UCSD, UMaryland, Purdue, UCLA, UWisconsin\n\nYou can find the raw data here: https://t.co/wSozEElknq",
+          "createdAt": "2026-11-30T04:34:49.000Z",
+          "url": "https://x.com/deedydas/status/2127260032601612490",
+          "likes": 45,
+          "retweets": 3,
+          "replies": 2,
           "isQuote": false,
           "quotedTweetId": null,
           "media": [
             {
               "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYQz1j6bgAAeWW0.jpg"
+              "url": "https://pbs.twimg.com/media/HYWKAjpacAEk70Q.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYWKBXCacAAtxD8.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYWLCm9acAAeUTL.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2127260029866877116",
+          "text": "Half of all the best CS profs in the US are not from here.\n\nThe most common feeder is IIT in India. Those with US undergrads has fallen significantly while China has ballooned to ~26%. \n\nI analyzed ~1500 CS profs at top 20 US unis for CS and here's everything I found: https://t.co/3jBCuae2vU",
+          "createdAt": "2026-11-30T04:34:48.000Z",
+          "url": "https://x.com/deedydas/status/2127260029866877116",
+          "likes": 1015,
+          "retweets": 105,
+          "replies": 63,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYWG5Z-bkAAWEjW.jpg"
             }
           ]
         }
@@ -58,6 +55,6 @@
   ],
   "stats": {
     "xBuilders": 1,
-    "totalTweets": 3
+    "totalTweets": 2
   }
 }

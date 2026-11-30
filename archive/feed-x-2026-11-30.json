@@ -1,0 +1,508 @@
+{
+  "generatedAt": "2026-11-30T09:47:01.031Z",
+  "lookbackHours": 24,
+  "x": [
+    {
+      "source": "x",
+      "name": "alphaXiv",
+      "handle": "askalphaxiv",
+      "bio": "High fidelity research",
+      "tweets": [
+        {
+          "id": "2127319219532333507",
+          "text": "What if you could teach an LLM to control robots entirely through RL in simulation, without ever training it on a physical robot?\n\nThis MIT paper introduces PEAR, a framework that trains Qwen3.8-27B to directly control robots by observing camera images, reasoning about its surroundings, and generating robot-arm movements. Unlike traditional robot learning, it requires no demonstrations or external planning tools, learning through trial and error in simulation.\n\nOn LIBERO, its success rate jumps from 1.6% to 74.4%, approaching frontier proprietary models. What's even more impressive is that it got 60% success across 30 trials on a real dual-arm robot it has never encountered during training.\n\nhttps://t.co/bUuNidQpnc",
+          "createdAt": "2026-11-30T08:30:00.000Z",
+          "url": "https://x.com/askalphaxiv/status/2127319219532333507",
+          "likes": 47,
+          "retweets": 3,
+          "replies": 3,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYWrP1uawAA6Dr0.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2127168982029619394",
+          "text": "Nine days after Levent Alpöge posted his proof of the Riemann hypothesis, Axiom says it has extended the result to two broad families of number fields.\n\nThe original hypothesis predicts how closely the distribution of ordinary primes follows its expected pattern. Axiom claims the corresponding prediction holds for primes in every totally real field and every CM field.\n\nThe Lean proof is public. It builds on Alpöge’s work and takes three published theorems as assumptions.\n\nRead here: https://t.co/nQ5ftVhtwh",
+          "createdAt": "2026-11-29T22:33:00.000Z",
+          "url": "https://x.com/askalphaxiv/status/2127168982029619394",
+          "likes": 628,
+          "retweets": 100,
+          "replies": 18,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYU1_BUaYAA_188.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2127130480512504009",
+          "text": "What if you could turn existing pretrained LLMs into Looped Transformers without training them from scratch, and actually outperform standard fine-tuning?\n\nThis paper proposesLoopRes, extending Attention Residuals so each looped layer attends directly to earlier block outputs. It pairs content keys with trainable loop-aware keys and limits attention to a window of recent loops, so it can tell repeated iterations apart and prevent shortcutting.\n\nAt 2x compute on Qwen3-1.7B-Base, LoopRes improves average pass@1 across math and codeby 29.1% over SFT, while LoopRes on Qwen3-4B-Base even beats SFT on Qwen3-8B-Base across five harder benchmarks.\n\nhttps://t.co/aUoxqXUHsD",
+          "createdAt": "2026-11-29T20:00:01.000Z",
+          "url": "https://x.com/askalphaxiv/status/2127130480512504009",
+          "likes": 388,
+          "retweets": 44,
+          "replies": 13,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYTd7XnaIAAiFvq.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Lee Robinson",
+      "handle": "leerob",
+      "bio": "Product at SpaceX. Previously Cursor and Vercel/Next.js. Helping build @bot.",
+      "tweets": [
+        {
+          "id": "2127205278571721120",
+          "text": "Neon is so excited about everything. Just had a response with \"YES!!!\"\n\nIt's gonna start sending me emojis next isn't it \n\n\"Amazing find ‼️😮\"",
+          "createdAt": "2026-11-30T00:57:14.000Z",
+          "url": "https://x.com/leerob/status/2127205278571721120",
+          "likes": 314,
+          "retweets": 6,
+          "replies": 35,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2127123678395515084",
+          "text": "Over the holidays, I helped some friends and family set up Bot.\n\nIt's interesting to see where they found it helpful (midwest, non technical, light AI usage). This is the first time they've seen AI actually *do things* for them instead of being a better Google.\n\nSome examples:\n\n- Giving it meal ideas, shopping their groceries online, and finding the right ingredients and portions\n- Buying Christmas presents, helping get the best prices and deals, and then tracking the shipping of each\n- Going through years of spam marketing emails and unsubscribing\n- Taking care of annoying parts of their daily life: filling out and submitting bills or forms, etc\n- Helping parents keep of track of their kids schedules and homework\n- Tracking water intake, workouts, and other health things\n\nIt's also interesting that \"setting up\" these tools is really helping people calibrate what they can ask for. Their intuition for what AI can do is likely stuck in the chat era.\n\nIt's easier to ask \"what are the most annoying parts of how you use your computer or phone\" and work backward from there. They can start with small tasks, watch their bots do work for them, and gain trust to try more ambitious things.",
+          "createdAt": "2026-11-29T19:32:59.000Z",
+          "url": "https://x.com/leerob/status/2127123678395515084",
+          "likes": 300,
+          "retweets": 17,
+          "replies": 48,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Swyx",
+      "handle": "swyx",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "tweets": [
+        {
+          "id": "2127281826184265814",
+          "text": "ii dont have to establish my pro ai credentials here, AND i know “the street” is too bearish, but it is their job to do the math. “past predicts future” charts are childish,  ignorant and you can do/deserve better \n\nhttps://t.co/coTMYoGoKo\n\ntalk to a finance guy for 2 seconds",
+          "createdAt": "2026-11-30T06:01:25.000Z",
+          "url": "https://x.com/swyx/status/2127281826184265814",
+          "likes": 2,
+          "retweets": 0,
+          "replies": 4,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2127263202841182681",
+          "text": "wild https://t.co/mEjHOajZVp",
+          "createdAt": "2026-11-30T04:47:24.000Z",
+          "url": "https://x.com/swyx/status/2127263202841182681",
+          "likes": 2,
+          "retweets": 0,
+          "replies": 1,
+          "isQuote": true,
+          "quotedTweetId": "2127103164960616589"
+        },
+        {
+          "id": "2127227032551792874",
+          "text": "tweeting this chart on thanksgiving week is wild. https://t.co/FNMlFX0EHm https://t.co/YXKLUHp5bG",
+          "createdAt": "2026-11-30T02:23:41.000Z",
+          "url": "https://x.com/swyx/status/2127227032551792874",
+          "likes": 161,
+          "retweets": 6,
+          "replies": 41,
+          "isQuote": true,
+          "quotedTweetId": "2127122734761332941",
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYVttWmbUAANeZ_.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "tweets": [
+        {
+          "id": "2127298332448231610",
+          "text": "Fuck cancer https://t.co/JqzmPiF5OW",
+          "createdAt": "2026-11-30T07:07:00.000Z",
+          "url": "https://x.com/petergyang/status/2127298332448231610",
+          "likes": 28,
+          "retweets": 0,
+          "replies": 3,
+          "isQuote": true,
+          "quotedTweetId": "2127262191628046389"
+        },
+        {
+          "id": "2127235086038995064",
+          "text": "I think the type of newsletter posts I want to read (vs get my agent to read) are really personal and vulnerable essays that create some emotional response in me.\n\nIf it's pure news/advice/tips, I rather get my agent to read it and then I can question the AI to get more details. \n\nI rarely write personal essays, but I notice that they tend to get the most email replies. Maybe I should do more.",
+          "createdAt": "2026-11-30T02:55:41.000Z",
+          "url": "https://x.com/petergyang/status/2127235086038995064",
+          "likes": 26,
+          "retweets": 0,
+          "replies": 20,
+          "isQuote": true,
+          "quotedTweetId": "2126858566946738483"
+        },
+        {
+          "id": "2127129272435548259",
+          "text": "Great advice https://t.co/kJlswTfR3v",
+          "createdAt": "2026-11-29T19:55:13.000Z",
+          "url": "https://x.com/petergyang/status/2127129272435548259",
+          "likes": 14,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": true,
+          "quotedTweetId": "2127071479305285875"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service @openai, formerly Claude Code @anthropicai",
+      "tweets": [
+        {
+          "id": "2127117052590891357",
+          "text": "videos like this but for explaining a legacy codebase https://t.co/vVXq5nWbBb",
+          "createdAt": "2026-11-29T19:06:39.000Z",
+          "url": "https://x.com/trq212/status/2127117052590891357",
+          "likes": 6847,
+          "retweets": 156,
+          "replies": 162,
+          "isQuote": true,
+          "quotedTweetId": "2127026403514413261"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "tweets": [
+        {
+          "id": "2127190298052968806",
+          "text": "This is the one issue that censorship, cancellation, and AI/algorithmic manipulation remains acceptable. \n\nWoke 2.0: https://t.co/gmK7LacAbp",
+          "createdAt": "2026-11-29T23:57:42.000Z",
+          "url": "https://x.com/amasad/status/2127190298052968806",
+          "likes": 595,
+          "retweets": 73,
+          "replies": 18,
+          "isQuote": true,
+          "quotedTweetId": "2127153352861462795"
+        },
+        {
+          "id": "2127126504438214988",
+          "text": "The Paradox of AI-Accelerated Science\n\nMy current mental model for frontier AI is that these models are incredibly good at searching and recombining existing human knowledge. They can combine ideas across seemingly unrelated fields to arrive at solutions that would be exceedingly hard for humans to discover (especially given how siloed academia is today).\n\nThere’s likely tons of valuable, undiscovered knowledge latent in our collective literature. AI could be a massive accelerant for science.\n\nBut searching a conceptual space is qualitatively different from expanding it—or questioning its basic premises.\n\nI haven’t seen much evidence that LLMs are particularly good at the latter. This is the kind of discovery that often looks like divine inspiration.\n\nThere’s a potentially deleterious effect on science, however. If machines get so good at combining existing ideas that they pick all the low-hanging fruit, it might become increasingly difficult for human scientists to compete. And in the process, our capacity for fundamental discovery might slowly atrophy.\n\nIt would be ironic if an unprecedented acceleration in scientific output ends up trapping civilization in a local optimum.",
+          "createdAt": "2026-11-29T19:44:13.000Z",
+          "url": "https://x.com/amasad/status/2127126504438214988",
+          "likes": 942,
+          "retweets": 117,
+          "replies": 160,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "tweets": [
+        {
+          "id": "2127185069630713936",
+          "text": "Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the supremacy of agentic superintelligence.\n\nNot that I ever put IQ on a pedestal, but it’s a reminder that many built up a self-image based on having a great “classical computer” on their shoulders.\n\nIt’s clear now that the puzzle-solving, logic-labyrinth-navigating part of the human brain which once conferred a significant premium in science & engineering skill is now commoditizing.\n\nThe leverage is elsewhere now, it hasn’t ceased to exist. If I had to summarize the metric I’d be optimizing for now, it’s one’s ability to correctly allocate tokens (capital) and to successfully distribute the value they create. To scale intelligence.",
+          "createdAt": "2026-11-29T23:36:56.000Z",
+          "url": "https://x.com/rauchg/status/2127185069630713936",
+          "likes": 1623,
+          "retweets": 106,
+          "replies": 178,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2127116788391616847",
+          "text": "The emergent creativity resulting from @uisdk has greatly surpassed my expectations. Great work by @kostyniuk00: https://t.co/SbppgWDg8y  https://t.co/HWL45yx8WB",
+          "createdAt": "2026-11-29T19:05:36.000Z",
+          "url": "https://x.com/rauchg/status/2127116788391616847",
+          "likes": 1051,
+          "retweets": 42,
+          "replies": 59,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2127067113294635008/img/pNbQa8RHcGGsKTtt.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "bio": "ceo @box - your business lives in content. unleash it with AI",
+      "tweets": [
+        {
+          "id": "2127123010494865813",
+          "text": "This post captures the applied AI opportunity quite well. Long-running agents beyond coding have a range of issues that make it very hard to just set and forget them in a general purpose way.\n\nIntegrations, upgrades, evals, context rot, human in the loop decisions, and so on all become challenges that need to be thoughtfully figured out almost every time for each use-case you have with AI. Some degree of this will be solved by the bitter lesson as AI models get better, but other parts are just endemic to non-deterministic systems.\n\nPlatforms will emerge for solving agent swarms and background agents in almost every domain of work. There will certainly be overlap architecturally between these systems, but there is a ton of domain depth and custom implementation required for each vertical. \n\nWhen it was just a basic chat system getting implemented, the change management was trivial. When it comes to reengineering a loan process or insurance claims, you have to figure out what should be agentic vs. deterministic, wiring up a variety of data platforms, evaling the models for each use-case, upgrading the system reliably as model improvements arrive, deciding the human-in-the-loop moments, and so on.\n\nThis is also why we’re going to see a ton of FDE work in the years ahead. The more complex the work is that agents can solve, the more implementation work and change management is required. Lots and lots of opportunity here even as the models get better.",
+          "createdAt": "2026-11-29T19:30:20.000Z",
+          "url": "https://x.com/levie/status/2127123010494865813",
+          "likes": 473,
+          "retweets": 43,
+          "replies": 149,
+          "isQuote": true,
+          "quotedTweetId": "2126750247309426780"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Harrison Chase",
+      "handle": "hwchase17",
+      "bio": "@LangChain\n\nAlways hiring: https://t.co/D5Ut3loFO7",
+      "tweets": [
+        {
+          "id": "2127181340609335780",
+          "text": "This doesn’t exist yet, but this is where persistent agents are going https://t.co/jC8jZBgeZC",
+          "createdAt": "2026-11-29T23:22:07.000Z",
+          "url": "https://x.com/hwchase17/status/2127181340609335780",
+          "likes": 101,
+          "retweets": 6,
+          "replies": 58,
+          "isQuote": true,
+          "quotedTweetId": "2126826598804643876"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "bio": "Builder.  Harvard’17. Instagram: https://t.co/aJqTEMrL2L YouTube: https://t.co/8xzbGWtf6w GitHub: https://t.co/KCuEajezlL",
+      "tweets": [
+        {
+          "id": "2127090614806393265",
+          "text": "Curious: how many people want to make talking videos but have procrastinated forever because \n\n- you’re self-conscious about how you look on camera \n- you’re worried about not having a great environment/lighting to film in\n- you think it requires professional equipment that you don’t have",
+          "createdAt": "2026-11-29T17:21:36.000Z",
+          "url": "https://x.com/zarazhangrui/status/2127090614806393265",
+          "likes": 310,
+          "retweets": 7,
+          "replies": 110,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "tweets": [
+        {
+          "id": "2127261837637148904",
+          "text": "Played with a LOT of products this past week.. but none wilder than this one. \n\nThis will be the next @reatools - will spark a million side projects 👏 https://t.co/wXiVdEPl9P",
+          "createdAt": "2026-11-30T04:41:59.000Z",
+          "url": "https://x.com/nikunj/status/2127261837637148904",
+          "likes": 33,
+          "retweets": 2,
+          "replies": 1,
+          "isQuote": true,
+          "quotedTweetId": "2127204359809221104"
+        },
+        {
+          "id": "2127051541094002935",
+          "text": "Excited to have @jeff_weinstein, product extraordinaire at @stripe this Wednesday, Dec 2nd at noon for our next event! \n\nFor this session, we'll be chatting about all money.. agent payments, commerce, company formation, taxes and more. \n\nSame format as always:\n> 60 minute sessions (IRL only) in SF\n> For the first 45 mins, I get to ask the guest spicy questions about their expertise\n> For the last 15 mins, they get to ask me anything they want to learn about venture\n> All off the record, chatham house rules\n> Open to 15 guests who listen in and can ask some of their own questions\n\nRegister here if you want to join, and subscribe to the Luma for future guests: https://t.co/OHfESFHkBh sew",
+          "createdAt": "2026-11-29T14:46:20.000Z",
+          "url": "https://x.com/nikunj/status/2127051541094002935",
+          "likes": 36,
+          "retweets": 0,
+          "replies": 3,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYTOGpHaEAACeCd.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYTOGpSaEAAiNtu.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "tweets": [
+        {
+          "id": "2127254094570029210",
+          "text": "The universe does not owe us anything. This root thought that the universe should be governed by simple laws/interactions is just human cope.\n\nI think the real beauty is in our ability to construct machines/tools/abstractions to actually understand something of such complexity",
+          "createdAt": "2026-11-30T04:11:13.000Z",
+          "url": "https://x.com/adityaag/status/2127254094570029210",
+          "likes": 45,
+          "retweets": 3,
+          "replies": 3,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Qwen",
+      "handle": "Alibaba_Qwen",
+      "bio": "Open foundation models for AGI.",
+      "tweets": [
+        {
+          "id": "2127335657353969688",
+          "text": "🎙️ Meet Qwen-Audio-3.1-Live, a full-duplex real-time speech model for live conversations and task collaboration. It supports custom backend models and integration with your business agent systems.\n\nMain upgrades:\n- Interleaved dual-stream architecture: User audio and assistant states align on a shared timeline. The model jointly learns what to say and when to say it.\n- Smarter turn-taking: The model corrects barge-ins and false stops as new audio arrives. It follows up on details the user just mentioned.\n- Continuous generation and streaming execution: Interpretation, shadowing, and voice adjustments run alongside incoming speech, while reasoning and tool calls continue without pauses.\n- Real-time task harness: The harness integrates speech, a backend model or custom agent, tools, context, and task management to enable parallel conversation and task execution.\n\nQwen-Audio-3.1-Live is built for customer service, mobile productivity, education, in-vehicle assistants, digital humans, and more. \n\n🙌 Try it on QwenCloud:\nhttps://t.co/vZt9utsfgx",
+          "createdAt": "2026-11-30T09:35:19.000Z",
+          "url": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+          "likes": 146,
+          "retweets": 20,
+          "replies": 27,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYXQWyra8AA7Q8x.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "StepFun",
+      "handle": "StepFun_ai",
+      "bio": "Scale-up possibilities for everyone.\nAPI Platform: https://t.co/XlaiCy4DGm\nHuggingFace: https://t.co/isMgbv7XSm",
+      "tweets": [
+        {
+          "id": "2127332321766617507",
+          "text": "A first look at Step 5 in action.  \n\nIn this 3D game demo by @mikeluan123, the model uses your actions, character, and current quest to guide the story. NPCs respond and new quests take shape in real time while you keep exploring and fighting.  \n\nStep 5 is coming. https://t.co/JlLIIwePnt",
+          "createdAt": "2026-11-30T09:22:04.000Z",
+          "url": "https://x.com/StepFun_ai/status/2127332321766617507",
+          "likes": 74,
+          "retweets": 2,
+          "replies": 9,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2127332168645201920/img/Bpysry9ipwJIOEIG.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2127248892739948792",
+          "text": "HungerG, step into the light.\n\nStep 5 is coming. https://t.co/vJLJhNl3lv",
+          "createdAt": "2026-11-30T03:50:33.000Z",
+          "url": "https://x.com/StepFun_ai/status/2127248892739948792",
+          "likes": 1206,
+          "retweets": 117,
+          "replies": 156,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2127248656952901632/img/jKnr55CuRTdCzY_z.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Deedy Das",
+      "handle": "deedydas",
+      "bio": "Partner at @MenloVentures. Investor: Anthropic, OpenRouter, Modal, Wispr, Pangram, Greptile, Inception, Goodfire.\n\nprior: Glean, Google Search. Cornell CS.",
+      "tweets": [
+        {
+          "id": "2127260032601612490",
+          "text": "- Half of all of the profs did undergrad internationally\n- Overall, India and China is half of all the internationals, followed by Canada, Israel and Germany\n- 42% of them had PhDs from either MIT, Berkeley, Stanford or CMU\n\nTop 20 universities for Computer Science considered: MIT, Stanford, CMU, Berkeley, Princeton, Caltech, Cornell, Columbia, Harvard, Penn, UIUC, GTech, UWash, UT Austin, Michigan, UCSD, UMaryland, Purdue, UCLA, UWisconsin\n\nYou can find the raw data here: https://t.co/wSozEElknq",
+          "createdAt": "2026-11-30T04:34:49.000Z",
+          "url": "https://x.com/deedydas/status/2127260032601612490",
+          "likes": 45,
+          "retweets": 3,
+          "replies": 2,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYWKAjpacAEk70Q.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYWKBXCacAAtxD8.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYWLCm9acAAeUTL.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2127260029866877116",
+          "text": "Half of all the best CS profs in the US are not from here.\n\nThe most common feeder is IIT in India. Those with US undergrads has fallen significantly while China has ballooned to ~26%. \n\nI analyzed ~1500 CS profs at top 20 US unis for CS and here's everything I found: https://t.co/3jBCuae2vU",
+          "createdAt": "2026-11-30T04:34:48.000Z",
+          "url": "https://x.com/deedydas/status/2127260029866877116",
+          "likes": 1015,
+          "retweets": 105,
+          "replies": 63,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYWG5Z-bkAAWEjW.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "xBuilders": 15,
+    "totalTweets": 27
+  },
+  "errors": [
+    "X API: User not found: jenny_wen"
+  ]
+}
