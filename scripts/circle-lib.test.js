@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { aggregateInbound, scorePerson, rankCircle, tallyOutbound, pickTweets, oauth1Header } from './circle-lib.js';
+import { aggregateInbound, scorePerson, rankCircle, tallyOutbound, pickTweets, classify, buildTabs, oauth1Header } from './circle-lib.js';
 
 const NOW = Date.parse('2026-11-30T00:00:00Z');
 const daysAgo = (n) => new Date(NOW - n * 86400 * 1000).toISOString();
@@ -69,6 +69,55 @@ test('tallyOutbound counts replies, quotes and reposts to others and records rep
   ], { now: NOW, weekDays: 7, self: 'Me' });
   assert.deepEqual(outbound, { ann: { total: 2, week: 1 }, bob: { total: 1, week: 1 } });
   assert.deepEqual([...repliedTo].sort(), ['11', '12', '14']);
+});
+
+const rel = (reply, out, extra = {}) => ({
+  inbound: { reply, quote: 0, repost: 0, like: 0 }, outbound: { total: out }, mutual: false, history: 0, ...extra,
+});
+
+test('classify sorts a relationship into well, owe, reaching, quiet or none', () => {
+  assert.equal(classify(rel(2, 2)), 'well');
+  assert.equal(classify(rel(3, 1)), 'owe');
+  assert.equal(classify(rel(1, 0)), 'owe');
+  assert.equal(classify(rel(1, 1)), 'reaching');
+  assert.equal(classify(rel(0, 4)), 'reaching');
+  assert.equal(classify(rel(0, 0, { mutual: true })), 'quiet');
+  assert.equal(classify(rel(0, 0, { history: 3 })), 'quiet');
+  assert.equal(classify(rel(0, 0)), null);
+});
+
+test('classify ignores likes and counts quotes and reposts as showing up', () => {
+  const likesOnly = rel(0, 0, { mutual: true });
+  likesOnly.inbound.like = 9;
+  assert.equal(classify(likesOnly), 'quiet');
+  const reposter = rel(0, 0);
+  reposter.inbound.repost = 2;
+  assert.equal(classify(reposter), 'owe');
+});
+
+test('buildTabs caps each tab, applies the follower floor and orders each tab by its own rule', () => {
+  const row = (handle, status, followers, o = {}) => ({
+    handle, status, followers, score: o.score || 0, history: o.history || 0, mutual: !!o.mutual,
+    inbound: { reply: o.reply || 0, quote: 0, repost: 0, like: 0 }, outbound: { total: o.out || 0 },
+  });
+  const rows = [
+    row('tinyOwe', 'owe', 50, { reply: 1 }), row('midOwe', 'owe', 5000, { reply: 1 }),
+    row('bigOwe', 'owe', 90000, { reply: 1, history: 1 }),
+    row('bigWell', 'well', 200000, { score: 9, reply: 3, out: 3, history: 12 }),
+    row('tinyWell', 'well', 80, { score: 30, reply: 4, out: 4 }),
+    row('oldFriend', 'quiet', 40000, { history: 5 }), row('silentMutual', 'quiet', 70000, { mutual: true }),
+    row('celebrity', 'reaching', 5000000, { out: 1 }), row('invested', 'reaching', 20000, { out: 6, history: 2 }),
+    row('stranger', null, 500000),
+  ];
+  const { tabs, counts } = buildTabs(rows, { listSize: 2, minFollowers: 1000, bigAccountFollowers: 10000 });
+  assert.deepEqual(tabs.owe, ['bigOwe', 'midOwe']);
+  assert.deepEqual(tabs.well, ['tinyWell', 'bigWell']);
+  assert.deepEqual(tabs.reaching, ['invested', 'celebrity']);
+  assert.deepEqual(tabs.quiet, ['oldFriend', 'silentMutual']);
+  assert.deepEqual(tabs.big, ['bigWell', 'oldFriend']);
+  assert.deepEqual(counts, { big: 5, owe: 2, reaching: 2, quiet: 2, well: 2 });
+  assert.deepEqual(buildTabs([], { listSize: 10, minFollowers: 1000, bigAccountFollowers: 10000 }).counts,
+    { big: 0, owe: 0, reaching: 0, quiet: 0, well: 0 });
 });
 
 test('pickTweets returns newest first, capped, with the replied flag', () => {
