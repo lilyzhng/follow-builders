@@ -1,0 +1,15 @@
+{
+  "handle": "lily_gpupoor",
+  "windowDays": 28,
+  "weekDays": 7,
+  "topN": 20,
+  "tweetsPerPerson": 4,
+  "engagementTweetCap": 30,
+  "weights": { "reply": 3, "quote": 4, "repost": 3, "like": 1 },
+  "recentMultiplier": 2,
+  "exclude": ["sotatv_"],
+  "supabase": {
+    "url": "https://uneopomdwrxalfgrnflt.supabase.co",
+    "publishableKey": "sb_publishable_w-m9k-g9ITBiRRyb33Z-qg_j4GK9Ujy"
+  }
+}
