@@ -14,6 +14,7 @@
 //   --raw <file>   replay the collected X data from <file> if it exists, else
 //                  collect it and save it there (debugging without new X reads)
 // Env:   X_BEARER_TOKEN (required)
+//        CIRCLE_EXCLUDE (optional, comma-separated handles to leave out)
 //        TWITTER_API_KEY, TWITTER_API_SECRET, TWITTER_ACCESS_TOKEN,
 //        TWITTER_ACCESS_SECRET (optional, all four needed to read likes)
 //
@@ -306,7 +307,9 @@ if (RAW_PATH && existsSync(RAW_PATH)) {
 }
 const { ownTweets, mentions, engagementEvents, followerCounts, profiles } = raw;
 
-const excluded = new Set([...config.exclude, config.handle].map(lower));
+// CIRCLE_EXCLUDE (comma-separated handles) adds to the list without naming anyone in this public repo.
+const privateExclude = (process.env.CIRCLE_EXCLUDE || '').split(',').map((h) => h.trim()).filter(Boolean);
+const excluded = new Set([...config.exclude, ...privateExclude, config.handle].map(lower));
 const replyEvents = mentions.filter((m) => m.created_at >= windowStart).map((m) => ({
   handle: m.author_handle,
   kind: 'reply',
