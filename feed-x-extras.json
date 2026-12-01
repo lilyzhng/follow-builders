@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-11-30T09:47:02.973Z",
+  "generatedAt": "2026-12-01T17:18:22.817Z",
   "lookbackHours": 24,
   "x": [
+    {
+      "source": "x",
+      "name": "StepFun",
+      "handle": "StepFun_ai",
+      "bio": "Scale-up possibilities for everyone.\nAPI Platform: https://t.co/XlaiCy4DGm\nHuggingFace: https://t.co/isMgbv7XSm",
+      "tweets": [
+        {
+          "id": "2127593719432143130",
+          "text": "The Step 5 API supports integration with existing agent harnesses.\n\nDevelopers can incorporate Step 5 into their established toolchains, using the model across software development, document production and analytical tasks.\n\nTry Step 5: https://t.co/fC7HHlWKFn\nDocs: https://t.co/tlxKby4xTs \nJoin our Discord: https://t.co/DoyOssT0eN",
+          "createdAt": "2026-12-01T02:40:46.000Z",
+          "url": "https://x.com/StepFun_ai/status/2127593719432143130",
+          "likes": 23,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2127593717221761097",
+          "text": "Step 5 achieved an Elo rating of 1,479 on AA-Briefcase v1.1, up from 1,421 for Step 5 Preview. \n\nIts AutomationBench-AA partial-credit score rose from 51.0% to 65.5%.  On Terminal-Bench-Science 0.1, pass@1 rose from 2.4% to 22.9%, with 59% fewer output tokens per task on average. https://t.co/z7VLAvpjWJ",
+          "createdAt": "2026-12-01T02:40:45.000Z",
+          "url": "https://x.com/StepFun_ai/status/2127593717221761097",
+          "likes": 23,
+          "retweets": 0,
+          "replies": 1,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYa6NSGaUAAEovz.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "source": "x",
       "name": "Deedy Das",
@@ -9,52 +45,40 @@
       "bio": "Partner at @MenloVentures. Investor: Anthropic, OpenRouter, Modal, Wispr, Pangram, Greptile, Inception, Goodfire.\n\nprior: Glean, Google Search. Cornell CS.",
       "tweets": [
         {
-          "id": "2127260032601612490",
-          "text": "- Half of all of the profs did undergrad internationally\n- Overall, India and China is half of all the internationals, followed by Canada, Israel and Germany\n- 42% of them had PhDs from either MIT, Berkeley, Stanford or CMU\n\nTop 20 universities for Computer Science considered: MIT, Stanford, CMU, Berkeley, Princeton, Caltech, Cornell, Columbia, Harvard, Penn, UIUC, GTech, UWash, UT Austin, Michigan, UCSD, UMaryland, Purdue, UCLA, UWisconsin\n\nYou can find the raw data here: https://t.co/wSozEElknq",
-          "createdAt": "2026-11-30T04:34:49.000Z",
-          "url": "https://x.com/deedydas/status/2127260032601612490",
-          "likes": 45,
-          "retweets": 3,
-          "replies": 2,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "media": [
-            {
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYWKAjpacAEk70Q.jpg"
-            },
-            {
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYWKBXCacAAtxD8.jpg"
-            },
-            {
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYWLCm9acAAeUTL.jpg"
-            }
-          ]
-        },
+          "id": "2127677539174998484",
+          "text": "a woman in the bay area I know actually divorced her husband (and has made over $10m+) because she was unsatisfied with a life where she wasn't always traveling the world and taking pictures of her with luxury bags, outfits and watches.\n\nhe said he would often show him reels and say \"why won't you do this for me\" and he'd say \"well I'm busy! I'm building a startup\" and eventually they parted ways after being together for almost 10yrs.\n\nbrutal.",
+          "createdAt": "2026-12-01T08:13:50.000Z",
+          "url": "https://x.com/deedydas/status/2127677539174998484",
+          "likes": 4643,
+          "retweets": 194,
+          "replies": 166,
+          "isQuote": true,
+          "quotedTweetId": "2127322667678388709"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Junyang Lin",
+      "handle": "JustinLin610",
+      "bio": "building p7k @pragmatik_labs | ❤️ 🍵 ☕️",
+      "tweets": [
         {
-          "id": "2127260029866877116",
-          "text": "Half of all the best CS profs in the US are not from here.\n\nThe most common feeder is IIT in India. Those with US undergrads has fallen significantly while China has ballooned to ~26%. \n\nI analyzed ~1500 CS profs at top 20 US unis for CS and here's everything I found: https://t.co/3jBCuae2vU",
-          "createdAt": "2026-11-30T04:34:48.000Z",
-          "url": "https://x.com/deedydas/status/2127260029866877116",
-          "likes": 1015,
-          "retweets": 105,
-          "replies": 63,
+          "id": "2127620420048486765",
+          "text": "pace the frontier, again?",
+          "createdAt": "2026-12-01T04:26:52.000Z",
+          "url": "https://x.com/JustinLin610/status/2127620420048486765",
+          "likes": 166,
+          "retweets": 0,
+          "replies": 10,
           "isQuote": false,
-          "quotedTweetId": null,
-          "media": [
-            {
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYWG5Z-bkAAWEjW.jpg"
-            }
-          ]
+          "quotedTweetId": null
         }
       ]
     }
   ],
   "stats": {
-    "xBuilders": 1,
-    "totalTweets": 2
+    "xBuilders": 3,
+    "totalTweets": 4
   }
 }
