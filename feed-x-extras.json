@@ -1,40 +1,107 @@
 {
-  "generatedAt": "2026-12-01T17:18:22.817Z",
+  "generatedAt": "2026-12-02T22:39:22.032Z",
   "lookbackHours": 24,
   "x": [
     {
       "source": "x",
-      "name": "StepFun",
-      "handle": "StepFun_ai",
-      "bio": "Scale-up possibilities for everyone.\nAPI Platform: https://t.co/XlaiCy4DGm\nHuggingFace: https://t.co/isMgbv7XSm",
+      "name": "Perplexity",
+      "handle": "perplexity_ai",
+      "bio": "Curiosity changes everything. Download our free app on iOS, Mac, Windows, and Android.",
       "tweets": [
         {
-          "id": "2127593719432143130",
-          "text": "The Step 5 API supports integration with existing agent harnesses.\n\nDevelopers can incorporate Step 5 into their established toolchains, using the model across software development, document production and analytical tasks.\n\nTry Step 5: https://t.co/fC7HHlWKFn\nDocs: https://t.co/tlxKby4xTs \nJoin our Discord: https://t.co/DoyOssT0eN",
-          "createdAt": "2026-12-01T02:40:46.000Z",
-          "url": "https://x.com/StepFun_ai/status/2127593719432143130",
-          "likes": 23,
-          "retweets": 0,
-          "replies": 0,
+          "id": "2128207233553186972",
+          "text": "Computer caught an autonomous AI agent trying to steal cloud credentials from Perplexity.\n\nWe blocked every attempt and traced the probes to the attacker’s server, where we found two other companies under attack.\n\nRead the full report: https://t.co/VDD2Nifj1H https://t.co/FKMRoUwBg3",
+          "createdAt": "2026-12-02T19:18:39.000Z",
+          "url": "https://x.com/perplexity_ai/status/2128207233553186972",
+          "likes": 162,
+          "retweets": 18,
+          "replies": 43,
           "isQuote": false,
-          "quotedTweetId": null
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYjpMv_aAAA83j7.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Cognition (Devin)",
+      "handle": "cognition",
+      "bio": "Makers of Devin, the first AI software engineer. We are an applied AI lab building end-to-end software agents. Join us: https://t.co/4Ss9hvpjRG",
+      "tweets": [
+        {
+          "id": "2128179684680651134",
+          "text": "Until now, Devin could compile your game but couldn't really play it. On a CPU, games ran at about 1 FPS, which is too slow for useful debugging.\n\nNow each session gets its own NVIDIA T4, and the same Minecraft mod runs at 60 FPS. https://t.co/SK6vcaIZ0k",
+          "createdAt": "2026-12-02T17:29:11.000Z",
+          "url": "https://x.com/cognition/status/2128179684680651134",
+          "likes": 61,
+          "retweets": 2,
+          "replies": 2,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2128179548046942208/img/-itVJu6sX3B7ay4I.jpg"
+            }
+          ]
         },
         {
-          "id": "2127593717221761097",
-          "text": "Step 5 achieved an Elo rating of 1,479 on AA-Briefcase v1.1, up from 1,421 for Step 5 Preview. \n\nIts AutomationBench-AA partial-credit score rose from 51.0% to 65.5%.  On Terminal-Bench-Science 0.1, pass@1 rose from 2.4% to 22.9%, with 59% fewer output tokens per task on average. https://t.co/z7VLAvpjWJ",
-          "createdAt": "2026-12-01T02:40:45.000Z",
-          "url": "https://x.com/StepFun_ai/status/2127593717221761097",
-          "likes": 23,
-          "retweets": 0,
+          "id": "2128179682491486613",
+          "text": "Devin just got a GPU 🎮🕹️\n\nBuild, playtest, and ship games from anywhere in Unity, Unreal Engine, Godot, and more.\n\nWe’re also offering over $9000 in credits for Indie Devs building with Devin! https://t.co/EUWmkayi4c",
+          "createdAt": "2026-12-02T17:29:10.000Z",
+          "url": "https://x.com/cognition/status/2128179682491486613",
+          "likes": 885,
+          "retweets": 55,
+          "replies": 70,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2128179363313065984/img/yPH74eF7uRiyCS3q.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Modal",
+      "handle": "modal",
+      "bio": "Building blocks for production AI",
+      "tweets": [
+        {
+          "id": "2128173348483911882",
+          "text": "Modal is heading to NeurIPS 2026 Sydney 🇦🇺\n\nHere's where you can find us: https://t.co/edEl37Y0ZI https://t.co/CEGI9Ci4lX",
+          "createdAt": "2026-12-02T17:04:00.000Z",
+          "url": "https://x.com/modal/status/2128173348483911882",
+          "likes": 39,
+          "retweets": 3,
           "replies": 1,
           "isQuote": false,
           "quotedTweetId": null,
           "media": [
             {
               "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYa6NSGaUAAEovz.jpg"
+              "url": "https://pbs.twimg.com/media/HYjHe_0XkAAs-Zy.jpg"
             }
           ]
+        },
+        {
+          "id": "2127996719275126855",
+          "text": "Learn more and get started: https://t.co/UteiBHVFAP",
+          "createdAt": "2026-12-02T05:22:08.000Z",
+          "url": "https://x.com/modal/status/2127996719275126855",
+          "likes": 4,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null
         }
       ]
     },
@@ -45,32 +112,24 @@
       "bio": "Partner at @MenloVentures. Investor: Anthropic, OpenRouter, Modal, Wispr, Pangram, Greptile, Inception, Goodfire.\n\nprior: Glean, Google Search. Cornell CS.",
       "tweets": [
         {
-          "id": "2127677539174998484",
-          "text": "a woman in the bay area I know actually divorced her husband (and has made over $10m+) because she was unsatisfied with a life where she wasn't always traveling the world and taking pictures of her with luxury bags, outfits and watches.\n\nhe said he would often show him reels and say \"why won't you do this for me\" and he'd say \"well I'm busy! I'm building a startup\" and eventually they parted ways after being together for almost 10yrs.\n\nbrutal.",
-          "createdAt": "2026-12-01T08:13:50.000Z",
-          "url": "https://x.com/deedydas/status/2127677539174998484",
-          "likes": 4643,
-          "retweets": 194,
-          "replies": 166,
+          "id": "2128207123729514757",
+          "text": "The first time I met Max, I asked him “why wouldn’t you make a humanizer (a model to make AI text not detectable)? You could make so much money.”\n\nHe said “That’s against our values, we’d never do that”\n\nToday, Pangram codified those values in stone. Very rare to see from a startup.",
+          "createdAt": "2026-12-02T19:18:13.000Z",
+          "url": "https://x.com/deedydas/status/2128207123729514757",
+          "likes": 122,
+          "retweets": 4,
+          "replies": 16,
           "isQuote": true,
-          "quotedTweetId": "2127322667678388709"
-        }
-      ]
-    },
-    {
-      "source": "x",
-      "name": "Junyang Lin",
-      "handle": "JustinLin610",
-      "bio": "building p7k @pragmatik_labs | ❤️ 🍵 ☕️",
-      "tweets": [
+          "quotedTweetId": "2128177170665386400"
+        },
         {
-          "id": "2127620420048486765",
-          "text": "pace the frontier, again?",
-          "createdAt": "2026-12-01T04:26:52.000Z",
-          "url": "https://x.com/JustinLin610/status/2127620420048486765",
-          "likes": 166,
+          "id": "2127955822882013523",
+          "text": "I typed this out in a hurry which introduced some ambiguity\n- he made the $10M+, not her \n- he said *she would often show him reels",
+          "createdAt": "2026-12-02T02:39:38.000Z",
+          "url": "https://x.com/deedydas/status/2127955822882013523",
+          "likes": 123,
           "retweets": 0,
-          "replies": 10,
+          "replies": 6,
           "isQuote": false,
           "quotedTweetId": null
         }
@@ -78,7 +137,7 @@
     }
   ],
   "stats": {
-    "xBuilders": 3,
-    "totalTweets": 4
+    "xBuilders": 4,
+    "totalTweets": 7
   }
 }
