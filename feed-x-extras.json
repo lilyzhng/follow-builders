@@ -1,27 +1,44 @@
 {
-  "generatedAt": "2026-12-02T22:39:22.032Z",
+  "generatedAt": "2026-12-04T01:57:23.431Z",
   "lookbackHours": 24,
   "x": [
     {
       "source": "x",
-      "name": "Perplexity",
-      "handle": "perplexity_ai",
-      "bio": "Curiosity changes everything. Download our free app on iOS, Mac, Windows, and Android.",
+      "name": "MiniMax",
+      "handle": "MiniMax_AI",
+      "bio": "Code: @MiniMax_Code \nMiniMax Design: @Hailuo_AI\nAPI: https://t.co/fHRdSV73Hr\nM Plan: https://t.co/XfJWSyauda",
       "tweets": [
         {
-          "id": "2128207233553186972",
-          "text": "Computer caught an autonomous AI agent trying to steal cloud credentials from Perplexity.\n\nWe blocked every attempt and traced the probes to the attacker’s server, where we found two other companies under attack.\n\nRead the full report: https://t.co/VDD2Nifj1H https://t.co/FKMRoUwBg3",
-          "createdAt": "2026-12-02T19:18:39.000Z",
-          "url": "https://x.com/perplexity_ai/status/2128207233553186972",
-          "likes": 162,
-          "retweets": 18,
-          "replies": 43,
-          "isQuote": false,
-          "quotedTweetId": null,
+          "id": "2128623493071958154",
+          "text": "Thanks to the @openclaw maintainers for building with us from M2.5 to M4. \n\nYou can use M4 with the tools and skills you’ve already set up for your agent. https://t.co/FExGXvR0uM https://t.co/RkoF1qvXh5",
+          "createdAt": "2026-12-03T22:52:43.000Z",
+          "url": "https://x.com/MiniMax_AI/status/2128623493071958154",
+          "likes": 53,
+          "retweets": 2,
+          "replies": 0,
+          "isQuote": true,
+          "quotedTweetId": "2128509024182382852",
           "media": [
             {
               "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYjpMv_aAAA83j7.jpg"
+              "url": "https://pbs.twimg.com/media/HYpjviRbYAAHRql.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2128604508033069261",
+          "text": "M4 is live in Command Code GOAT. \n\nDuring training, Tree-MSA computes shared subagent prefixes once per packed sequence, yielding the same loss and gradients as training each call separately. https://t.co/tf87ZA3mia https://t.co/MHJ8xZO8gG",
+          "createdAt": "2026-12-03T21:37:16.000Z",
+          "url": "https://x.com/MiniMax_AI/status/2128604508033069261",
+          "likes": 104,
+          "retweets": 7,
+          "replies": 4,
+          "isQuote": true,
+          "quotedTweetId": "2128510281815113923",
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYpSdQUaUAAw7di.jpg"
             }
           ]
         }
@@ -34,36 +51,30 @@
       "bio": "Makers of Devin, the first AI software engineer. We are an applied AI lab building end-to-end software agents. Join us: https://t.co/4Ss9hvpjRG",
       "tweets": [
         {
-          "id": "2128179684680651134",
-          "text": "Until now, Devin could compile your game but couldn't really play it. On a CPU, games ran at about 1 FPS, which is too slow for useful debugging.\n\nNow each session gets its own NVIDIA T4, and the same Minecraft mod runs at 60 FPS. https://t.co/SK6vcaIZ0k",
-          "createdAt": "2026-12-02T17:29:11.000Z",
-          "url": "https://x.com/cognition/status/2128179684680651134",
-          "likes": 61,
-          "retweets": 2,
-          "replies": 2,
+          "id": "2128555238701531439",
+          "text": "Read more:\n\nhttps://t.co/r3AOCkC8rB",
+          "createdAt": "2026-12-03T18:21:30.000Z",
+          "url": "https://x.com/cognition/status/2128555238701531439",
+          "likes": 43,
+          "retweets": 0,
+          "replies": 0,
           "isQuote": false,
-          "quotedTweetId": null,
-          "media": [
-            {
-              "type": "video",
-              "url": "https://pbs.twimg.com/amplify_video_thumb/2128179548046942208/img/-itVJu6sX3B7ay4I.jpg"
-            }
-          ]
+          "quotedTweetId": null
         },
         {
-          "id": "2128179682491486613",
-          "text": "Devin just got a GPU 🎮🕹️\n\nBuild, playtest, and ship games from anywhere in Unity, Unreal Engine, Godot, and more.\n\nWe’re also offering over $9000 in credits for Indie Devs building with Devin! https://t.co/EUWmkayi4c",
-          "createdAt": "2026-12-02T17:29:10.000Z",
-          "url": "https://x.com/cognition/status/2128179682491486613",
-          "likes": 885,
-          "retweets": 55,
-          "replies": 70,
+          "id": "2128555235354292489",
+          "text": "Cognition has raised over $3 billion at a $78 billion valuation, led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir.\n\nSince September, daily merged Devin PRs are up 95% and our run-rate has grown from $900M to over $1.4B. https://t.co/Elk6g1cZbe",
+          "createdAt": "2026-12-03T18:21:29.000Z",
+          "url": "https://x.com/cognition/status/2128555235354292489",
+          "likes": 1874,
+          "retweets": 149,
+          "replies": 129,
           "isQuote": false,
           "quotedTweetId": null,
           "media": [
             {
-              "type": "video",
-              "url": "https://pbs.twimg.com/amplify_video_thumb/2128179363313065984/img/yPH74eF7uRiyCS3q.jpg"
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYok9bdWcAAKyaD.png"
             }
           ]
         }
@@ -76,32 +87,15 @@
       "bio": "Building blocks for production AI",
       "tweets": [
         {
-          "id": "2128173348483911882",
-          "text": "Modal is heading to NeurIPS 2026 Sydney 🇦🇺\n\nHere's where you can find us: https://t.co/edEl37Y0ZI https://t.co/CEGI9Ci4lX",
-          "createdAt": "2026-12-02T17:04:00.000Z",
-          "url": "https://x.com/modal/status/2128173348483911882",
-          "likes": 39,
-          "retweets": 3,
-          "replies": 1,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "media": [
-            {
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYjHe_0XkAAs-Zy.jpg"
-            }
-          ]
-        },
-        {
-          "id": "2127996719275126855",
-          "text": "Learn more and get started: https://t.co/UteiBHVFAP",
-          "createdAt": "2026-12-02T05:22:08.000Z",
-          "url": "https://x.com/modal/status/2127996719275126855",
-          "likes": 4,
+          "id": "2128534731277099432",
+          "text": "For @aiDotEngineer, Modal CTO @akshat_b walks through the infrastructure primitives agents actually need through the lens of a single cell in a spreadsheet.\n\nGive every cell an agent, and suddenly you need isolated tool execution, shared files, and CPU and memory that scale with the work…\n\nWatch the full talk:",
+          "createdAt": "2026-12-03T17:00:00.000Z",
+          "url": "https://x.com/modal/status/2128534731277099432",
+          "likes": 17,
           "retweets": 0,
-          "replies": 0,
-          "isQuote": false,
-          "quotedTweetId": null
+          "replies": 1,
+          "isQuote": true,
+          "quotedTweetId": "2128194993076724113"
         }
       ]
     },
@@ -112,32 +106,68 @@
       "bio": "Partner at @MenloVentures. Investor: Anthropic, OpenRouter, Modal, Wispr, Pangram, Greptile, Inception, Goodfire.\n\nprior: Glean, Google Search. Cornell CS.",
       "tweets": [
         {
-          "id": "2128207123729514757",
-          "text": "The first time I met Max, I asked him “why wouldn’t you make a humanizer (a model to make AI text not detectable)? You could make so much money.”\n\nHe said “That’s against our values, we’d never do that”\n\nToday, Pangram codified those values in stone. Very rare to see from a startup.",
-          "createdAt": "2026-12-02T19:18:13.000Z",
-          "url": "https://x.com/deedydas/status/2128207123729514757",
-          "likes": 122,
-          "retweets": 4,
-          "replies": 16,
-          "isQuote": true,
-          "quotedTweetId": "2128177170665386400"
-        },
-        {
-          "id": "2127955822882013523",
-          "text": "I typed this out in a hurry which introduced some ambiguity\n- he made the $10M+, not her \n- he said *she would often show him reels",
-          "createdAt": "2026-12-02T02:39:38.000Z",
-          "url": "https://x.com/deedydas/status/2127955822882013523",
-          "likes": 123,
+          "id": "2128549302104682956",
+          "text": "It is also a privilege to work with Olivia (@omooretweets) who joins me on the board from a16z as well as add my friend Aman (@amankabeer) from FirstMark to the cap table.",
+          "createdAt": "2026-12-03T17:57:54.000Z",
+          "url": "https://x.com/deedydas/status/2128549302104682956",
+          "likes": 7,
           "retweets": 0,
-          "replies": 6,
+          "replies": 2,
           "isQuote": false,
           "quotedTweetId": null
+        },
+        {
+          "id": "2128548636342845850",
+          "text": "Pangram’s usage has grown so rapidly that in under 6 months since we led the Seed, they’re announcing a $50M Series A led by a16z.\n\nIt is the best AI detection engine on the planet across text, image and video today with a false positive rate of 1/10,000.\n\nAside from user subscriptions and their Chrome extension, Pangram works with educational institutes, social media platforms like Substack, recruiting products, news media outlets, peer-reviewed journals and more to continue to support the users’ right to know whether what they’re seeing was AI generated or not.\n\nI believe all users have the right to know if what they’re seeing or reading is AI-generated and preserve the choice to engage with it or not. This not only is important to catch scams but essential for preserving the value of human thought.\n\nIf you’re tired of reading slop on LinkedIn or ordering from restaurants that use AI images, use Pangram’s extension and forever be liberated!",
+          "createdAt": "2026-12-03T17:55:16.000Z",
+          "url": "https://x.com/deedydas/status/2128548636342845850",
+          "likes": 116,
+          "retweets": 5,
+          "replies": 21,
+          "isQuote": true,
+          "quotedTweetId": "2128511088509456602",
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYofrx7bgAAByDM.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2128372995517559185",
+          "text": "If you’re using a coding agent of some sort, here’s a prompt to run immediately https://t.co/iZaxirM3Kh",
+          "createdAt": "2026-12-03T06:17:20.000Z",
+          "url": "https://x.com/deedydas/status/2128372995517559185",
+          "likes": 76,
+          "retweets": 4,
+          "replies": 1,
+          "isQuote": true,
+          "quotedTweetId": "2128354526059266526"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Felix Rieseberg (Claude Cowork)",
+      "handle": "felixrieseberg",
+      "bio": "I build things @AnthropicAI, Co-Maintainer https://t.co/g4potti8nq",
+      "tweets": [
+        {
+          "id": "2128521769292317172",
+          "text": "Small note for the many people in my DMs: Claude's little cross-platform desktop apps are now supported on Ubuntu &amp; Debian. https://t.co/zeP6GaNRJh",
+          "createdAt": "2026-12-03T16:08:30.000Z",
+          "url": "https://x.com/felixrieseberg/status/2128521769292317172",
+          "likes": 152,
+          "retweets": 5,
+          "replies": 10,
+          "isQuote": true,
+          "quotedTweetId": "2125315491522650299"
         }
       ]
     }
   ],
   "stats": {
-    "xBuilders": 4,
-    "totalTweets": 7
+    "xBuilders": 5,
+    "totalTweets": 9
   }
 }
