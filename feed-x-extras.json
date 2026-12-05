@@ -1,85 +1,7 @@
 {
-  "generatedAt": "2026-12-04T01:57:23.431Z",
+  "generatedAt": "2026-12-05T08:57:51.780Z",
   "lookbackHours": 24,
   "x": [
-    {
-      "source": "x",
-      "name": "MiniMax",
-      "handle": "MiniMax_AI",
-      "bio": "Code: @MiniMax_Code \nMiniMax Design: @Hailuo_AI\nAPI: https://t.co/fHRdSV73Hr\nM Plan: https://t.co/XfJWSyauda",
-      "tweets": [
-        {
-          "id": "2128623493071958154",
-          "text": "Thanks to the @openclaw maintainers for building with us from M2.5 to M4. \n\nYou can use M4 with the tools and skills you’ve already set up for your agent. https://t.co/FExGXvR0uM https://t.co/RkoF1qvXh5",
-          "createdAt": "2026-12-03T22:52:43.000Z",
-          "url": "https://x.com/MiniMax_AI/status/2128623493071958154",
-          "likes": 53,
-          "retweets": 2,
-          "replies": 0,
-          "isQuote": true,
-          "quotedTweetId": "2128509024182382852",
-          "media": [
-            {
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYpjviRbYAAHRql.jpg"
-            }
-          ]
-        },
-        {
-          "id": "2128604508033069261",
-          "text": "M4 is live in Command Code GOAT. \n\nDuring training, Tree-MSA computes shared subagent prefixes once per packed sequence, yielding the same loss and gradients as training each call separately. https://t.co/tf87ZA3mia https://t.co/MHJ8xZO8gG",
-          "createdAt": "2026-12-03T21:37:16.000Z",
-          "url": "https://x.com/MiniMax_AI/status/2128604508033069261",
-          "likes": 104,
-          "retweets": 7,
-          "replies": 4,
-          "isQuote": true,
-          "quotedTweetId": "2128510281815113923",
-          "media": [
-            {
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYpSdQUaUAAw7di.jpg"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "source": "x",
-      "name": "Cognition (Devin)",
-      "handle": "cognition",
-      "bio": "Makers of Devin, the first AI software engineer. We are an applied AI lab building end-to-end software agents. Join us: https://t.co/4Ss9hvpjRG",
-      "tweets": [
-        {
-          "id": "2128555238701531439",
-          "text": "Read more:\n\nhttps://t.co/r3AOCkC8rB",
-          "createdAt": "2026-12-03T18:21:30.000Z",
-          "url": "https://x.com/cognition/status/2128555238701531439",
-          "likes": 43,
-          "retweets": 0,
-          "replies": 0,
-          "isQuote": false,
-          "quotedTweetId": null
-        },
-        {
-          "id": "2128555235354292489",
-          "text": "Cognition has raised over $3 billion at a $78 billion valuation, led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir.\n\nSince September, daily merged Devin PRs are up 95% and our run-rate has grown from $900M to over $1.4B. https://t.co/Elk6g1cZbe",
-          "createdAt": "2026-12-03T18:21:29.000Z",
-          "url": "https://x.com/cognition/status/2128555235354292489",
-          "likes": 1874,
-          "retweets": 149,
-          "replies": 129,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "media": [
-            {
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYok9bdWcAAKyaD.png"
-            }
-          ]
-        }
-      ]
-    },
     {
       "source": "x",
       "name": "Modal",
@@ -87,62 +9,32 @@
       "bio": "Building blocks for production AI",
       "tweets": [
         {
-          "id": "2128534731277099432",
-          "text": "For @aiDotEngineer, Modal CTO @akshat_b walks through the infrastructure primitives agents actually need through the lens of a single cell in a spreadsheet.\n\nGive every cell an agent, and suddenly you need isolated tool execution, shared files, and CPU and memory that scale with the work…\n\nWatch the full talk:",
-          "createdAt": "2026-12-03T17:00:00.000Z",
-          "url": "https://x.com/modal/status/2128534731277099432",
-          "likes": 17,
+          "id": "2128900137464291391",
+          "text": "For more details on Modal events at NeurIPS 2026 Sydney:  https://t.co/edEl37Y0ZI",
+          "createdAt": "2026-12-04T17:12:00.000Z",
+          "url": "https://x.com/modal/status/2128900137464291391",
+          "likes": 4,
           "retweets": 0,
-          "replies": 1,
-          "isQuote": true,
-          "quotedTweetId": "2128194993076724113"
-        }
-      ]
-    },
-    {
-      "source": "x",
-      "name": "Deedy Das",
-      "handle": "deedydas",
-      "bio": "Partner at @MenloVentures. Investor: Anthropic, OpenRouter, Modal, Wispr, Pangram, Greptile, Inception, Goodfire.\n\nprior: Glean, Google Search. Cornell CS.",
-      "tweets": [
-        {
-          "id": "2128549302104682956",
-          "text": "It is also a privilege to work with Olivia (@omooretweets) who joins me on the board from a16z as well as add my friend Aman (@amankabeer) from FirstMark to the cap table.",
-          "createdAt": "2026-12-03T17:57:54.000Z",
-          "url": "https://x.com/deedydas/status/2128549302104682956",
-          "likes": 7,
-          "retweets": 0,
-          "replies": 2,
+          "replies": 0,
           "isQuote": false,
           "quotedTweetId": null
         },
         {
-          "id": "2128548636342845850",
-          "text": "Pangram’s usage has grown so rapidly that in under 6 months since we led the Seed, they’re announcing a $50M Series A led by a16z.\n\nIt is the best AI detection engine on the planet across text, image and video today with a false positive rate of 1/10,000.\n\nAside from user subscriptions and their Chrome extension, Pangram works with educational institutes, social media platforms like Substack, recruiting products, news media outlets, peer-reviewed journals and more to continue to support the users’ right to know whether what they’re seeing was AI generated or not.\n\nI believe all users have the right to know if what they’re seeing or reading is AI-generated and preserve the choice to engage with it or not. This not only is important to catch scams but essential for preserving the value of human thought.\n\nIf you’re tired of reading slop on LinkedIn or ordering from restaurants that use AI images, use Pangram’s extension and forever be liberated!",
-          "createdAt": "2026-12-03T17:55:16.000Z",
-          "url": "https://x.com/deedydas/status/2128548636342845850",
-          "likes": 116,
-          "retweets": 5,
-          "replies": 21,
-          "isQuote": true,
-          "quotedTweetId": "2128511088509456602",
+          "id": "2128900136449216890",
+          "text": "At NeurIPS 2026 Sydney? \n\nJoin @benjamodal and @jvmncs for their session on Any GPU, Any Cloud: Training a Planetary Fleet.\n\nSunday 12/6, 11:00am, Pyrmont Theatre https://t.co/CvYaohVnlS",
+          "createdAt": "2026-12-04T17:12:00.000Z",
+          "url": "https://x.com/modal/status/2128900136449216890",
+          "likes": 16,
+          "retweets": 3,
+          "replies": 1,
+          "isQuote": false,
+          "quotedTweetId": null,
           "media": [
             {
               "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYofrx7bgAAByDM.jpg"
+              "url": "https://pbs.twimg.com/media/HYnzREEX0AA5UFk.jpg"
             }
           ]
-        },
-        {
-          "id": "2128372995517559185",
-          "text": "If you’re using a coding agent of some sort, here’s a prompt to run immediately https://t.co/iZaxirM3Kh",
-          "createdAt": "2026-12-03T06:17:20.000Z",
-          "url": "https://x.com/deedydas/status/2128372995517559185",
-          "likes": 76,
-          "retweets": 4,
-          "replies": 1,
-          "isQuote": true,
-          "quotedTweetId": "2128354526059266526"
         }
       ]
     },
@@ -153,21 +45,21 @@
       "bio": "I build things @AnthropicAI, Co-Maintainer https://t.co/g4potti8nq",
       "tweets": [
         {
-          "id": "2128521769292317172",
-          "text": "Small note for the many people in my DMs: Claude's little cross-platform desktop apps are now supported on Ubuntu &amp; Debian. https://t.co/zeP6GaNRJh",
-          "createdAt": "2026-12-03T16:08:30.000Z",
-          "url": "https://x.com/felixrieseberg/status/2128521769292317172",
-          "likes": 152,
-          "retweets": 5,
-          "replies": 10,
-          "isQuote": true,
-          "quotedTweetId": "2125315491522650299"
+          "id": "2128930123604959707",
+          "text": "You'd be surprised how many Anthropic engineers studied poetry or something (hi) and I would like to inform you that LLMs are actually excellent at helping you write better.\n\nLike coding in 2025, models sadly still need to be prompted correctly: https://t.co/9QtR2nUMxf",
+          "createdAt": "2026-12-04T19:11:09.000Z",
+          "url": "https://x.com/felixrieseberg/status/2128930123604959707",
+          "likes": 1287,
+          "retweets": 81,
+          "replies": 48,
+          "isQuote": false,
+          "quotedTweetId": null
         }
       ]
     }
   ],
   "stats": {
-    "xBuilders": 5,
-    "totalTweets": 9
+    "xBuilders": 2,
+    "totalTweets": 3
   }
 }
