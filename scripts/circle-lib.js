@@ -120,6 +120,14 @@ const byFollowers = (a, b) => (b.followers ?? -1) - (a.followers ?? -1) || b.sco
 // How much someone has ever shown up: all-time replies plus this window's quotes and reposts.
 const warmth = (r) => (r.history || 0) + r.inbound.quote + r.inbound.repost;
 
+// A stranger's single touch: no follow either way, no earlier history, one reply/quote/
+// repost/like, and the account never touched them. A viral post brings hundreds of these
+// (mostly pile-ons); they are not people reaching out, so they stay off every tab.
+export function isDriveBy(r) {
+  return !r.followsYou && !r.youFollow && !r.mutual && (r.history || 0) <= 1
+    && theirTouches(r) <= 1 && myTouches(r) === 0;
+}
+
 // Builds the page's tabs from rows carrying { status, followers, score, history, inbound, outbound }.
 //   big       accounts over bigAccountFollowers with a real connection (they showed up at
 //             least once, or are a mutual), warmest first: the realistic ones to deepen
@@ -130,7 +138,7 @@ const warmth = (r) => (r.history || 0) + r.inbound.quote + r.inbound.repost;
 // owe, reaching and quiet hide accounts under minFollowers. Returns each tab's top
 // handles and its full count.
 export function buildTabs(rows, { listSize, minFollowers, bigAccountFollowers }) {
-  const known = rows.filter((r) => r.status);
+  const known = rows.filter((r) => r.status && !isDriveBy(r));
   const sized = (r) => (r.followers ?? 0) >= minFollowers;
   const connected = (r) => r.mutual || warmth(r) > 0 || theirTouches(r) > 0;
   const lists = {
