@@ -46,7 +46,8 @@ jobs:
           TWITTER_API_SECRET: ${{ secrets.TWITTER_API_SECRET }}
           TWITTER_ACCESS_TOKEN: ${{ secrets.TWITTER_ACCESS_TOKEN }}
           TWITTER_ACCESS_SECRET: ${{ secrets.TWITTER_ACCESS_SECRET }}
-          CIRCLE_EXCLUDE: ${{ secrets.CIRCLE_EXCLUDE }}
+          # Two private lists (handles never named in this public repo): personal exclusions, and hostile accounts.
+          CIRCLE_EXCLUDE: ${{ secrets.CIRCLE_EXCLUDE }},${{ secrets.CIRCLE_EXCLUDE_HOSTILE }}
           MODE: ${{ inputs.mode }}
         run: |
           # Scheduled runs: full when the last full rebuild (generatedAt) is missing or 7+ days old, else posts only.
