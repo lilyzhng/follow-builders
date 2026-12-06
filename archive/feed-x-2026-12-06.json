@@ -1,0 +1,573 @@
+{
+  "generatedAt": "2026-12-06T08:47:28.708Z",
+  "lookbackHours": 24,
+  "x": [
+    {
+      "source": "x",
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+      "tweets": [
+        {
+          "id": "2129282978430001171",
+          "text": "Common sense steps that the US should take in the short term:\n\n1. Introduce more severe consequences for repeat offenders. Criminals (including minors) who have committed violent crime should NOT be released after a short period of time and should be closely monitored even after they're released. \n\n2. Install cameras in high crime areas. Say what you want about China but they have cameras everywhere and as a result violent crime is very low. I feel safer walking in cities there at night with my family than in any major city in the US.\n\nThere are probably longer-term solutions to improve the family environment that these criminals are growing up in. Someone more informed than me can talk about that.\n\nDonate to Jacky's family here: https://t.co/D3soPXGqzR",
+          "createdAt": "2026-12-05T18:33:16.000Z",
+          "url": "https://x.com/petergyang/status/2129282978430001171",
+          "likes": 66,
+          "retweets": 2,
+          "replies": 11,
+          "isQuote": true,
+          "quotedTweetId": "2129102952338260449"
+        },
+        {
+          "id": "2129229507030831527",
+          "text": "Please donate to Jacky's family here. \n\nThe man was working 11 hour shifts trying to make some money for his 11-year old son and 75-year old mother before being murdered: https://t.co/XLg2PADiYQ",
+          "createdAt": "2026-12-05T15:00:48.000Z",
+          "url": "https://x.com/petergyang/status/2129229507030831527",
+          "likes": 8,
+          "retweets": 2,
+          "replies": 1,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Amanda Askell",
+      "handle": "AmandaAskell",
+      "bio": "Philosopher & ethicist trying to make AI be good @AnthropicAI.\nPersonal account. All opinions come from my training data.",
+      "tweets": [
+        {
+          "id": "2129255966562722047",
+          "text": "I've been heads down for a bit, what did I miss?",
+          "createdAt": "2026-12-05T16:45:56.000Z",
+          "url": "https://x.com/AmandaAskell/status/2129255966562722047",
+          "likes": 535,
+          "retweets": 9,
+          "replies": 146,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "bio": "ceo @replit. civilizationist",
+      "tweets": [
+        {
+          "id": "2129380162903130561",
+          "text": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis https://t.co/acGfVLlEoa",
+          "createdAt": "2026-12-06T00:59:27.000Z",
+          "url": "https://x.com/amasad/status/2129380162903130561",
+          "likes": 223,
+          "retweets": 12,
+          "replies": 44,
+          "isQuote": true,
+          "quotedTweetId": "2128704040280219845"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "bio": "@vercel CEO",
+      "tweets": [
+        {
+          "id": "2129406860239520128",
+          "text": "https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verifications for each release. It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product… https://t.co/M2WSZxMaoK",
+          "createdAt": "2026-12-06T02:45:32.000Z",
+          "url": "https://x.com/rauchg/status/2129406860239520128",
+          "likes": 227,
+          "retweets": 6,
+          "replies": 76,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HY0qyiObwAAyZwu.png"
+            }
+          ]
+        },
+        {
+          "id": "2129391942257746216",
+          "text": "Cool! Will keep getting faster :) https://t.co/dsayFoW73d",
+          "createdAt": "2026-12-06T01:46:15.000Z",
+          "url": "https://x.com/rauchg/status/2129391942257746216",
+          "likes": 115,
+          "retweets": 1,
+          "replies": 13,
+          "isQuote": true,
+          "quotedTweetId": "2129385294978011247"
+        },
+        {
+          "id": "2129347953827668189",
+          "text": "The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!",
+          "createdAt": "2026-12-05T22:51:28.000Z",
+          "url": "https://x.com/rauchg/status/2129347953827668189",
+          "likes": 962,
+          "retweets": 16,
+          "replies": 99,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Harrison Chase",
+      "handle": "hwchase17",
+      "bio": "@LangChain\n\nAlways hiring: https://t.co/D5Ut3loFO7",
+      "tweets": [
+        {
+          "id": "2129354992222151135",
+          "text": "linear is a great position to thrive in the era of agents https://t.co/VLWMedPlLJ",
+          "createdAt": "2026-12-05T23:19:26.000Z",
+          "url": "https://x.com/hwchase17/status/2129354992222151135",
+          "likes": 32,
+          "retweets": 2,
+          "replies": 17,
+          "isQuote": true,
+          "quotedTweetId": "2129345118343737832"
+        },
+        {
+          "id": "2129310496608452921",
+          "text": "Great point that I overlooked\n\nTickets are GREAT for audits https://t.co/lMN1xTg0KU",
+          "createdAt": "2026-12-05T20:22:37.000Z",
+          "url": "https://x.com/hwchase17/status/2129310496608452921",
+          "likes": 11,
+          "retweets": 0,
+          "replies": 13,
+          "isQuote": true,
+          "quotedTweetId": "2129299711815192612"
+        },
+        {
+          "id": "2129286096081375345",
+          "text": "this is precisely why IT is ripe to be transformed with agents https://t.co/eXHhdHZ61G",
+          "createdAt": "2026-12-05T18:45:40.000Z",
+          "url": "https://x.com/hwchase17/status/2129286096081375345",
+          "likes": 41,
+          "retweets": 3,
+          "replies": 24,
+          "isQuote": true,
+          "quotedTweetId": "2129280897484788194"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+      "tweets": [
+        {
+          "id": "2129334177736904812",
+          "text": "American AI, Chinese Roots? Who is distilling whom - @natolambert https://t.co/pZwAbPhosc https://t.co/ToeZuYPRcB",
+          "createdAt": "2026-12-05T21:56:43.000Z",
+          "url": "https://x.com/mattturck/status/2129334177736904812",
+          "likes": 4,
+          "retweets": 0,
+          "replies": 3,
+          "isQuote": true,
+          "quotedTweetId": "2128599927366300118",
+          "media": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2129334086837624832/img/6OdGJ6PYm5dT11Qw.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2129257899452948713",
+          "text": "Turns out “irrelevant” France actually produces incredible missiles https://t.co/QthzHzxr8o",
+          "createdAt": "2026-12-05T16:53:37.000Z",
+          "url": "https://x.com/mattturck/status/2129257899452948713",
+          "likes": 96,
+          "retweets": 7,
+          "replies": 3,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYyhdSmWkAA6CRo.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+      "tweets": [
+        {
+          "id": "2129344905403412983",
+          "text": "Exhibit 34\n\nhttps://t.co/OKNDj2lrak https://t.co/2EmMthJQuO",
+          "createdAt": "2026-12-05T22:39:21.000Z",
+          "url": "https://x.com/nikunj/status/2129344905403412983",
+          "likes": 8,
+          "retweets": 0,
+          "replies": 1,
+          "isQuote": true,
+          "quotedTweetId": "2127908909394616538"
+        },
+        {
+          "id": "2129290781945213287",
+          "text": "If you like basketball, slides, swings and airplanes (wait till the end), no better park than Cuernavaca Park in Burlingame https://t.co/gQF9e5vAwq",
+          "createdAt": "2026-12-05T19:04:17.000Z",
+          "url": "https://x.com/nikunj/status/2129290781945213287",
+          "likes": 65,
+          "retweets": 0,
+          "replies": 9,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2129290657219153920/img/AxxMaBApFkHM2ruM.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+      "tweets": [
+        {
+          "id": "2129344796506657146",
+          "text": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
+          "createdAt": "2026-12-05T22:38:55.000Z",
+          "url": "https://x.com/steipete/status/2129344796506657146",
+          "likes": 1867,
+          "retweets": 36,
+          "replies": 96,
+          "isQuote": true,
+          "quotedTweetId": "2129337079465406498"
+        },
+        {
+          "id": "2129332031926800569",
+          "text": "/r/dot/claw,grokbot or whatever you use these days.",
+          "createdAt": "2026-12-05T21:48:12.000Z",
+          "url": "https://x.com/steipete/status/2129332031926800569",
+          "likes": 8,
+          "retweets": 1,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2129331569391550546",
+          "text": "You can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
+          "createdAt": "2026-12-05T21:46:21.000Z",
+          "url": "https://x.com/steipete/status/2129331569391550546",
+          "likes": 289,
+          "retweets": 20,
+          "replies": 25,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "tweets": [
+        {
+          "id": "2129159307354931521",
+          "text": "Ok so why is it that food on Indian airlines (Indigo) is so much better than US airlines? \n\nIt is fresher, more flavorful and feels like a better fit for in-the-air food.\n\nThe quality difference is huge!",
+          "createdAt": "2026-12-05T10:21:51.000Z",
+          "url": "https://x.com/adityaag/status/2129159307354931521",
+          "likes": 354,
+          "retweets": 40,
+          "replies": 44,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Sam Altman",
+      "handle": "sama",
+      "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+      "tweets": [
+        {
+          "id": "2129317661616337322",
+          "text": "The little dot that could: https://t.co/7HH3cayq3f",
+          "createdAt": "2026-12-05T20:51:05.000Z",
+          "url": "https://x.com/sama/status/2129317661616337322",
+          "likes": 394,
+          "retweets": 7,
+          "replies": 66,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYzbGdvbAAAZi2q.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2129287327281508447",
+          "text": "This is an interesting phenomenon: https://t.co/yKbrVCZbX3",
+          "createdAt": "2026-12-05T18:50:33.000Z",
+          "url": "https://x.com/sama/status/2129287327281508447",
+          "likes": 4872,
+          "retweets": 166,
+          "replies": 589,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYy_Q5jW0AAvvlk.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2129286759980941733",
+          "text": "Very much appreciate this from Anthropic! https://t.co/qN8lEzNz2E",
+          "createdAt": "2026-12-05T18:48:18.000Z",
+          "url": "https://x.com/sama/status/2129286759980941733",
+          "likes": 12128,
+          "retweets": 427,
+          "replies": 526,
+          "isQuote": true,
+          "quotedTweetId": "2128932614069444731"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Nous Research",
+      "handle": "NousResearch",
+      "bio": "A bunch of nerds making progress\n\nhttps://t.co/vrD0aDIGDQ",
+      "tweets": [
+        {
+          "id": "2129276493469741192",
+          "text": "This app is gonna blow your shit smoove off",
+          "createdAt": "2026-12-05T18:07:30.000Z",
+          "url": "https://x.com/NousResearch/status/2129276493469741192",
+          "likes": 4353,
+          "retweets": 157,
+          "replies": 293,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Cheng Lou",
+      "handle": "_chenglou",
+      "bio": "Worked on: @reactjs, @messenger, @reasonml, @rescriptlang, @midjourney\nCurrent projects: Pretext, Handwired",
+      "tweets": [
+        {
+          "id": "2129441126830792871",
+          "text": "The scary part about @DiscoLoopAI is that while many ex-FAANG seniors startups are die by over-engineering, here it's a genuine positive. E.g. rolling your own version control would've killed startups in the past, but nowadays it just helps agents scale &amp; fulfill bitter lesson",
+          "createdAt": "2026-12-06T05:01:42.000Z",
+          "url": "https://x.com/_chenglou/status/2129441126830792871",
+          "likes": 234,
+          "retweets": 2,
+          "replies": 8,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Lulu Cheng Meservey",
+      "handle": "lulumeservey",
+      "bio": "Rostra founder, Shopify board, ex Activision & Substack, writing https://t.co/4xKo7wQTQo",
+      "tweets": [
+        {
+          "id": "2129293193326022781",
+          "text": "https://t.co/s2Iu2AjyQZ https://t.co/8acz6vbDJB",
+          "createdAt": "2026-12-05T19:13:52.000Z",
+          "url": "https://x.com/lulumeservey/status/2129293193326022781",
+          "likes": 183,
+          "retweets": 3,
+          "replies": 10,
+          "isQuote": true,
+          "quotedTweetId": "2129255983037710465",
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYzE35FWoAAx5DH.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2129274697871221238",
+          "text": "ht hall of famer @paularambles",
+          "createdAt": "2026-12-05T18:00:22.000Z",
+          "url": "https://x.com/lulumeservey/status/2129274697871221238",
+          "likes": 11,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2129274100606738754",
+          "text": "Mordor is walkable and I will die on this hill https://t.co/lMtCcqoX8J",
+          "createdAt": "2026-12-05T17:58:00.000Z",
+          "url": "https://x.com/lulumeservey/status/2129274100606738754",
+          "likes": 1318,
+          "retweets": 64,
+          "replies": 47,
+          "isQuote": true,
+          "quotedTweetId": "2128208618390466655"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "alphaXiv",
+      "handle": "askalphaxiv",
+      "bio": "High fidelity research",
+      "tweets": [
+        {
+          "id": "2129425067302178844",
+          "text": "This new research suggests that JEPA models might follow a very different scaling law from LLMs, where increasing model size could be much more important than increasing training data.\n\nThis paper study LeVJEPA, which a video-based JEPA that learns by matching representations of different views of the same video, testing models from 5.5M to 1B parameters trained on roughly 170,000 hours of video.\n\nSurprisingly, they find that the compute-optimal amount of fresh training data grows roughly with the square root of model size, much slower than conventional LLM scaling laws. \n\nTheir scaling laws predict held-out training losses with just 1.3% average error, while lower loss strongly correlates with better image recognition, video understanding, and robotic manipulation performance.\n\nhttps://t.co/mBqV9Qr6wb",
+          "createdAt": "2026-12-06T03:57:53.000Z",
+          "url": "https://x.com/askalphaxiv/status/2129425067302178844",
+          "likes": 180,
+          "retweets": 19,
+          "replies": 12,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HY08zLhaAAAx2eu.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2129363666328007158",
+          "text": "\"SID-2 Technical Report: Scaling Search Swarms\"\n\nSingle-agent search models run into two limits on hard queries: more turns add latency, and retrieved documents pile into one context window.\n\nSID Research trained SID-2 Swarm, a team of small RL agents that fork into separate contexts, search in parallel, and message each other findings before fusing their rankings. \n\nPer FLOP, coordinated swarms beat both larger models and fusing independent runs, since search benefits more from exploring wider than thinking deeper on fewer docs.\n\nRead here: https://t.co/ttIcew3cPJ",
+          "createdAt": "2026-12-05T23:53:54.000Z",
+          "url": "https://x.com/askalphaxiv/status/2129363666328007158",
+          "likes": 47,
+          "retweets": 10,
+          "replies": 2,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HY0E6KPboAAEC33.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Lee Robinson",
+      "handle": "leerob",
+      "bio": "Product at SpaceX. Previously Cursor and Vercel/Next.js. Helping build @bot.",
+      "tweets": [
+        {
+          "id": "2129232421195555192",
+          "text": "Every human decision, steer, and comment needs to be training data to improve your software engineering flywheel.\n\nYour agents should never make the same error twice. Fixes need to be turned into code, skills, CI, and scripts to categorically prevent the same issue in the future.",
+          "createdAt": "2026-12-05T15:12:23.000Z",
+          "url": "https://x.com/leerob/status/2129232421195555192",
+          "likes": 846,
+          "retweets": 29,
+          "replies": 132,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "tweets": [
+        {
+          "id": "2129386299610267982",
+          "text": "✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.\n\nOver time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code. Metrics are up across the board. Arm your engineers with the incredible Gemini 4 models!\n\nWe have multiple rewrites like this happening across the app right now. More soon!",
+          "createdAt": "2026-12-06T01:23:50.000Z",
+          "url": "https://x.com/joshwoodward/status/2129386299610267982",
+          "likes": 1000,
+          "retweets": 39,
+          "replies": 159,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HY0Y36xbYAAMn-F.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Deedy Das",
+      "handle": "deedydas",
+      "bio": "Partner at @MenloVentures. Investor: Anthropic, OpenRouter, Modal, Wispr, Pangram, Greptile, Inception, Goodfire.\n\nprior: Glean, Google Search. Cornell CS.",
+      "tweets": [
+        {
+          "id": "2129228174542405732",
+          "text": "I've switched from running to incline walking for cardio and I'm down 35lbs this year.\n\n1hr of 12% incline at 3.2mph/5.2kmph typically burns ~700cals a session. And I do it 3x a week.\n\nThe main difference for me vs other forms of cardio was:\n- Didn't feel like as daunting as a morning 5k run \n- Easier on the knees\n- You can actually watch something while doing it\n- Doesn't spike your appetite in the same way\n- Studies show it burns more fat/calorie than running\n\nI switched because I was looking for the scientifically best ratio of calorie burn to perceived exertion, and lo and behold: the incline walk!",
+          "createdAt": "2026-12-05T14:55:30.000Z",
+          "url": "https://x.com/deedydas/status/2129228174542405732",
+          "likes": 3188,
+          "retweets": 115,
+          "replies": 215,
+          "isQuote": true,
+          "quotedTweetId": "2128096210640617735",
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYyJvEbawAA6f26.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2129215669229039637",
+          "text": "I pointed out how broken the Google AI pricing page was and in just one week, they fixed it.\n\nThis is testament to how differently Google is operating in this race. They're listening to their users with a sense of urgency.\n\nShout out to the incredible work Logan (@OfficialLoganK) and Josh (@joshwoodward) for making it happen.\n\nWith access to plenty of capital, talent and every layer of the tech stack, it was always theoretically clear they're going to be formidable but they're also showing it in their actions.\n\nNeon truly is a pretty special model. 4o level text game with Opus level intelligence.",
+          "createdAt": "2026-12-05T14:05:49.000Z",
+          "url": "https://x.com/deedydas/status/2129215669229039637",
+          "likes": 2014,
+          "retweets": 45,
+          "replies": 157,
+          "isQuote": true,
+          "quotedTweetId": "2126478553613295651",
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYx-WU7WsAAcNHg.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "xBuilders": 17,
+    "totalTweets": 32
+  },
+  "errors": [
+    "X API: User not found: jenny_wen"
+  ]
+}
