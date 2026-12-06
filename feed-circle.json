@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T01:16:41.475Z",
-  "tweetsAt": "2026-12-06T01:22:49.364Z",
+  "generatedAt": "2026-12-06T01:32:28.628Z",
+  "tweetsAt": "2026-12-06T01:32:28.628Z",
   "handle": "lily_gpupoor",
   "windowDays": 28,
   "weekDays": 7,
@@ -15,7 +15,7 @@
     "myLikes": true
   },
   "stats": {
-    "peopleInWindow": 891,
+    "peopleInWindow": 890,
     "interactionsInWindow": 1050
   },
   "tabs": {
@@ -32,27 +32,27 @@
       "yacinelearning"
     ],
     "owe": [
-      "ivy_wylder",
-      "MikeDrucker",
-      "missmayn",
-      "NickADobos",
-      "noyeahobviously",
-      "giovannibassi",
-      "HarperSCarroll",
-      "BrandonLBradfor",
-      "ChrisLaubAI",
-      "wtflanksteak"
+      "astridwilde",
+      "gharik",
+      "kienored",
+      "YuchenHe07",
+      "KyleSGibson",
+      "jenelaina",
+      "anshuman1",
+      "heiyanfei",
+      "beingbtc",
+      "stef_j_30"
     ],
     "reaching": [
       "ashebytes",
       "kevin_t_ngo",
+      "samyamiam",
       "lexfridman",
       "JensenHuang",
       "swyx",
       "JustinLin610",
       "JeremyNguyenPhD",
       "picocreator",
-      "samyamiam",
       "JeffDean"
     ],
     "quiet": [
@@ -64,26 +64,26 @@
       "Daeshawn",
       "eve_bouff",
       "IlianTopch19102",
-      "ciguleva"
+      "kashvi"
     ],
     "well": [
       "dzhng",
+      "Jimosax",
       "niloofar_mire",
       "calxoxo",
-      "Jimosax",
       "0xileri",
       "karthikmenta",
+      "YadKonrad",
       "AhmadMustafaAn1",
       "moby763canary21",
-      "rajpdus",
-      "dmalmros"
+      "rajpdus"
     ]
   },
   "counts": {
-    "big": 113,
-    "owe": 171,
-    "reaching": 91,
-    "quiet": 125,
+    "big": 76,
+    "owe": 37,
+    "reaching": 87,
+    "quiet": 94,
     "well": 23
   },
   "people": [
@@ -170,14 +170,96 @@
       ]
     },
     {
-      "handle": "niloofar_mire",
+      "handle": "Jimosax",
       "score": 24,
+      "inbound": {
+        "reply": 2,
+        "quote": 0,
+        "repost": 2,
+        "like": 2,
+        "total": 6,
+        "week": 4
+      },
+      "outbound": {
+        "total": 4,
+        "week": 3
+      },
+      "owed": -2,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@0xliquidk0 @lily_gpupoor That’s called real market efficiency",
+        "url": "https://x.com/Jimosax/status/2127436958104531197",
+        "at": "2026-11-30T16:17:51+00:00"
+      },
+      "followsYou": true,
+      "youFollow": true,
+      "mutual": true,
+      "inDigest": false,
+      "followers": 1577,
+      "history": 2,
+      "myLikes": 6,
+      "status": "well",
+      "move": null,
+      "id": "2081096071766540288",
+      "name": "James",
+      "bio": "Applied AI Enablement | Ambitiously Solving Problems | Generalist. \n\nMake The Film",
+      "avatar": "https://pbs.twimg.com/profile_images/2115275570728828928/5AZLCDZX_normal.jpg",
+      "tweets": [
+        {
+          "id": "2129306308327465387",
+          "text": "Install in one line (Claude Code, Codex, Cursor, Gemini CLI):  npx skills add JamesDimachkie/make-the-film  Runs on CPU for 2D/pixel films. For 3D shaders like this, use a strong GPU + max effort so the agent can iterate fast.\n\nhttps://t.co/4cBykFAXAm",
+          "createdAt": "2026-12-05T20:05:59.000Z",
+          "url": "https://x.com/Jimosax/status/2129306308327465387",
+          "likes": 3,
+          "replies": 1,
+          "views": 168,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        },
+        {
+          "id": "2129306111300063736",
+          "text": "Sonnet 5.6/Sonnet Next is about to change video and game creation forever. This video was created entirely in code using Make The Film in 46 minutes flat.\n\nThis does not use Blender, a game engine, Three.js, Remotion, HyperFrames or any other 3D package or video framework. https://t.co/GvgUv0gic9",
+          "createdAt": "2026-12-05T20:05:12.000Z",
+          "url": "https://x.com/Jimosax/status/2129306111300063736",
+          "likes": 43,
+          "replies": 7,
+          "views": 3400,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        },
+        {
+          "id": "2129279268068999238",
+          "text": "Install in one line (Claude Code, Codex, Cursor, Gemini CLI):  npx skills add JamesDimachkie/make-the-film  Runs on CPU for 2D/pixel films. For 3D shaders like this, use a strong GPU + max effort so the agent can iterate fast. \n\nhttps://t.co/4cBykFAXAm",
+          "createdAt": "2026-12-05T18:18:32.000Z",
+          "url": "https://x.com/Jimosax/status/2129279268068999238",
+          "likes": 1,
+          "replies": 0,
+          "views": 181,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        },
+        {
+          "id": "2129279131942850587",
+          "text": "Sonnet 5.6/ Sonnet Next is... Immaculate. Here's my first result from testing with it. \n\nSonnet worked 44 minutes (09:24 to 10:08). No elaborate prompting or setup. it used less than 3% of my weekly limit, and created this using the prompt below.\n\n\"The sonnet agent is sonnet 5.6/sonnet next. We are doing some testing into what it can make. let's try make the film skill + make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.\"\n\nGithub Below 👇",
+          "createdAt": "2026-12-05T18:17:59.000Z",
+          "url": "https://x.com/Jimosax/status/2129279131942850587",
+          "likes": 51,
+          "replies": 7,
+          "views": 2490,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        }
+      ]
+    },
+    {
+      "handle": "niloofar_mire",
+      "score": 23,
       "inbound": {
         "reply": 3,
         "quote": 0,
         "repost": 3,
-        "like": 6,
-        "total": 12,
+        "like": 5,
+        "total": 11,
         "week": 0
       },
       "outbound": {
@@ -197,7 +279,7 @@
       "inDigest": false,
       "followers": 13425,
       "history": 5,
-      "myLikes": 7,
+      "myLikes": 4,
       "status": "well",
       "move": null,
       "id": "1467438402",
@@ -231,13 +313,13 @@
     },
     {
       "handle": "calxoxo",
-      "score": 23,
+      "score": 22,
       "inbound": {
         "reply": 4,
         "quote": 0,
         "repost": 1,
-        "like": 8,
-        "total": 13,
+        "like": 7,
+        "total": 12,
         "week": 0
       },
       "outbound": {
@@ -290,88 +372,6 @@
       ]
     },
     {
-      "handle": "Jimosax",
-      "score": 22,
-      "inbound": {
-        "reply": 2,
-        "quote": 0,
-        "repost": 2,
-        "like": 1,
-        "total": 5,
-        "week": 3
-      },
-      "outbound": {
-        "total": 4,
-        "week": 3
-      },
-      "owed": -2,
-      "lastInteraction": {
-        "kind": "reply",
-        "text": "@0xliquidk0 @lily_gpupoor That’s called real market efficiency",
-        "url": "https://x.com/Jimosax/status/2127436958104531197",
-        "at": "2026-11-30T16:17:51+00:00"
-      },
-      "followsYou": true,
-      "youFollow": true,
-      "mutual": true,
-      "inDigest": false,
-      "followers": 1577,
-      "history": 2,
-      "myLikes": 6,
-      "status": "well",
-      "move": null,
-      "id": "2081096071766540288",
-      "name": "James",
-      "bio": "Applied AI Enablement | Ambitiously Solving Problems | Generalist. \n\nMake The Film",
-      "avatar": "https://pbs.twimg.com/profile_images/2115275570728828928/5AZLCDZX_normal.jpg",
-      "tweets": [
-        {
-          "id": "2129306308327465387",
-          "text": "Install in one line (Claude Code, Codex, Cursor, Gemini CLI):  npx skills add JamesDimachkie/make-the-film  Runs on CPU for 2D/pixel films. For 3D shaders like this, use a strong GPU + max effort so the agent can iterate fast.\n\nhttps://t.co/4cBykFAXAm",
-          "createdAt": "2026-12-05T20:05:59.000Z",
-          "url": "https://x.com/Jimosax/status/2129306308327465387",
-          "likes": 3,
-          "replies": 1,
-          "views": 167,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2129306111300063736",
-          "text": "Sonnet 5.6/Sonnet Next is about to change video and game creation forever. This video was created entirely in code using Make The Film in 46 minutes flat.\n\nThis does not use Blender, a game engine, Three.js, Remotion, HyperFrames or any other 3D package or video framework. https://t.co/GvgUv0gic9",
-          "createdAt": "2026-12-05T20:05:12.000Z",
-          "url": "https://x.com/Jimosax/status/2129306111300063736",
-          "likes": 42,
-          "replies": 7,
-          "views": 3377,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2129279268068999238",
-          "text": "Install in one line (Claude Code, Codex, Cursor, Gemini CLI):  npx skills add JamesDimachkie/make-the-film  Runs on CPU for 2D/pixel films. For 3D shaders like this, use a strong GPU + max effort so the agent can iterate fast. \n\nhttps://t.co/4cBykFAXAm",
-          "createdAt": "2026-12-05T18:18:32.000Z",
-          "url": "https://x.com/Jimosax/status/2129279268068999238",
-          "likes": 1,
-          "replies": 0,
-          "views": 180,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2129279131942850587",
-          "text": "Sonnet 5.6/ Sonnet Next is... Immaculate. Here's my first result from testing with it. \n\nSonnet worked 44 minutes (09:24 to 10:08). No elaborate prompting or setup. it used less than 3% of my weekly limit, and created this using the prompt below.\n\n\"The sonnet agent is sonnet 5.6/sonnet next. We are doing some testing into what it can make. let's try make the film skill + make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.\"\n\nGithub Below 👇",
-          "createdAt": "2026-12-05T18:17:59.000Z",
-          "url": "https://x.com/Jimosax/status/2129279131942850587",
-          "likes": 49,
-          "replies": 7,
-          "views": 2461,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        }
-      ]
-    },
-    {
       "handle": "0xileri",
       "score": 15,
       "inbound": {
@@ -414,7 +414,7 @@
           "url": "https://x.com/0xileri/status/2129229323370692877",
           "likes": 170,
           "replies": 28,
-          "views": 11969,
+          "views": 12022,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -425,7 +425,7 @@
           "url": "https://x.com/0xileri/status/2129202881194791211",
           "likes": 94,
           "replies": 21,
-          "views": 3625,
+          "views": 3632,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -436,7 +436,7 @@
           "url": "https://x.com/0xileri/status/2129119834101399563",
           "likes": 88,
           "replies": 19,
-          "views": 2577,
+          "views": 2578,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -447,7 +447,215 @@
           "url": "https://x.com/0xileri/status/2129085512044671086",
           "likes": 72,
           "replies": 21,
-          "views": 1685,
+          "views": 1687,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        }
+      ]
+    },
+    {
+      "handle": "gharik",
+      "score": 13,
+      "inbound": {
+        "reply": 0,
+        "quote": 0,
+        "repost": 4,
+        "like": 1,
+        "total": 5,
+        "week": 0
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 0,
+      "lastInteraction": null,
+      "followsYou": true,
+      "youFollow": true,
+      "mutual": true,
+      "inDigest": false,
+      "followers": 10129,
+      "history": 0,
+      "myLikes": 0,
+      "status": "owe",
+      "move": "reply",
+      "id": "6096152",
+      "name": "Georges Harik",
+      "bio": "humans& co-founder, 7th employee google, co-created adwords online, co-created adsense targeting, worked on ai, gmail, calendar, bought android.",
+      "avatar": "https://pbs.twimg.com/profile_images/96876424/georges_normal.jpg",
+      "tweets": [
+        {
+          "id": "2129335356273447036",
+          "text": "Btw I am also liking Carbon a lot for more complex ml work",
+          "createdAt": "2026-12-05T22:01:24.000Z",
+          "url": "https://x.com/gharik/status/2129335356273447036",
+          "likes": 0,
+          "replies": 0,
+          "views": 187,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        },
+        {
+          "id": "2129291010220204143",
+          "text": "This is a reasonable way to choose a model if you work on ml/ai https://t.co/FjxBsY1WTl",
+          "createdAt": "2026-12-05T19:05:11.000Z",
+          "url": "https://x.com/gharik/status/2129291010220204143",
+          "likes": 42,
+          "replies": 2,
+          "views": 3854,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        },
+        {
+          "id": "2128457399816118279",
+          "text": "Maybe the large labs could have 8 hour rather than 5 hour limit resets so people can sleep.",
+          "createdAt": "2026-12-03T11:52:43.000Z",
+          "url": "https://x.com/gharik/status/2128457399816118279",
+          "likes": 44,
+          "replies": 7,
+          "views": 2472,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        },
+        {
+          "id": "2128231179471958133",
+          "text": "I have moved most if not all of my work not onto gemini for the moment. Using carbon more for the complex stuff.",
+          "createdAt": "2026-12-02T20:53:48.000Z",
+          "url": "https://x.com/gharik/status/2128231179471958133",
+          "likes": 109,
+          "replies": 5,
+          "views": 5829,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        }
+      ]
+    },
+    {
+      "handle": "heiyanfei",
+      "score": 12,
+      "inbound": {
+        "reply": 2,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 2,
+        "week": 2
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 2,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@nhinguyen30s @lily_gpupoor 感觉真假难辨了。",
+        "url": "https://x.com/heiyanfei/status/2127746768393974209",
+        "at": "2026-12-01T12:48:55+00:00"
+      },
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false,
+      "followers": 2665,
+      "history": 2,
+      "myLikes": 0,
+      "status": "owe",
+      "move": "reply",
+      "id": "401150700",
+      "name": "Jerry Black",
+      "bio": "深耕软件行业 💻 | 专注 AI 落地、eSIM 通信与 Web3 探索 🌐 | 持续构建与折腾前沿科技 ⚡ | 欢迎同频交流，DM 开放 🤝",
+      "avatar": "https://pbs.twimg.com/profile_images/2054021897319337984/EFyC4tD0_normal.jpg",
+      "tweets": [
+        {
+          "id": "2129199430658302270",
+          "text": "一条讲 Agent 记忆的帖，收藏（8996）比点赞（5578）还多。\n他的结论：别急着做摘要，让 Agent 直接用 SQL 查自己的原始日志。\n\n@arjunkmrm 12/2 23:32（新加坡时间）发帖，配了篇博客（文末推荐了他们的评测产品 Hatchery）。我核到 12/5 20:47（新加坡时间）：5578赞｜8996收藏｜79.7万浏览\n\n🗃️ 他声称的（作者自测，代码和评测记录公开，我没复跑）：\n1️⃣ DolphinBench：原始日志 85.7%｜$4.73，Graphon 84.0%｜$11.84（自报），Mem0 70.7%｜$96.21\n2️⃣ 帖子写「所有主流基准 SOTA」；博客正文是「胜过或持平」，LongMemEval V2 上他 79.8%，AgentRunbook-C 81.2%\n3️⃣ 做摘要（dreaming）带来的变化：Sonnet 5.5 +0.227｜Haiku 5.5 +0.134｜Opus 5.5 −0.011。这是平均得分的差，只测了 Continual Learning Bench 的 database_exploration 一个子集\n\n🧹 我的看法：\n摘要这一层，我该先问它。\n压缩的时候，得先猜以后会问什么。猜漏了，原始信息就没了。\n但他自己也写了：要低延迟的场景，每次都搜日志未必行得通，所以他提的是缓存＋索引＋原始日志三层，不是全删。\n@poteto 12/4 04:52 说的是代码库里的文字，不是记忆，方向相近：「大部分甚至全部非结构化文本，都是负债」，8206赞｜7643收藏。他还说，跑 evals 可能会发现它反而拖低模型表现。\n我打算先盘一遍自己 Agent 的记忆：哪几层是摘要出来的，原始记录还在不在。\n\n你的 Agent 记忆里，哪一层是摘要出来的？敢不敢删掉它，再跑一遍评测？\n\n来源：\n@arjunkmrm https://t.co/kI9zKX3xed\n博客 https://t.co/oNXZCMHHh8\n代码 https://t.co/Bdkyo0GtFs\n@poteto https://t.co/miE1DrQFTQ",
+          "createdAt": "2026-12-05T13:01:17.000Z",
+          "url": "https://x.com/heiyanfei/status/2129199430658302270",
+          "likes": 1,
+          "replies": 1,
+          "views": 45,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        },
+        {
+          "id": "2129198024958300607",
+          "text": "两家都晒了 loss，别急着比谁低。\n\n@AnthropicAI 12/5 03:21（新加坡时间）发帖：首席科学官 Jared Kaplan 公开了 Anthropic 的预训练 loss 曲线，接在 OpenAI 的 @merettm 之后。\n@merettm（Jakub Pachocki）11/23 01:03（新加坡时间）发帖，推了他们的文章，主张各家用 perplexity 等指标定「共同限速」。\n\n我核到 12/5 20:45（新加坡时间）：Anthropic 这条 13630赞｜4839收藏｜391.7万浏览\n\n📈 图和文章里写明的：\n1️⃣ 两张图各用各自的代码库测，图注写明：高度不能在两家之间比。纵轴数值有标（对数坐标）：Anthropic 约 0.22–0.32，OpenAI 约 0.70–1.00\n2️⃣ Kaplan 转述 Jakub 的三条好处：一个数能概括很多能力｜多年一直有信息量，不像 benchmark 会饱和｜loss 往下掉时冒出的新能力，可能提前预警。他补一条：RL 之前就能测\n3️⃣ 他说的三个坑：看不到 RL 带来的提升｜容易被调（Goodhart）｜只限预训练，会逼实验室多做 RL，他认为那可能更危险\n例子：Claude 3.5 / 3.6 / 3.7 Sonnet 的 loss 几乎一样，Anthropic 内部能力指数分别是 130、133、140\n\n🪜 我的看法：\n我不会拿这两张图比谁领先。图注写了高度没法比，Kaplan 也写了：两家最好的已发布模型，在他们的内部指数上相差大约 10 分以内（他也注明两边测试条件不一样）。\n我的读法（非官方说法）：这更像两家在争「给前沿踩刹车的尺子怎么量」，不是排名。\nloss 我会当一格刻度，不会当唯一的闸。\n\n你会信一个数字来衡量 AI 进度，还是要看好几个？\n\n来源：\n@AnthropicAI https://t.co/riU1oNumql\nKaplan 文章 https://t.co/Fz4T75pgnE\n@merettm https://t.co/9W1PpWSXfk\nOpenAI 文章 https://t.co/151NkyowFW",
+          "createdAt": "2026-12-05T12:55:42.000Z",
+          "url": "https://x.com/heiyanfei/status/2129198024958300607",
+          "likes": 1,
+          "replies": 1,
+          "views": 74,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        },
+        {
+          "id": "2128826807659180457",
+          "text": "🏁 选模型，也要选 harness。\n\nOpenClaw 把 ShellBench 从 12 个模型扩到 19 个，5 套 harness，共 84,600 次尝试。\n串里第 3 条开头写的是「Pick the pair, not just the model.」\n\n@openclaw 12/4 01:17（新加坡时间）发帖。100 道日常任务，一次尝试要通过全部评分检查才算过。\n五套 harness：OpenClaw｜Pi｜Hermes｜Codex｜Claude Code。\n\n1️⃣ 日常任务仍然难。单次尝试通过率最高是 GPT-6 Astra 62.5%，这是五套 harness 的平均。\n2️⃣ 前三名挤在一起：Astra 62.5%｜Claude Fable 5.2 61.9%｜GPT-6.1 Sol 61.4%，差 1.1 个百分点。\n估算的解题 token 成本差很多：每次尝试约 $1.10｜$0.83｜$0.19（Astra｜Fable 5.2｜Sol）。按记录的 token 用量和标价估的，不含评分、基础设施和没观察到的重试，不是账单。\n3️⃣ 五套都跑过的 18 个模型里：\n同一套 harness 内，模型最高和最低的差，中位 47.9 个百分点。\n同一个模型换 harness，这个差的中位是 8.3。\n只看平均分最高的五个模型，两个数变成 7.9 和 9.6。换 harness 拉开得更大。\n\n我核到 12/4 19:58（新加坡时间）：531赞｜76收藏｜19.9万浏览\n\n⚖️ 我的看法：\n别再只问「哪个模型更强」了。\n头部已经挤在一起，我会把模型和 harness 当成一对来挑，再看每次尝试花多少。\n不过头部这五个是按成绩挑出来的。论文自己也写了，这不等于高性能模型都这样，也不是换 harness 的因果结论。\n\n你挑 Agent，是先定模型，还是模型和 harness 一起定？\n\n来源：\n@openclaw https://t.co/ncdV6XE4RY\n博客 https://t.co/ISsxGJXQ59\n论文 https://t.co/ItvaWKti9C",
+          "createdAt": "2026-12-04T12:20:37.000Z",
+          "url": "https://x.com/heiyanfei/status/2128826807659180457",
+          "likes": 5,
+          "replies": 3,
+          "views": 66,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        },
+        {
+          "id": "2128826719511670949",
+          "text": "Anthropic 把 Agent 配置，也做成了 Terraform。\n\n@ClaudeDevs 12/4 06:43（新加坡时间）发帖：Anthropic 的 Terraform provider 进入公测（原文：public beta）。\n原帖写的是：Claude Managed Agents、workspace、成员，都能写成代码，和你其他的基础设施一起做版本管理，每次改动先用 terraform plan 看一遍。\n安装地址：anthropics/anthropic\n\n我核到 12/4 20:00（新加坡时间）：6031赞｜3955收藏｜62.6万浏览\n\n🧱 官方自己在串里补了一条，能管的不止这三样：\n1️⃣ Managed Agents：环境｜vault｜技能｜记忆库｜部署\n2️⃣ Admin API：服务账号｜Workload Identity Federation｜客户自管加密密钥\n\n🧩 但有几样管不了，官方文档写明了：\n1️⃣ Developer API key、邀请、用量报告，官方让你直接调 Admin API\n2️⃣ 会话不归它管，官方示例写的是用 SDK 或 ant CLI 来开\n3️⃣ 官方提醒公测期间可能有破坏性变更；不少资源的删除保护默认开着，要先关掉才能 destroy\n4️⃣ state 和 plan 输出是明文，system prompt、技能文件都会在里面（vault 密钥是只写的，不进 state）\n\n我的看法：\nHarness 已经从「写提示词」，走到「写基础设施」。\nAgent 的环境、技能、成员角色，现在都能和基础设施一起进版本库、走审查。\n不过 plan 看得清，不等于外面没人改过。有人在 Terraform 外面发了新的技能版本，官方写的是下一次 apply 会把你声明的文件再发一遍。\n还有，state 是明文的，system prompt 也在里面。我会把 state 当敏感文件看。\n\n你会把 Agent 配置也放进 git、走 PR 审查吗？\n\n来源：\n@ClaudeDevs https://t.co/cPVYsUxLy5\n官方串下一条 https://t.co/THHsbWe328\n官方文档 https://t.co/vux79zpfzz\nTerraform Registry https://t.co/gn2E1KBREf",
+          "createdAt": "2026-12-04T12:20:16.000Z",
+          "url": "https://x.com/heiyanfei/status/2128826719511670949",
+          "likes": 0,
+          "replies": 0,
+          "views": 33,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        }
+      ]
+    },
+    {
+      "handle": "jenelaina",
+      "score": 12,
+      "inbound": {
+        "reply": 2,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 2,
+        "week": 2
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 2,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@ProjectPatrice @lily_gpupoor @prds9888 Lily is society, in her own little mind",
+        "url": "https://x.com/jenelaina/status/2127555389948559744",
+        "at": "2026-12-01T00:08:27+00:00"
+      },
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false,
+      "followers": 3712,
+      "history": 2,
+      "myLikes": 0,
+      "status": "owe",
+      "move": "reply",
+      "id": "2817624368",
+      "name": "Jen says TY Michigan! ♥️💧",
+      "bio": "she/her/Michigander, nonprofit comms etc, newly union! Tweets here my own. Team #GreatLakes #MopUpMichigan #FreePalestine. Speramus Meliora; Resurget Cineribus.",
+      "avatar": "https://pbs.twimg.com/profile_images/2060161968317587460/ZxkQUxTa_normal.jpg",
+      "tweets": [
+        {
+          "id": "2129324119724319203",
+          "text": "Medicare for all, now. https://t.co/4DtzL5qKyi https://t.co/fhbP5WoooD",
+          "createdAt": "2026-12-05T21:16:45.000Z",
+          "url": "https://x.com/jenelaina/status/2129324119724319203",
+          "likes": 5,
+          "replies": 2,
+          "views": 225,
           "alreadyReplied": false,
           "alreadyLiked": false
         }
@@ -536,82 +744,201 @@
       ]
     },
     {
-      "handle": "dmalmros",
-      "score": 10,
+      "handle": "kienored",
+      "score": 12,
       "inbound": {
         "reply": 2,
         "quote": 0,
         "repost": 0,
-        "like": 1,
-        "total": 3,
-        "week": 1
+        "like": 0,
+        "total": 2,
+        "week": 2
       },
       "outbound": {
-        "total": 1,
+        "total": 0,
         "week": 0
       },
-      "owed": 1,
+      "owed": 2,
       "lastInteraction": {
         "kind": "reply",
-        "text": "@lily_gpupoor $20 flat for a deal-hunting swarm is a steal. Real cost is checking it didn't buy 40 air fryers. Best deal it found?",
-        "url": "https://x.com/dmalmros/status/2126962187398750579",
-        "at": "2026-11-29T08:51:17+00:00"
+        "text": "@lily_gpupoor lol. https://t.co/r8RIRqkT8t",
+        "url": "https://x.com/kienored/status/2127433537515393053",
+        "at": "2026-11-30T16:04:15+00:00"
       },
       "followsYou": false,
       "youFollow": false,
       "mutual": false,
       "inDigest": false,
-      "followers": 130,
+      "followers": 4455,
       "history": 2,
-      "myLikes": 1,
-      "status": "well",
-      "move": null,
-      "id": "219624344",
-      "name": "Daniel",
-      "bio": "Building @impakta_io - AI for climate & finance. Part time investor and all that shit..",
-      "avatar": "https://pbs.twimg.com/profile_images/2107362798481149952/tqzkaHNw_normal.jpg",
+      "myLikes": 0,
+      "status": "owe",
+      "move": "reply",
+      "id": "1140311085154619392",
+      "name": "kienored",
+      "bio": "",
+      "avatar": "https://pbs.twimg.com/profile_images/1906854714492555264/hnZC-UgB_normal.jpg",
+      "tweets": []
+    },
+    {
+      "handle": "KyleSGibson",
+      "score": 12,
+      "inbound": {
+        "reply": 2,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 2,
+        "week": 2
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 2,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@the_real_dgraz @rcjh_ku_ @lily_gpupoor they do. they see human labor as worthless",
+        "url": "https://x.com/KyleSGibson/status/2127433773461762273",
+        "at": "2026-11-30T16:05:12+00:00"
+      },
+      "followsYou": false,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false,
+      "followers": 4222,
+      "history": 2,
+      "myLikes": 0,
+      "status": "owe",
+      "move": "reply",
+      "id": "352441927",
+      "name": "Kyle S. Gibson",
+      "bio": "consistently candid",
+      "avatar": "https://pbs.twimg.com/profile_images/1876008127981621248/JhjwEsjj_normal.jpg",
       "tweets": [
         {
-          "id": "2129298546117738618",
-          "text": "If your AI agent asks for approval 40 times a day, that's not a safety feature. That's a cookie banner with a GPU. #aiagents #ux",
-          "createdAt": "2026-12-05T19:35:08.000Z",
-          "url": "https://x.com/dmalmros/status/2129298546117738618",
+          "id": "2129279294782202275",
+          "text": "https://t.co/IN45cXRO0t",
+          "createdAt": "2026-12-05T18:18:38.000Z",
+          "url": "https://x.com/KyleSGibson/status/2129279294782202275",
           "likes": 0,
           "replies": 0,
-          "views": 7,
+          "views": 64,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
         {
-          "id": "2129208196258832556",
-          "text": "Every AI agent demo shows it booking the flight.\nNobody demos the undo button. That's the actual product.\n\n#aiagents #ux",
-          "createdAt": "2026-12-05T13:36:07.000Z",
-          "url": "https://x.com/dmalmros/status/2129208196258832556",
+          "id": "2129271911058215093",
+          "text": "color revolution https://t.co/f4qvawr4DL",
+          "createdAt": "2026-12-05T17:49:18.000Z",
+          "url": "https://x.com/KyleSGibson/status/2129271911058215093",
           "likes": 0,
           "replies": 0,
-          "views": 6,
+          "views": 56,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
         {
-          "id": "2129177431110045699",
-          "text": "3. Big deploys don't go out Friday afternoon. Monday you is sharper anyway.\n\nBookmark this before your next Friday deploy. What's your worst weekend incident?",
-          "createdAt": "2026-12-05T11:33:52.000Z",
-          "url": "https://x.com/dmalmros/status/2129177431110045699",
-          "likes": 0,
+          "id": "2129268815791866045",
+          "text": "statement about the statement about the statement https://t.co/onGb8L67nm",
+          "createdAt": "2026-12-05T17:37:00.000Z",
+          "url": "https://x.com/KyleSGibson/status/2129268815791866045",
+          "likes": 2,
           "replies": 0,
-          "views": 3,
+          "views": 226,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
         {
-          "id": "2129177430166311423",
-          "text": "2. Roll back first, debug Monday.\nSaturday's goal is \"customers are fine\", not \"I understand the root cause\". Your curiosity can wait 48 hours.",
-          "createdAt": "2026-12-05T11:33:52.000Z",
-          "url": "https://x.com/dmalmros/status/2129177430166311423",
+          "id": "2129259004903985468",
+          "text": "\"I’m a fan of some of the religious hype men in Bitcoin\" why though https://t.co/RJtIbUwk2c",
+          "createdAt": "2026-12-05T16:58:01.000Z",
+          "url": "https://x.com/KyleSGibson/status/2129259004903985468",
           "likes": 0,
           "replies": 1,
-          "views": 3,
+          "views": 163,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        }
+      ]
+    },
+    {
+      "handle": "YadKonrad",
+      "score": 11,
+      "inbound": {
+        "reply": 2,
+        "quote": 0,
+        "repost": 0,
+        "like": 4,
+        "total": 6,
+        "week": 1
+      },
+      "outbound": {
+        "total": 3,
+        "week": 0
+      },
+      "owed": -1,
+      "lastInteraction": {
+        "kind": "reply",
+        "text": "@lily_gpupoor 🙌 Thank You (nxt time you’re invited), making this for my researcher and comedian friends this thnx-giving in nyc👾🥳🦃🍁⚡️",
+        "url": "https://x.com/YadKonrad/status/2126054244260426052",
+        "at": "2026-11-26T20:43:26+00:00"
+      },
+      "followsYou": true,
+      "youFollow": true,
+      "mutual": true,
+      "inDigest": false,
+      "followers": 1779,
+      "history": 3,
+      "myLikes": 5,
+      "status": "well",
+      "move": null,
+      "id": "89986875",
+      "name": "Yad",
+      "bio": "- Hacking on new stuff for fun & learning 🏴‍☠️\n- Building OSS Research Tools 📝\n- NYC Standup Comedian 🎤\n- likes: ML / Prog Synth / CyberSec / Coding Agents",
+      "avatar": "https://pbs.twimg.com/profile_images/2001366156192444416/f76bqiM8_normal.jpg",
+      "tweets": [
+        {
+          "id": "2129292958973268453",
+          "text": "Mandy is a PM? and wants me to do house chores? \nLol I feel like am being rage baited by GTA",
+          "createdAt": "2026-12-05T19:12:56.000Z",
+          "url": "https://x.com/YadKonrad/status/2129292958973268453",
+          "likes": 0,
+          "replies": 0,
+          "views": 41,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        },
+        {
+          "id": "2128690964428714320",
+          "text": "Love this, I initially learned implementing convnets on GTA 5 and San Andreas dataset for SLAM and RL https://t.co/Vd9gvD6JBR",
+          "createdAt": "2026-12-04T03:20:49.000Z",
+          "url": "https://x.com/YadKonrad/status/2128690964428714320",
+          "likes": 0,
+          "replies": 0,
+          "views": 72,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        },
+        {
+          "id": "2128682975198171264",
+          "text": "Niceeeeeeeeeee https://t.co/tAu8v4qwrb",
+          "createdAt": "2026-12-04T02:49:04.000Z",
+          "url": "https://x.com/YadKonrad/status/2128682975198171264",
+          "likes": 0,
+          "replies": 0,
+          "views": 53,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        },
+        {
+          "id": "2128581153473118468",
+          "text": "i hope someone can write a good comedy movie as good as Office Space https://t.co/trUdSLXxWi",
+          "createdAt": "2026-12-03T20:04:28.000Z",
+          "url": "https://x.com/YadKonrad/status/2128581153473118468",
+          "likes": 0,
+          "replies": 0,
+          "views": 47,
           "alreadyReplied": false,
           "alreadyLiked": false
         }
@@ -864,499 +1191,76 @@
       ]
     },
     {
-      "handle": "BrandonLBradfor",
+      "handle": "stef_j_30",
       "score": 8,
       "inbound": {
         "reply": 0,
-        "quote": 1,
-        "repost": 0,
-        "like": 0,
-        "total": 1,
-        "week": 1
+        "quote": 0,
+        "repost": 1,
+        "like": 1,
+        "total": 2,
+        "week": 2
       },
       "outbound": {
         "total": 0,
         "week": 0
       },
-      "owed": 1,
-      "lastInteraction": {
-        "kind": "quote",
-        "text": "Locksmiths aren't in short supply if work in cities. Thinking that you can get five of them out in the middle of the night to respond to you, and bid each other down to come out for $50 is hilarious. Cool story though. https://t.co/bIh4GMrW26",
-        "url": "https://x.com/BrandonLBradfor/status/2127786576134709616",
-        "at": "2026-12-01T15:27:06.000Z"
-      },
+      "owed": 0,
+      "lastInteraction": null,
       "followsYou": false,
       "youFollow": false,
       "mutual": false,
       "inDigest": false,
-      "followers": 27261,
+      "followers": 1918,
       "history": 0,
       "myLikes": 0,
       "status": "owe",
       "move": "reply",
-      "id": "366863067",
-      "name": "Brandon Bradford",
-      "bio": "Poli Consultant, GhostWriter,  good Ramen savant, Military Brat, Activist, Columnist, Renewable Energy, Big Data, Better Men\nhttps://t.co/6vfQo7QV5h",
-      "avatar": "https://pbs.twimg.com/profile_images/1766580729792933888/K0FNm8zD_normal.jpg",
-      "tweets": [
-        {
-          "id": "2129267050464067913",
-          "text": "This is like finding a $20 bill on the ground during a quick five minute walk, then quitting your job to walk full time because you have an annualized run rate of $2.1 million dollars. Their business model is just lies and hope. https://t.co/QVfqc8a4HU",
-          "createdAt": "2026-12-05T17:29:59.000Z",
-          "url": "https://x.com/BrandonLBradfor/status/2129267050464067913",
-          "likes": 1655,
-          "replies": 8,
-          "views": 22772,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2128958630309577051",
-          "text": "Who among us can't do a little treason. I thought this was America https://t.co/qWyq9SVYGw",
-          "createdAt": "2026-12-04T21:04:26.000Z",
-          "url": "https://x.com/BrandonLBradfor/status/2128958630309577051",
-          "likes": 46,
-          "replies": 1,
-          "views": 1388,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2128936828527161785",
-          "text": "Everyone seems real mean to Jensen considering the guy just started at this job",
-          "createdAt": "2026-12-04T19:37:48.000Z",
-          "url": "https://x.com/BrandonLBradfor/status/2128936828527161785",
-          "likes": 25,
-          "replies": 4,
-          "views": 776,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2128537080766849218",
-          "text": "Ma'am this is embarrassing https://t.co/IZZNBElfvd",
-          "createdAt": "2026-12-03T17:09:21.000Z",
-          "url": "https://x.com/BrandonLBradfor/status/2128537080766849218",
-          "likes": 282,
-          "replies": 1,
-          "views": 4039,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        }
-      ]
+      "id": "550114033",
+      "name": "Stefhanni",
+      "bio": "This is Stefany_j...had to get a new twitter!",
+      "avatar": "https://pbs.twimg.com/profile_images/1848283102801473536/QtvZ_LUa_normal.jpg",
+      "tweets": []
     },
     {
-      "handle": "giovannibassi",
-      "score": 8,
-      "inbound": {
-        "reply": 0,
-        "quote": 1,
-        "repost": 0,
-        "like": 0,
-        "total": 1,
-        "week": 1
-      },
-      "outbound": {
-        "total": 0,
-        "week": 0
-      },
-      "owed": 1,
-      "lastInteraction": {
-        "kind": "quote",
-        "text": "É verdade esse bilete.\nEu era o chaveiro. https://t.co/nDB05WjZSE",
-        "url": "https://x.com/giovannibassi/status/2127890399255568889",
-        "at": "2026-12-01T22:19:40.000Z"
-      },
-      "followsYou": false,
-      "youFollow": false,
-      "mutual": false,
-      "inDigest": false,
-      "followers": 36701,
-      "history": 0,
-      "myLikes": 0,
-      "status": "owe",
-      "move": "reply",
-      "id": "20732572",
-      "name": "Giovanni Bassi 🇧🇷🦋",
-      "bio": "Programador, agilista, escalador, ciclista, motociclista, mecânico amador. Em sabático. Fundei e vendi a Lambda3. As opiniões neste espaço são pessoais.",
-      "avatar": "https://pbs.twimg.com/profile_images/1513345826063626241/bI_xaKo7_normal.jpg",
-      "tweets": [
-        {
-          "id": "2129326796441071731",
-          "text": "Falaram, falaram, falaram e não disseram nada.\nDeclaração vazia.\nA quem serve isso? https://t.co/VRKLnmALsg",
-          "createdAt": "2026-12-05T21:27:23.000Z",
-          "url": "https://x.com/giovannibassi/status/2129326796441071731",
-          "likes": 52,
-          "replies": 6,
-          "views": 2576,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2129325060519522661",
-          "text": "Isso era ontem. Hoje é menos. https://t.co/HMKDVzhWS3",
-          "createdAt": "2026-12-05T21:20:30.000Z",
-          "url": "https://x.com/giovannibassi/status/2129325060519522661",
-          "likes": 27,
-          "replies": 0,
-          "views": 825,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2129305166977667230",
-          "text": "Se for isso, mesmo, os labs de fronteira estadunidenses não se sustentam.\n\nSua receita precisa crescer muito pra sustentar seus compromissos.\n\nO mundo todo não precisa quebrar para os EUA quebrar, e se eles quebrarem todo mundo sofre junto. https://t.co/Xn1Mb1cbBk",
-          "createdAt": "2026-12-05T20:01:27.000Z",
-          "url": "https://x.com/giovannibassi/status/2129305166977667230",
-          "likes": 37,
-          "replies": 4,
-          "views": 3426,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2129302048743252073",
-          "text": "Imagina ser https://t.co/hZ3HuHcvDq",
-          "createdAt": "2026-12-05T19:49:03.000Z",
-          "url": "https://x.com/giovannibassi/status/2129302048743252073",
-          "likes": 117,
-          "replies": 7,
-          "views": 3913,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        }
-      ]
-    },
-    {
-      "handle": "NickADobos",
-      "score": 8,
-      "inbound": {
-        "reply": 0,
-        "quote": 1,
-        "repost": 0,
-        "like": 0,
-        "total": 1,
-        "week": 1
-      },
-      "outbound": {
-        "total": 0,
-        "week": 0
-      },
-      "owed": 1,
-      "lastInteraction": {
-        "kind": "quote",
-        "text": "This is what agentic shopping looks like btw. \n\nIt’s not recommend me 5 things\nIt’s find the optimal https://t.co/3xoohpHMix",
-        "url": "https://x.com/NickADobos/status/2128140632497529277",
-        "at": "2026-12-02T14:54:00.000Z"
-      },
-      "followsYou": false,
-      "youFollow": false,
-      "mutual": false,
-      "inDigest": false,
-      "followers": 56885,
-      "history": 0,
-      "myLikes": 0,
-      "status": "owe",
-      "move": "reply",
-      "id": "856753502",
-      "name": "Nick Dobos",
-      "bio": "prompt engineer @browsercompany | I make apps. My code runs on 100mil+ phones | former iOSdev @Twitter | indie dev @mindGoblinStdio",
-      "avatar": "https://pbs.twimg.com/profile_images/1489416790316748804/iXxGy6-B_normal.png",
-      "tweets": [
-        {
-          "id": "2129363416917921880",
-          "text": "We are entering a phase of cyborg transhuman evolution https://t.co/r5bUD1SiUA",
-          "createdAt": "2026-12-05T23:52:54.000Z",
-          "url": "https://x.com/NickADobos/status/2129363416917921880",
-          "likes": 19,
-          "replies": 1,
-          "views": 1003,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2129078437487001794",
-          "text": "Oh. https://t.co/hMsvLoabYd",
-          "createdAt": "2026-12-05T05:00:30.000Z",
-          "url": "https://x.com/NickADobos/status/2129078437487001794",
-          "likes": 5,
-          "replies": 1,
-          "views": 893,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2129054802009260269",
-          "text": "A lot of sf hasn’t realized most people don’t know what to use more intelligence for. Their lives are setup so being smarter benefits them in no way. A hyper intelligence in their pocket changes nothing. https://t.co/9E3zLYgqnF",
-          "createdAt": "2026-12-05T03:26:35.000Z",
-          "url": "https://x.com/NickADobos/status/2129054802009260269",
-          "likes": 188,
-          "replies": 25,
-          "views": 8465,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2129051876784222637",
-          "text": "Only 25% of Anthropic’s compute is used by paying customers??? Insane. https://t.co/zBzDowcg55",
-          "createdAt": "2026-12-05T03:14:57.000Z",
-          "url": "https://x.com/NickADobos/status/2129051876784222637",
-          "likes": 59,
-          "replies": 8,
-          "views": 3881,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        }
-      ]
-    },
-    {
-      "handle": "noyeahobviously",
-      "score": 8,
-      "inbound": {
-        "reply": 0,
-        "quote": 1,
-        "repost": 0,
-        "like": 0,
-        "total": 1,
-        "week": 1
-      },
-      "outbound": {
-        "total": 0,
-        "week": 0
-      },
-      "owed": 1,
-      "lastInteraction": {
-        "kind": "quote",
-        "text": "My ex husband is a locksmith. This is made up. https://t.co/q8LzNJ7aaS",
-        "url": "https://x.com/noyeahobviously/status/2127806763496087571",
-        "at": "2026-12-01T16:47:19.000Z"
-      },
-      "followsYou": false,
-      "youFollow": false,
-      "mutual": false,
-      "inDigest": false,
-      "followers": 46127,
-      "history": 0,
-      "myLikes": 0,
-      "status": "owe",
-      "move": "reply",
-      "id": "28162746",
-      "name": "meredith",
-      "bio": "♐️♉️♈️ You can find me on the dance floor or at the gym 💕 Texan in California 🤠 $50 DM fee, same handle on all platforms 💸 meredith@obviouslyinc.com",
-      "avatar": "https://pbs.twimg.com/profile_images/1949029188691808256/4xkZvO1B_normal.jpg",
-      "tweets": [
-        {
-          "id": "2129118234528129136",
-          "text": "Not me knowing the DJ at the random bar in San Diego (where I do not live, nor have I ever) #forthestreets",
-          "createdAt": "2026-12-05T07:38:38.000Z",
-          "url": "https://x.com/noyeahobviously/status/2129118234528129136",
-          "likes": 46,
-          "replies": 2,
-          "views": 4557,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2128999357429194998",
-          "text": "I started laughing bc what am I gonna do, be like “hey man, wrong ethnicity, gotta do a different slur”",
-          "createdAt": "2026-12-04T23:46:16.000Z",
-          "url": "https://x.com/noyeahobviously/status/2128999357429194998",
-          "likes": 217,
-          "replies": 8,
-          "views": 23891,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2128998982001275092",
-          "text": "Yesterday I was in dtla and this homeless man yelled “FUCKING BEANER!!” in my general direction and the only other people around were this group of a few black people next to me waiting to cross the street and they all just kinda stared at me like “well he isn’t talking about us…”",
-          "createdAt": "2026-12-04T23:44:46.000Z",
-          "url": "https://x.com/noyeahobviously/status/2128998982001275092",
-          "likes": 1245,
-          "replies": 50,
-          "views": 207379,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2128984514403942649",
-          "text": "I fucking hate a “can I send?” DM, don’t ask just fucking do it!!! I’m not talking to you until you do!",
-          "createdAt": "2026-12-04T22:47:17.000Z",
-          "url": "https://x.com/noyeahobviously/status/2128984514403942649",
-          "likes": 73,
-          "replies": 4,
-          "views": 5042,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        }
-      ]
-    },
-    {
-      "handle": "wtflanksteak",
-      "score": 8,
-      "inbound": {
-        "reply": 0,
-        "quote": 1,
-        "repost": 0,
-        "like": 0,
-        "total": 1,
-        "week": 1
-      },
-      "outbound": {
-        "total": 0,
-        "week": 0
-      },
-      "owed": 1,
-      "lastInteraction": {
-        "kind": "quote",
-        "text": "If I'm locked outside at night, I don't wanna make robots cyberbully small business owners so I can get a deal.\n\nI wanna get into my house. https://t.co/ZV9GFgbRnR",
-        "url": "https://x.com/wtflanksteak/status/2127850017633222764",
-        "at": "2026-12-01T19:39:12.000Z"
-      },
-      "followsYou": false,
-      "youFollow": false,
-      "mutual": false,
-      "inDigest": false,
-      "followers": 21889,
-      "history": 0,
-      "myLikes": 0,
-      "status": "owe",
-      "move": "reply",
-      "id": "27015600",
-      "name": "Ali B",
-      "bio": "Reality TV for Snobs by me @quirkbooks, August 25\nA wise guy with a big mouth and bigger dreams.\n\ncontact: wtflanksteak @ gmail . com",
-      "avatar": "https://pbs.twimg.com/profile_images/391732912/madmen3_icon_normal.jpg",
-      "tweets": [
-        {
-          "id": "2129379814473945594",
-          "text": "this is my limit https://t.co/Z62WOR4lkp",
-          "createdAt": "2026-12-06T00:58:04.000Z",
-          "url": "https://x.com/wtflanksteak/status/2129379814473945594",
-          "likes": 8,
-          "replies": 0,
-          "views": 196,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2129375415462707307",
-          "text": "I was hospitalized for two months and thankfully they had paid \"long-term parking passes\" for family. \n\nAfter discharge, I still had to go every day for another month or so. I still go frequently and I don't even want to think about how much money we've paid in just parking. https://t.co/NkKNQ1sSch",
-          "createdAt": "2026-12-06T00:40:35.000Z",
-          "url": "https://x.com/wtflanksteak/status/2129375415462707307",
-          "likes": 7,
-          "replies": 0,
-          "views": 212,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2129372157784568153",
-          "text": "i bought a random water flosser online and it has its own special cord. just use usb-c or plug into the wall. https://t.co/EX6V7IRrNN",
-          "createdAt": "2026-12-06T00:27:38.000Z",
-          "url": "https://x.com/wtflanksteak/status/2129372157784568153",
-          "likes": 3,
-          "replies": 0,
-          "views": 226,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2129308207159857601",
-          "text": "i'm struggling to think of any current stand-up/sketch comedians that could dance like this! where is the showmanship! the craft! https://t.co/qLQffuxxN9",
-          "createdAt": "2026-12-05T20:13:31.000Z",
-          "url": "https://x.com/wtflanksteak/status/2129308207159857601",
-          "likes": 23,
-          "replies": 0,
-          "views": 1021,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        }
-      ]
-    },
-    {
-      "handle": "ChrisLaubAI",
-      "score": 6,
+      "handle": "YuchenHe07",
+      "score": 7,
       "inbound": {
         "reply": 1,
         "quote": 0,
-        "repost": 0,
-        "like": 0,
-        "total": 1,
-        "week": 1
-      },
-      "outbound": {
-        "total": 0,
+        "repost": 1,
+        "like": 1,
+        "total": 3,
         "week": 0
       },
-      "owed": 1,
+      "outbound": {
+        "total": 1,
+        "week": 0
+      },
+      "owed": 0,
       "lastInteraction": {
         "kind": "reply",
-        "text": "@lily_gpupoor https://t.co/7b4vIAm7zL",
-        "url": "https://x.com/ChrisLaubAI/status/2127731034993373221",
-        "at": "2026-12-01T11:46:24+00:00"
+        "text": "@lily_gpupoor @niloofar_mire @niloofar_mire 👸 🐐 ❤️",
+        "url": "https://x.com/YuchenHe07/status/2120042291729711151",
+        "at": "2026-11-10T06:34:05+00:00"
       },
       "followsYou": false,
-      "youFollow": false,
+      "youFollow": true,
       "mutual": false,
       "inDigest": false,
-      "followers": 25467,
+      "followers": 4393,
       "history": 1,
       "myLikes": 0,
       "status": "owe",
       "move": "reply",
-      "id": "1598365749940310019",
-      "name": "Chris Laub",
-      "bio": "Founder @ Zap Whale | AI subsidy abuser | https://t.co/G2ORNgqcNd",
-      "avatar": "https://pbs.twimg.com/profile_images/2071777265898213376/1qreMYz0_normal.jpg",
-      "tweets": [
-        {
-          "id": "2128719966140850200",
-          "text": "I should have been more clear as to what I meant by saying \"Claude Code\" and not just Claude",
-          "createdAt": "2026-12-04T05:16:04.000Z",
-          "url": "https://x.com/ChrisLaubAI/status/2128719966140850200",
-          "likes": 0,
-          "replies": 0,
-          "views": 195,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2128434078664020012",
-          "text": "Have done about half of these and can confirm this is 100% accurate https://t.co/ZW2iAwVESA",
-          "createdAt": "2026-12-03T10:20:03.000Z",
-          "url": "https://x.com/ChrisLaubAI/status/2128434078664020012",
-          "likes": 5,
-          "replies": 1,
-          "views": 1446,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2128378284073517277",
-          "text": "99% of people making tangible money from Claude are guys who already had software businesses and are just using Claude to get more work done faster (e.g. Becker).\n\nHandful who already had distribution and leveraged it to launch a new app/SaaS successfully.\n\nAlmost nobody who had neither an existing software biz nor distribution and successfully launched and scaled something brand new.",
-          "createdAt": "2026-12-03T06:38:20.000Z",
-          "url": "https://x.com/ChrisLaubAI/status/2128378284073517277",
-          "likes": 50,
-          "replies": 19,
-          "views": 5938,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2128376969553498289",
-          "text": "Same reason vibe coded apps don't make money\n\nDistribution, logistics, security, integrations, etc. are the real business.\n\nNot the app's interface. https://t.co/lKFlGoubGx",
-          "createdAt": "2026-12-03T06:33:07.000Z",
-          "url": "https://x.com/ChrisLaubAI/status/2128376969553498289",
-          "likes": 4,
-          "replies": 2,
-          "views": 651,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        }
-      ]
+      "id": "71810803",
+      "name": "Yuchen He",
+      "bio": "learning @humansand &  prev xai,oai,meta,apple,uiuc,utaustin",
+      "avatar": "https://pbs.twimg.com/profile_images/1957863544562810880/O6bLEP3D_normal.jpg",
+      "tweets": []
     },
     {
-      "handle": "HarperSCarroll",
+      "handle": "anshuman1",
       "score": 6,
       "inbound": {
         "reply": 0,
@@ -1372,143 +1276,28 @@
       },
       "owed": 0,
       "lastInteraction": null,
-      "followsYou": false,
+      "followsYou": true,
       "youFollow": false,
       "mutual": false,
       "inDigest": false,
-      "followers": 34879,
+      "followers": 2865,
       "history": 0,
       "myLikes": 0,
       "status": "owe",
       "move": "reply",
-      "id": "774263617646632960",
-      "name": "Harper Carroll",
-      "bio": "1M+ learners • AI Computer Scientist • @harpercarrollai on IG • taught AI/ML @Stanford • built @Meta • 10+ years coding AI\n↓ AI basics + more (free)",
-      "avatar": "https://pbs.twimg.com/profile_images/1976718485775413248/1PUvly4k_normal.jpg",
+      "id": "44418213",
+      "name": "Anshuman Lall @ NeurIPS 2026",
+      "bio": "Co-founder and CEO @ReasonCoreAI\nPhD @UCLA, Bachelors @iitbombay\nRSI, Evals, and Verified Benchmarks",
+      "avatar": "https://pbs.twimg.com/profile_images/2096880289977090048/0uLeKyXY_normal.jpg",
       "tweets": [
         {
-          "id": "2129291366471803210",
-          "text": "… and the answer is “until 7am tomorrow” 😅",
-          "createdAt": "2026-12-05T19:06:36.000Z",
-          "url": "https://x.com/HarperSCarroll/status/2129291366471803210",
-          "likes": 2,
+          "id": "2129359177072169382",
+          "text": "Good Papers: Telling Which Research Papers Are Worth Reading\nhttps://t.co/e4DW9d7eag",
+          "createdAt": "2026-12-05T23:36:04.000Z",
+          "url": "https://x.com/anshuman1/status/2129359177072169382",
+          "likes": 8,
           "replies": 0,
-          "views": 351,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2129282364178362759",
-          "text": "You know you’re traveling a lot when the first thing someone says to you at a party in your own city is “how long are you in town?”",
-          "createdAt": "2026-12-05T18:30:50.000Z",
-          "url": "https://x.com/HarperSCarroll/status/2129282364178362759",
-          "likes": 24,
-          "replies": 6,
-          "views": 2041,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2128947646391795999",
-          "text": "Miss the close button by one pixel, and your computer may do nothing— even though your intention was obvious.\n\nWhat if interfaces could understand what we’re trying to accomplish instead of requiring every click and keystroke to be exact? https://t.co/qffM3W6fjA",
-          "createdAt": "2026-12-04T20:20:47.000Z",
-          "url": "https://x.com/HarperSCarroll/status/2128947646391795999",
-          "likes": 494,
-          "replies": 16,
-          "views": 61651,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2128675296643616771",
-          "text": "Wow…\n\nAlso, if you’re new here, hi! I’m Harper. I’ve spent a decade building AI as a Stanford computer scientist and coding AI systems at Meta & at a startup acquired by NVIDIA. I’ve always loved to teach, and now I get to create educational videos to share the skills, understanding, and intuition I’ve worked years to develop with you.",
-          "createdAt": "2026-12-04T02:18:34.000Z",
-          "url": "https://x.com/HarperSCarroll/status/2128675296643616771",
-          "likes": 414,
-          "replies": 30,
-          "views": 16989,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        }
-      ]
-    },
-    {
-      "handle": "ivy_wylder",
-      "score": 6,
-      "inbound": {
-        "reply": 1,
-        "quote": 0,
-        "repost": 0,
-        "like": 0,
-        "total": 1,
-        "week": 1
-      },
-      "outbound": {
-        "total": 0,
-        "week": 0
-      },
-      "owed": 1,
-      "lastInteraction": {
-        "kind": "reply",
-        "text": "@lily_gpupoor What the fuck is wrong with you",
-        "url": "https://x.com/ivy_wylder/status/2127629201692123234",
-        "at": "2026-12-01T05:01:45+00:00"
-      },
-      "followsYou": false,
-      "youFollow": false,
-      "mutual": false,
-      "inDigest": false,
-      "followers": 226456,
-      "history": 1,
-      "myLikes": 0,
-      "status": "owe",
-      "move": "reply",
-      "id": "1214728398540423168",
-      "name": "ivy",
-      "bio": "",
-      "avatar": "https://pbs.twimg.com/profile_images/1644497165702803456/GsumAv1t_normal.jpg",
-      "tweets": [
-        {
-          "id": "2128893837980651773",
-          "text": "1000% understand why the Chinese government tried to crack down on idol culture oh my god https://t.co/FqskyhFqjR",
-          "createdAt": "2026-12-04T16:46:58.000Z",
-          "url": "https://x.com/ivy_wylder/status/2128893837980651773",
-          "likes": 12,
-          "replies": 2,
-          "views": 1521,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2128687263358030190",
-          "text": "Actually listened to this clip and oh my god thousands of young men watch this shit. We are doomed https://t.co/CEyITGvFrD",
-          "createdAt": "2026-12-04T03:06:07.000Z",
-          "url": "https://x.com/ivy_wylder/status/2128687263358030190",
-          "likes": 40,
-          "replies": 0,
-          "views": 2898,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2128286457685241907",
-          "text": "I have a friend who I stopped hanging out with because we couldn’t even just go get a drink, she always had to make it a night of “freestyling” or calling some sugar daddy like can we just chill https://t.co/Wc9VGPukg3",
-          "createdAt": "2026-12-03T00:33:27.000Z",
-          "url": "https://x.com/ivy_wylder/status/2128286457685241907",
-          "likes": 24,
-          "replies": 2,
-          "views": 2421,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2128185958608859524",
-          "text": "If you tell other white people you’re not a dog person they look at you like you should be in an asylum",
-          "createdAt": "2026-12-02T17:54:06.000Z",
-          "url": "https://x.com/ivy_wylder/status/2128185958608859524",
-          "likes": 12,
-          "replies": 1,
-          "views": 3049,
+          "views": 675,
           "alreadyReplied": false,
           "alreadyLiked": false
         }
@@ -1555,9 +1344,9 @@
           "text": "AI gives us false expectations of how long it takes to write.\n\n4 years ago, we all knew writing takes time: you carve out the time in your calendar, protect it, then you write words that suck, then go for a walk, re-read and revise.\n\nToday I talked to a colleague who complained that after an hour of writing, she'd only drafted one paragraph.\n\nI reckon just a few years ago she would've thought that was normal.",
           "createdAt": "2026-12-05T10:20:23.000Z",
           "url": "https://x.com/JeremyNguyenPhD/status/2129158939346690231",
-          "likes": 37,
+          "likes": 38,
           "replies": 12,
-          "views": 5443,
+          "views": 5467,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -1568,7 +1357,7 @@
           "url": "https://x.com/JeremyNguyenPhD/status/2128703755004850565",
           "likes": 547,
           "replies": 11,
-          "views": 77648,
+          "views": 77665,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -1597,164 +1386,82 @@
       ]
     },
     {
-      "handle": "MikeDrucker",
+      "handle": "beingbtc",
       "score": 6,
       "inbound": {
-        "reply": 1,
+        "reply": 2,
         "quote": 0,
         "repost": 0,
         "like": 0,
-        "total": 1,
-        "week": 1
+        "total": 2,
+        "week": 0
       },
       "outbound": {
         "total": 0,
         "week": 0
       },
-      "owed": 1,
+      "owed": 2,
       "lastInteraction": {
         "kind": "reply",
-        "text": "@lily_gpupoor @PatBergie I've never seen anything sadder than referring to talking to your family as \"onboarding.\"",
-        "url": "https://x.com/MikeDrucker/status/2127820280810590400",
-        "at": "2026-12-01T17:41:02+00:00"
+        "text": "@lily_gpupoor attacking got cheap, defending didn't, that gap is the whole story",
+        "url": "https://x.com/beingbtc/status/2126432955509977366",
+        "at": "2026-11-27T21:48:18+00:00"
       },
-      "followsYou": false,
+      "followsYou": true,
       "youFollow": false,
       "mutual": false,
       "inDigest": false,
-      "followers": 182258,
-      "history": 1,
-      "myLikes": 0,
+      "followers": 2144,
+      "history": 2,
+      "myLikes": 1,
       "status": "owe",
       "move": "reply",
-      "id": "17158189",
-      "name": "Mike Drucker",
-      "bio": "Emmy-nominated writer and comedian. My book, GOOD GAME; NO REMATCH available now. Newsletter: https://t.co/9mOMgDv353 Email: mikedruckerisdead @ gmail .com",
-      "avatar": "https://pbs.twimg.com/profile_images/1114375044774469632/9I5UnOMa_normal.jpg",
+      "id": "1721660490269503488",
+      "name": "₿eing币应",
+      "bio": "I am a Human₿eing.",
+      "avatar": "https://pbs.twimg.com/profile_images/2122402744875008000/CDYaW9FZ_normal.jpg",
       "tweets": [
         {
-          "id": "2129381212980424815",
-          "text": "pro-AI people are so uniquely bad at metaphors https://t.co/U1ZFKBfmoA",
-          "createdAt": "2026-12-06T01:03:37.000Z",
-          "url": "https://x.com/MikeDrucker/status/2129381212980424815",
-          "likes": 40,
-          "replies": 3,
-          "views": 1487,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2129312462147088556",
-          "text": "There is an entire genre of people who intentionally wrote a post complaining there were laws against murder but not laws against excluding someone from your social circle https://t.co/qD65HJvg1l",
-          "createdAt": "2026-12-05T20:30:26.000Z",
-          "url": "https://x.com/MikeDrucker/status/2129312462147088556",
-          "likes": 61,
-          "replies": 2,
-          "views": 4375,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2129281538009510387",
-          "text": "you are an adult wishing that there were laws forcing people to be your friend https://t.co/l8iksL5q96",
-          "createdAt": "2026-12-05T18:27:33.000Z",
-          "url": "https://x.com/MikeDrucker/status/2129281538009510387",
-          "likes": 1841,
-          "replies": 13,
-          "views": 28204,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2129280646740688923",
-          "text": "“It’s not my fault that my campaign to convince gullible idiots that vaccines were dangerous caused gullible idiots to think that vaccines are dangerous” https://t.co/ZbcEmZo5mr",
-          "createdAt": "2026-12-05T18:24:00.000Z",
-          "url": "https://x.com/MikeDrucker/status/2129280646740688923",
-          "likes": 882,
-          "replies": 6,
-          "views": 13706,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        }
-      ]
-    },
-    {
-      "handle": "missmayn",
-      "score": 6,
-      "inbound": {
-        "reply": 1,
-        "quote": 0,
-        "repost": 0,
-        "like": 0,
-        "total": 1,
-        "week": 1
-      },
-      "outbound": {
-        "total": 0,
-        "week": 0
-      },
-      "owed": 1,
-      "lastInteraction": {
-        "kind": "reply",
-        "text": "@lily_gpupoor bot swarm to save $150…",
-        "url": "https://x.com/missmayn/status/2127821935967129641",
-        "at": "2026-12-01T17:47:37+00:00"
-      },
-      "followsYou": false,
-      "youFollow": false,
-      "mutual": false,
-      "inDigest": false,
-      "followers": 74845,
-      "history": 1,
-      "myLikes": 0,
-      "status": "owe",
-      "move": "reply",
-      "id": "23287527",
-      "name": "ally",
-      "bio": "tv writer / producer ⚡️ internet culture expert",
-      "avatar": "https://pbs.twimg.com/profile_images/1737255071187144704/skoaO8o2_normal.jpg",
-      "tweets": [
-        {
-          "id": "2129366476369035502",
-          "text": "we’re losing recipes https://t.co/gWeGSiQKnM https://t.co/C5smzD7m1A",
-          "createdAt": "2026-12-06T00:05:04.000Z",
-          "url": "https://x.com/missmayn/status/2129366476369035502",
-          "likes": 19,
+          "id": "2129249541094568168",
+          "text": "其实大家都知道，现在的市场极其不理性。但是人性就是这样，喜欢被不理性的情绪裹挟。\n\n做出反人性的决定是极其困难的，但是就是人生的分水岭。\n\n我相信人的命，但是这些决定会影响你的运。\n\n我运由我不由天，做好自己的决定，剩下的交给命。",
+          "createdAt": "2026-12-05T16:20:24.000Z",
+          "url": "https://x.com/beingbtc/status/2129249541094568168",
+          "likes": 1,
           "replies": 1,
-          "views": 796,
+          "views": 30,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
         {
-          "id": "2128987093674479987",
-          "text": "the netflix pride &amp; prejudice looks like an snl digit short making fun of pride &amp; prejudice.",
-          "createdAt": "2026-12-04T22:57:32.000Z",
-          "url": "https://x.com/missmayn/status/2128987093674479987",
-          "likes": 24,
-          "replies": 2,
-          "views": 2137,
+          "id": "2129055598394102190",
+          "text": "We are hitting a generation buying point. \n\nBe greedy when others are in fear.\n\nBuy now and thank me later. https://t.co/cZgutzTCHW",
+          "createdAt": "2026-12-05T03:29:45.000Z",
+          "url": "https://x.com/beingbtc/status/2129055598394102190",
+          "likes": 2,
+          "replies": 1,
+          "views": 46,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
         {
-          "id": "2128943368906666000",
-          "text": "folks act fake enraged every time we remove a guy like Rapey McSlavemaster from national infrastructure. girl please.",
-          "createdAt": "2026-12-04T20:03:47.000Z",
-          "url": "https://x.com/missmayn/status/2128943368906666000",
-          "likes": 17,
+          "id": "2128944641986765240",
+          "text": "不用说你们也知道我该干什么了吧。 https://t.co/2UikprPkVn",
+          "createdAt": "2026-12-04T20:08:51.000Z",
+          "url": "https://x.com/beingbtc/status/2128944641986765240",
+          "likes": 1,
           "replies": 0,
-          "views": 926,
+          "views": 42,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
         {
-          "id": "2128942502019563918",
-          "text": "it’s actually totally okay to take people’s names off of shit if we find out later they were terrible people like what is even the problem here.",
-          "createdAt": "2026-12-04T20:00:20.000Z",
-          "url": "https://x.com/missmayn/status/2128942502019563918",
-          "likes": 31,
-          "replies": 1,
-          "views": 1887,
+          "id": "2128517258330689761",
+          "text": "值得关注的。\n\nCoinDesk 称 BTC 跌破 $53,000，到了 2024 年 8 月以来低位；24 小时爆仓约 $18 亿，多头占 90.2%。去杠杆还在继续。\n\nETF 资金流反着走：12 月 2 日美国现货 BTC ETF 净流入 $1.902 亿，结束 10 个交易日流出。价格在杀杠杆，ETF 却转流入，谁在买？\n\n量子安全叙事被放大了：NSA/CISA/白宫联合声明称不构成即时广泛威胁；Solana 目标 2027-03-31 前推进主网后量子资产保护，Ethereum Foundation 力争 2027 年底前实现后量子安全。龙头公链都没慌你慌什么？\n\n宏观还压着风险偏好：市场把 12 月 9 日 Fed 加息概率定得很高。加就加吧，加到美国破产还不起美债我看你还加不加！",
+          "createdAt": "2026-12-03T15:50:34.000Z",
+          "url": "https://x.com/beingbtc/status/2128517258330689761",
+          "likes": 2,
+          "replies": 3,
+          "views": 84,
           "alreadyReplied": false,
           "alreadyLiked": false
         }
@@ -1810,6 +1517,88 @@
       ]
     },
     {
+      "handle": "astridwilde",
+      "score": 4,
+      "inbound": {
+        "reply": 0,
+        "quote": 1,
+        "repost": 0,
+        "like": 0,
+        "total": 1,
+        "week": 0
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 1,
+      "lastInteraction": {
+        "kind": "quote",
+        "text": "🎯 https://t.co/uqEeLK8PqD",
+        "url": "https://x.com/astridwilde/status/2123227939613626610",
+        "at": "2026-11-19T01:32:43.000Z"
+      },
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false,
+      "followers": 20722,
+      "history": 0,
+      "myLikes": 0,
+      "status": "owe",
+      "move": "reply",
+      "id": "52549030",
+      "name": "Astrid Wilde 🌞",
+      "bio": "male ☼ we will end human menial labor this decade ☼",
+      "avatar": "https://pbs.twimg.com/profile_images/1857615984397357056/JHke9IuD_normal.jpg",
+      "tweets": [
+        {
+          "id": "2129260029106889131",
+          "text": "unconditionally endorsed https://t.co/ueOPiByKJo",
+          "createdAt": "2026-12-05T17:02:05.000Z",
+          "url": "https://x.com/astridwilde/status/2129260029106889131",
+          "likes": 35,
+          "replies": 0,
+          "views": 4489,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        },
+        {
+          "id": "2128954743472988282",
+          "text": "P=BQP",
+          "createdAt": "2026-12-04T20:48:59.000Z",
+          "url": "https://x.com/astridwilde/status/2128954743472988282",
+          "likes": 60,
+          "replies": 5,
+          "views": 5849,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        },
+        {
+          "id": "2128723573753733497",
+          "text": "he's right https://t.co/q5EReRNnvK",
+          "createdAt": "2026-12-04T05:30:24.000Z",
+          "url": "https://x.com/astridwilde/status/2128723573753733497",
+          "likes": 76,
+          "replies": 4,
+          "views": 8834,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        },
+        {
+          "id": "2128669100402508190",
+          "text": "Fractal has a whole scene now of people who aren't even on the internet!! Super cool. Well done @__drewface",
+          "createdAt": "2026-12-04T01:53:56.000Z",
+          "url": "https://x.com/astridwilde/status/2128669100402508190",
+          "likes": 51,
+          "replies": 2,
+          "views": 3555,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        }
+      ]
+    },
+    {
       "handle": "yacinelearning",
       "score": 4,
       "inbound": {
@@ -1821,10 +1610,10 @@
         "week": 0
       },
       "outbound": {
-        "total": 2,
-        "week": 0
+        "total": 4,
+        "week": 2
       },
-      "owed": -1,
+      "owed": -3,
       "lastInteraction": {
         "kind": "reply",
         "text": "@lily_gpupoor 🥲🥲🥲",
@@ -1835,7 +1624,7 @@
       "youFollow": true,
       "mutual": true,
       "inDigest": false,
-      "followers": 32003,
+      "followers": 32004,
       "history": 4,
       "myLikes": 3,
       "status": "well",
@@ -1850,10 +1639,10 @@
           "text": "my opus 5.5 when I ask it a ML experiments question https://t.co/40TdrUoLZl",
           "createdAt": "2026-12-06T01:16:15.000Z",
           "url": "https://x.com/yacinelearning/status/2129384389121634670",
-          "likes": 4,
-          "replies": 1,
-          "views": 175,
-          "alreadyReplied": false,
+          "likes": 9,
+          "replies": 2,
+          "views": 393,
+          "alreadyReplied": true,
           "alreadyLiked": false
         },
         {
@@ -1861,11 +1650,11 @@
           "text": "FAANG IS BACK BABYYYYYY!!!! https://t.co/hVcdWN4Ei4",
           "createdAt": "2026-12-06T00:08:51.000Z",
           "url": "https://x.com/yacinelearning/status/2129367428018938024",
-          "likes": 52,
-          "replies": 5,
-          "views": 4206,
-          "alreadyReplied": false,
-          "alreadyLiked": false
+          "likes": 56,
+          "replies": 6,
+          "views": 4684,
+          "alreadyReplied": true,
+          "alreadyLiked": true
         },
         {
           "id": "2129307019760808034",
@@ -1874,7 +1663,7 @@
           "url": "https://x.com/yacinelearning/status/2129307019760808034",
           "likes": 2,
           "replies": 0,
-          "views": 309,
+          "views": 310,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -1883,9 +1672,9 @@
           "text": "I took every little agentic shapes I could sniff out in 2026 I mixed them up and put some spice on the resulting mix to cook up this 60min talk just for you https://t.co/t5Q0aIgJny",
           "createdAt": "2026-12-05T20:08:47.000Z",
           "url": "https://x.com/yacinelearning/status/2129307016187502596",
-          "likes": 123,
+          "likes": 125,
           "replies": 12,
-          "views": 3270,
+          "views": 3319,
           "alreadyReplied": false,
           "alreadyLiked": false
         }
@@ -1903,10 +1692,10 @@
         "week": 0
       },
       "outbound": {
-        "total": 3,
-        "week": 0
+        "total": 4,
+        "week": 1
       },
-      "owed": -2,
+      "owed": -3,
       "lastInteraction": {
         "kind": "reply",
         "text": "@lily_gpupoor 🤍",
@@ -1919,7 +1708,7 @@
       "inDigest": false,
       "followers": 46161,
       "history": 5,
-      "myLikes": 5,
+      "myLikes": 6,
       "status": "reaching",
       "move": null,
       "id": "1237140914558164992",
@@ -1932,9 +1721,9 @@
           "text": "imma make aesthetic vibey videos until the end (of the old systems collapsing)",
           "createdAt": "2026-12-05T22:40:32.000Z",
           "url": "https://x.com/ashebytes/status/2129345204486647911",
-          "likes": 18,
+          "likes": 19,
           "replies": 2,
-          "views": 1206,
+          "views": 1228,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -1944,9 +1733,9 @@
           "createdAt": "2026-12-05T20:50:19.000Z",
           "url": "https://x.com/ashebytes/status/2129317464685363315",
           "likes": 56,
-          "replies": 6,
-          "views": 2369,
-          "alreadyReplied": false,
+          "replies": 7,
+          "views": 2407,
+          "alreadyReplied": true,
           "alreadyLiked": true
         },
         {
@@ -1956,7 +1745,7 @@
           "url": "https://x.com/ashebytes/status/2129284770815418465",
           "likes": 53,
           "replies": 8,
-          "views": 2381,
+          "views": 2391,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -1967,7 +1756,7 @@
           "url": "https://x.com/ashebytes/status/2129273340942569976",
           "likes": 0,
           "replies": 0,
-          "views": 485,
+          "views": 487,
           "alreadyReplied": false,
           "alreadyLiked": false
         }
@@ -2016,7 +1805,7 @@
           "url": "https://x.com/JustinLin610/status/2127620420048486765",
           "likes": 177,
           "replies": 10,
-          "views": 32727,
+          "views": 32733,
           "alreadyReplied": false,
           "alreadyLiked": false
         }
@@ -2034,10 +1823,10 @@
         "week": 0
       },
       "outbound": {
-        "total": 2,
+        "total": 3,
         "week": 0
       },
-      "owed": -1,
+      "owed": -2,
       "lastInteraction": {
         "kind": "reply",
         "text": "@lily_gpupoor nailed it :D",
@@ -2072,6 +1861,127 @@
       ]
     },
     {
+      "handle": "geoffreylitt",
+      "score": 0,
+      "inbound": {
+        "reply": 0,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 0,
+        "week": 0
+      },
+      "outbound": {
+        "total": 1,
+        "week": 1
+      },
+      "owed": 0,
+      "lastInteraction": null,
+      "followsYou": false,
+      "youFollow": true,
+      "mutual": false,
+      "inDigest": false,
+      "followers": 26531,
+      "history": 5,
+      "myLikes": 2,
+      "status": "reaching",
+      "move": null,
+      "id": "221658618",
+      "name": "Geoffrey Litt",
+      "bio": "malleable software @NotionHQ / prev @inkandswitch, @MIT_CSAIL / 🇯🇵🇺🇸",
+      "avatar": "https://pbs.twimg.com/profile_images/722626068293763072/4erM-SPN_normal.jpg",
+      "tweets": [
+        {
+          "id": "2128226626530054418",
+          "text": "in times of upheaval and change, spending time with people who share your values feels extra nice\n\nnot in an apocalyptic \"spend time with people you love while you can\" way - more just that making sense of strange times is best done with community",
+          "createdAt": "2026-12-02T20:35:42.000Z",
+          "url": "https://x.com/geoffreylitt/status/2128226626530054418",
+          "likes": 74,
+          "replies": 3,
+          "views": 2607,
+          "alreadyReplied": true,
+          "alreadyLiked": true
+        },
+        {
+          "id": "2127425886475751716",
+          "text": "“Slop-tolerant fork” is a lovely  pattern. There have always been benefits to rapid prototyping in a low-caution setting, but now the returns are far greater.\n\nThe tricky bit is collaboration: when your slop also affects other people, it takes greater skill (on the part of both individuals and teams) to keep things somewhat on the rails. The problem isn’t mainly bugs or even ugly design necessarily, it’s conceptual cruft accumulating.",
+          "createdAt": "2026-11-30T15:33:51.000Z",
+          "url": "https://x.com/geoffreylitt/status/2127425886475751716",
+          "likes": 85,
+          "replies": 9,
+          "views": 5081,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        }
+      ]
+    },
+    {
+      "handle": "nutlope",
+      "score": 0,
+      "inbound": {
+        "reply": 0,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 0,
+        "week": 0
+      },
+      "outbound": {
+        "total": 1,
+        "week": 1
+      },
+      "owed": 0,
+      "lastInteraction": null,
+      "followsYou": true,
+      "youFollow": true,
+      "mutual": true,
+      "inDigest": false,
+      "followers": 106133,
+      "history": 5,
+      "myLikes": 3,
+      "status": "reaching",
+      "move": null,
+      "id": "3246815913",
+      "name": "Hassan",
+      "bio": "Director of Developer Experience @togethercompute. Building open source AI apps like https://t.co/f8hbvXOFaN, https://t.co/sed83e9OUA, & https://t.co/hs63SlHxjw.",
+      "avatar": "https://pbs.twimg.com/profile_images/1727415759859552256/9rqaxXUR_normal.jpg",
+      "tweets": [
+        {
+          "id": "2128552500907082052",
+          "text": "A surprisingly good model for building landing pages!\n\nI asked Step 5 (left) and Opus 5.5 (right) to build me a landing page for an art exhibition.\n\nStep 5 cost only $0.05 while Opus cost $1.00. 20x cheaper while being 2.8x more token efficient.\n\nMost of the site is pretty comparable to Opus! \n\nThe main difference is that Step 5's artwork isn't quite as polished, but I suspect one more iteration could significantly improve it. And the end result after the second iteration would probably still be ~10x cheaper than Opus.\n\nIt feels like a nice underrated open model that sits somewhere between a value open model (e.g DeepSeek V4.1 Flash) and a frontier open model (e.g Kimi K3.1 Pro).",
+          "createdAt": "2026-12-03T18:10:37.000Z",
+          "url": "https://x.com/nutlope/status/2128552500907082052",
+          "likes": 80,
+          "replies": 21,
+          "views": 11757,
+          "alreadyReplied": true,
+          "alreadyLiked": true
+        },
+        {
+          "id": "2127808620859388061",
+          "text": "Turn any photo into a paper model you can print &amp; fold! https://t.co/XXDepS2bIU",
+          "createdAt": "2026-12-01T16:54:42.000Z",
+          "url": "https://x.com/nutlope/status/2127808620859388061",
+          "likes": 3516,
+          "replies": 126,
+          "views": 159501,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        },
+        {
+          "id": "2127487956827131922",
+          "text": "We just open sourced our internal agent eval framework!\n\nUse it to improve how well your APIs &amp; docs work for agents. https://t.co/0gHrgptxRd",
+          "createdAt": "2026-11-30T19:40:30.000Z",
+          "url": "https://x.com/nutlope/status/2127487956827131922",
+          "likes": 897,
+          "replies": 133,
+          "views": 67513,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        }
+      ]
+    },
+    {
       "handle": "kevin_t_ngo",
       "score": 0,
       "inbound": {
@@ -2092,7 +2002,7 @@
       "youFollow": true,
       "mutual": false,
       "inDigest": false,
-      "followers": 31957,
+      "followers": 31959,
       "history": 6,
       "myLikes": 1,
       "status": "reaching",
@@ -2107,9 +2017,9 @@
           "text": "Made with a new video model - a paper crane goes on a journey https://t.co/B3Q2AFCcsL",
           "createdAt": "2026-12-05T23:45:06.000Z",
           "url": "https://x.com/kevin_t_ngo/status/2129361453996220828",
-          "likes": 58,
+          "likes": 59,
           "replies": 7,
-          "views": 2391,
+          "views": 2527,
           "alreadyReplied": true,
           "alreadyLiked": true
         },
@@ -2118,9 +2028,9 @@
           "text": "Made with a new video model - a stranger with a frisbee fixes the town's small problems 🥏\n\nInspired by antrofrog https://t.co/WiO9MXAydw",
           "createdAt": "2026-12-05T22:00:48.000Z",
           "url": "https://x.com/kevin_t_ngo/status/2129335206155063398",
-          "likes": 111,
+          "likes": 115,
           "replies": 7,
-          "views": 5483,
+          "views": 5697,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -2131,7 +2041,7 @@
           "url": "https://x.com/kevin_t_ngo/status/2128693276610097267",
           "likes": 439,
           "replies": 21,
-          "views": 24335,
+          "views": 24353,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -2142,7 +2052,7 @@
           "url": "https://x.com/kevin_t_ngo/status/2128677079071989861",
           "likes": 126,
           "replies": 7,
-          "views": 7447,
+          "views": 7458,
           "alreadyReplied": false,
           "alreadyLiked": false
         }
@@ -2171,7 +2081,7 @@
       "inDigest": false,
       "followers": 5975,
       "history": 9,
-      "myLikes": 3,
+      "myLikes": 4,
       "status": "reaching",
       "move": null,
       "id": "884406703",
@@ -2197,7 +2107,7 @@
           "url": "https://x.com/picocreator/status/2128797406066270394",
           "likes": 9,
           "replies": 1,
-          "views": 1840,
+          "views": 1841,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -2246,7 +2156,7 @@
       "youFollow": true,
       "mutual": true,
       "inDigest": true,
-      "followers": 219417,
+      "followers": 219420,
       "history": 6,
       "myLikes": 6,
       "status": "reaching",
@@ -2263,7 +2173,7 @@
           "url": "https://x.com/swyx/status/2128964998018019495",
           "likes": 12,
           "replies": 4,
-          "views": 3595,
+          "views": 3599,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -2274,7 +2184,7 @@
           "url": "https://x.com/swyx/status/2128964891298144590",
           "likes": 201,
           "replies": 89,
-          "views": 15338,
+          "views": 15351,
           "alreadyReplied": false,
           "alreadyLiked": true
         },
@@ -2284,8 +2194,8 @@
           "createdAt": "2026-12-04T19:37:04.000Z",
           "url": "https://x.com/swyx/status/2128936645152170067",
           "likes": 60,
-          "replies": 21,
-          "views": 13319,
+          "replies": 22,
+          "views": 13325,
           "alreadyReplied": false,
           "alreadyLiked": true
         },
@@ -2296,7 +2206,7 @@
           "url": "https://x.com/swyx/status/2128773172526997784",
           "likes": 8,
           "replies": 10,
-          "views": 4123,
+          "views": 4125,
           "alreadyReplied": false,
           "alreadyLiked": false
         }
@@ -2323,7 +2233,7 @@
       "youFollow": false,
       "mutual": false,
       "inDigest": false,
-      "followers": 5600462,
+      "followers": 5600477,
       "history": 0,
       "myLikes": 1,
       "status": "reaching",
@@ -2340,7 +2250,7 @@
           "url": "https://x.com/lexfridman/status/2127898763914076406",
           "likes": 68,
           "replies": 6,
-          "views": 31291,
+          "views": 31296,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -2351,7 +2261,7 @@
           "url": "https://x.com/lexfridman/status/2127898760298869022",
           "likes": 2387,
           "replies": 211,
-          "views": 210684,
+          "views": 210711,
           "alreadyReplied": false,
           "alreadyLiked": false
         }
@@ -2378,7 +2288,7 @@
       "youFollow": false,
       "mutual": false,
       "inDigest": false,
-      "followers": 548830,
+      "followers": 548834,
       "history": 0,
       "myLikes": 0,
       "status": "reaching",
@@ -2395,7 +2305,7 @@
           "url": "https://x.com/JeffDean/status/2128388655459004626",
           "likes": 1874,
           "replies": 45,
-          "views": 164403,
+          "views": 164412,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -2406,7 +2316,7 @@
           "url": "https://x.com/JeffDean/status/2128384715107537258",
           "likes": 3626,
           "replies": 112,
-          "views": 277444,
+          "views": 277469,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -2417,7 +2327,7 @@
           "url": "https://x.com/JeffDean/status/2128190001368490247",
           "likes": 124,
           "replies": 2,
-          "views": 19517,
+          "views": 19519,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -2428,7 +2338,7 @@
           "url": "https://x.com/JeffDean/status/2128189859361952102",
           "likes": 1067,
           "replies": 66,
-          "views": 94243,
+          "views": 94248,
           "alreadyReplied": false,
           "alreadyLiked": false
         }
@@ -2455,7 +2365,7 @@
       "youFollow": true,
       "mutual": false,
       "inDigest": false,
-      "followers": 1884951,
+      "followers": 1884973,
       "history": 0,
       "myLikes": 0,
       "status": "reaching",
@@ -2489,7 +2399,7 @@
       "inDigest": false,
       "followers": 34813,
       "history": 4,
-      "myLikes": 1,
+      "myLikes": 2,
       "status": "reaching",
       "move": null,
       "id": "4860651614",
@@ -2502,11 +2412,11 @@
           "text": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle: we have symbolized objet petit a",
           "createdAt": "2026-12-04T23:20:36.000Z",
           "url": "https://x.com/ad0rnai/status/2128992897970364772",
-          "likes": 31,
+          "likes": 32,
           "replies": 2,
-          "views": 1413,
+          "views": 1415,
           "alreadyReplied": false,
-          "alreadyLiked": false
+          "alreadyLiked": true
         },
         {
           "id": "2127979837684064412",
@@ -2515,7 +2425,7 @@
           "url": "https://x.com/ad0rnai/status/2127979837684064412",
           "likes": 30,
           "replies": 1,
-          "views": 1357,
+          "views": 1359,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -2526,205 +2436,7 @@
           "url": "https://x.com/ad0rnai/status/2127910202678935627",
           "likes": 52,
           "replies": 3,
-          "views": 1830,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        }
-      ]
-    },
-    {
-      "handle": "geoffreylitt",
-      "score": 0,
-      "inbound": {
-        "reply": 0,
-        "quote": 0,
-        "repost": 0,
-        "like": 0,
-        "total": 0,
-        "week": 0
-      },
-      "outbound": {
-        "total": 0,
-        "week": 0
-      },
-      "owed": 0,
-      "lastInteraction": null,
-      "followsYou": false,
-      "youFollow": true,
-      "mutual": false,
-      "inDigest": false,
-      "followers": 26531,
-      "history": 5,
-      "myLikes": 1,
-      "status": "reaching",
-      "move": null,
-      "id": "221658618",
-      "name": "Geoffrey Litt",
-      "bio": "malleable software @NotionHQ / prev @inkandswitch, @MIT_CSAIL / 🇯🇵🇺🇸",
-      "avatar": "https://pbs.twimg.com/profile_images/722626068293763072/4erM-SPN_normal.jpg",
-      "tweets": [
-        {
-          "id": "2128226626530054418",
-          "text": "in times of upheaval and change, spending time with people who share your values feels extra nice\n\nnot in an apocalyptic \"spend time with people you love while you can\" way - more just that making sense of strange times is best done with community",
-          "createdAt": "2026-12-02T20:35:42.000Z",
-          "url": "https://x.com/geoffreylitt/status/2128226626530054418",
-          "likes": 73,
-          "replies": 2,
-          "views": 2603,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2127425886475751716",
-          "text": "“Slop-tolerant fork” is a lovely  pattern. There have always been benefits to rapid prototyping in a low-caution setting, but now the returns are far greater.\n\nThe tricky bit is collaboration: when your slop also affects other people, it takes greater skill (on the part of both individuals and teams) to keep things somewhat on the rails. The problem isn’t mainly bugs or even ugly design necessarily, it’s conceptual cruft accumulating.",
-          "createdAt": "2026-11-30T15:33:51.000Z",
-          "url": "https://x.com/geoffreylitt/status/2127425886475751716",
-          "likes": 85,
-          "replies": 9,
-          "views": 5080,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        }
-      ]
-    },
-    {
-      "handle": "nutlope",
-      "score": 0,
-      "inbound": {
-        "reply": 0,
-        "quote": 0,
-        "repost": 0,
-        "like": 0,
-        "total": 0,
-        "week": 0
-      },
-      "outbound": {
-        "total": 0,
-        "week": 0
-      },
-      "owed": 0,
-      "lastInteraction": null,
-      "followsYou": true,
-      "youFollow": true,
-      "mutual": true,
-      "inDigest": false,
-      "followers": 106132,
-      "history": 5,
-      "myLikes": 2,
-      "status": "reaching",
-      "move": null,
-      "id": "3246815913",
-      "name": "Hassan",
-      "bio": "Director of Developer Experience @togethercompute. Building open source AI apps like https://t.co/f8hbvXOFaN, https://t.co/sed83e9OUA, & https://t.co/hs63SlHxjw.",
-      "avatar": "https://pbs.twimg.com/profile_images/1727415759859552256/9rqaxXUR_normal.jpg",
-      "tweets": [
-        {
-          "id": "2128552500907082052",
-          "text": "A surprisingly good model for building landing pages!\n\nI asked Step 5 (left) and Opus 5.5 (right) to build me a landing page for an art exhibition.\n\nStep 5 cost only $0.05 while Opus cost $1.00. 20x cheaper while being 2.8x more token efficient.\n\nMost of the site is pretty comparable to Opus! \n\nThe main difference is that Step 5's artwork isn't quite as polished, but I suspect one more iteration could significantly improve it. And the end result after the second iteration would probably still be ~10x cheaper than Opus.\n\nIt feels like a nice underrated open model that sits somewhere between a value open model (e.g DeepSeek V4.1 Flash) and a frontier open model (e.g Kimi K3.1 Pro).",
-          "createdAt": "2026-12-03T18:10:37.000Z",
-          "url": "https://x.com/nutlope/status/2128552500907082052",
-          "likes": 80,
-          "replies": 21,
-          "views": 11753,
-          "alreadyReplied": true,
-          "alreadyLiked": true
-        },
-        {
-          "id": "2127808620859388061",
-          "text": "Turn any photo into a paper model you can print &amp; fold! https://t.co/XXDepS2bIU",
-          "createdAt": "2026-12-01T16:54:42.000Z",
-          "url": "https://x.com/nutlope/status/2127808620859388061",
-          "likes": 3516,
-          "replies": 126,
-          "views": 159500,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2127487956827131922",
-          "text": "We just open sourced our internal agent eval framework!\n\nUse it to improve how well your APIs &amp; docs work for agents. https://t.co/0gHrgptxRd",
-          "createdAt": "2026-11-30T19:40:30.000Z",
-          "url": "https://x.com/nutlope/status/2127487956827131922",
-          "likes": 897,
-          "replies": 133,
-          "views": 67509,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        }
-      ]
-    },
-    {
-      "handle": "ciguleva",
-      "score": 0,
-      "inbound": {
-        "reply": 0,
-        "quote": 0,
-        "repost": 0,
-        "like": 0,
-        "total": 0,
-        "week": 0
-      },
-      "outbound": {
-        "total": 0,
-        "week": 0
-      },
-      "owed": 0,
-      "lastInteraction": null,
-      "followsYou": false,
-      "youFollow": false,
-      "mutual": false,
-      "inDigest": false,
-      "followers": 240816,
-      "history": 1,
-      "myLikes": 0,
-      "status": "quiet",
-      "move": null,
-      "id": "935988478969511937",
-      "name": "Tatiana Tsiguleva",
-      "bio": "Creative director @Restreamio | Love Midjourney | Mom of 2",
-      "avatar": "https://pbs.twimg.com/profile_images/1684921618148265984/euVl5ESk_normal.jpg",
-      "tweets": [
-        {
-          "id": "2128898123645022213",
-          "text": "https://t.co/DZsyO0O02M",
-          "createdAt": "2026-12-04T17:04:00.000Z",
-          "url": "https://x.com/ciguleva/status/2128898123645022213",
-          "likes": 139,
-          "replies": 3,
-          "views": 4301,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2128716929498247421",
-          "text": "https://t.co/xliuLqmLVW",
-          "createdAt": "2026-12-04T05:04:00.000Z",
-          "url": "https://x.com/ciguleva/status/2128716929498247421",
-          "likes": 97,
-          "replies": 4,
-          "views": 3571,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2128642439531393444",
-          "text": "https://t.co/LXE1Zjaxyo",
-          "createdAt": "2026-12-04T00:08:00.000Z",
-          "url": "https://x.com/ciguleva/status/2128642439531393444",
-          "likes": 156,
-          "replies": 3,
-          "views": 7283,
-          "alreadyReplied": false,
-          "alreadyLiked": false
-        },
-        {
-          "id": "2128462418791845907",
-          "text": "On this day 4 years ago, I became a mom. Thankful. https://t.co/iYjhijVs9p",
-          "createdAt": "2026-12-03T12:12:40.000Z",
-          "url": "https://x.com/ciguleva/status/2128462418791845907",
-          "likes": 218,
-          "replies": 11,
-          "views": 7833,
+          "views": 1832,
           "alreadyReplied": false,
           "alreadyLiked": false
         }
@@ -2761,6 +2473,83 @@
       "bio": "data mines are my passion ⛏️ mts @MicrosoftAI / ex Olmo co-lead @allen_ai / posts mine, leave my employer alone 🌈",
       "avatar": "https://pbs.twimg.com/profile_images/2075739892064436224/Hh5MdaAV_normal.jpg",
       "tweets": []
+    },
+    {
+      "handle": "kashvi",
+      "score": 0,
+      "inbound": {
+        "reply": 0,
+        "quote": 0,
+        "repost": 0,
+        "like": 0,
+        "total": 0,
+        "week": 0
+      },
+      "outbound": {
+        "total": 0,
+        "week": 0
+      },
+      "owed": 0,
+      "lastInteraction": null,
+      "followsYou": true,
+      "youFollow": false,
+      "mutual": false,
+      "inDigest": false,
+      "followers": 41087,
+      "history": 1,
+      "myLikes": 0,
+      "status": "quiet",
+      "move": null,
+      "id": "1395639606952042500",
+      "name": "kashvi",
+      "bio": "socials @boundlessHQ / ¿writer? https://t.co/yxUAl1z5FJ",
+      "avatar": "https://pbs.twimg.com/profile_images/2062579244933206016/2_DaPh6W_normal.jpg",
+      "tweets": [
+        {
+          "id": "2129251655392833931",
+          "text": "articles on @X have a new look! \n\nthoughts? https://t.co/nYldb1XhJi",
+          "createdAt": "2026-12-05T16:28:48.000Z",
+          "url": "https://x.com/kashvi/status/2129251655392833931",
+          "likes": 43,
+          "replies": 14,
+          "views": 1909,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        },
+        {
+          "id": "2129024622326845518",
+          "text": "followers don’t matter just make friends along the way",
+          "createdAt": "2026-12-05T01:26:39.000Z",
+          "url": "https://x.com/kashvi/status/2129024622326845518",
+          "likes": 101,
+          "replies": 15,
+          "views": 3185,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        },
+        {
+          "id": "2129007984386957384",
+          "text": "ever since i was a little girl i knew i wanted to raise my son to be a yc founder https://t.co/Azs8rOXRMc https://t.co/MYeQeJGbqF",
+          "createdAt": "2026-12-05T00:20:33.000Z",
+          "url": "https://x.com/kashvi/status/2129007984386957384",
+          "likes": 130,
+          "replies": 3,
+          "views": 4069,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        },
+        {
+          "id": "2128855405526737229",
+          "text": "On cloud agents and open source models @ampcode x @boundlesshq https://t.co/gBeamFFzX6",
+          "createdAt": "2026-12-04T14:14:15.000Z",
+          "url": "https://x.com/kashvi/status/2128855405526737229",
+          "likes": 17,
+          "replies": 4,
+          "views": 959,
+          "alreadyReplied": false,
+          "alreadyLiked": false
+        }
+      ]
     },
     {
       "handle": "IlianTopch19102",
@@ -2811,7 +2600,7 @@
           "url": "https://x.com/IlianTopch19102/status/2129359321138143540",
           "likes": 0,
           "replies": 0,
-          "views": 6,
+          "views": 8,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -2822,7 +2611,7 @@
           "url": "https://x.com/IlianTopch19102/status/2129330590973362643",
           "likes": 0,
           "replies": 0,
-          "views": 8,
+          "views": 10,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -2937,7 +2726,7 @@
       "youFollow": true,
       "mutual": false,
       "inDigest": false,
-      "followers": 14836,
+      "followers": 14837,
       "history": 2,
       "myLikes": 0,
       "status": "quiet",
@@ -2954,7 +2743,7 @@
           "url": "https://x.com/ivanleomk/status/2129328573194641631",
           "likes": 15,
           "replies": 1,
-          "views": 1608,
+          "views": 1649,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -2965,7 +2754,7 @@
           "url": "https://x.com/ivanleomk/status/2129321523047772627",
           "likes": 13,
           "replies": 1,
-          "views": 1448,
+          "views": 1465,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -2974,9 +2763,9 @@
           "text": "Got my first workshop paper accepted kinda excited damn",
           "createdAt": "2026-12-05T14:01:43.000Z",
           "url": "https://x.com/ivanleomk/status/2129214640777515077",
-          "likes": 122,
+          "likes": 123,
           "replies": 13,
-          "views": 5624,
+          "views": 5663,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -2985,9 +2774,9 @@
           "text": "So pumped to go to Sydney for the first time in years for NeurIPS uahahah",
           "createdAt": "2026-12-05T13:50:53.000Z",
           "url": "https://x.com/ivanleomk/status/2129211913670422703",
-          "likes": 72,
+          "likes": 73,
           "replies": 8,
-          "views": 3250,
+          "views": 3260,
           "alreadyReplied": false,
           "alreadyLiked": false
         }
@@ -3063,7 +2852,7 @@
           "url": "https://x.com/danielhanchen/status/2128841387621965902",
           "likes": 36,
           "replies": 7,
-          "views": 2343,
+          "views": 2344,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -3074,7 +2863,7 @@
           "url": "https://x.com/danielhanchen/status/2128743188043386974",
           "likes": 14,
           "replies": 0,
-          "views": 1238,
+          "views": 1240,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -3085,7 +2874,7 @@
           "url": "https://x.com/danielhanchen/status/2128743183828107738",
           "likes": 19,
           "replies": 4,
-          "views": 1652,
+          "views": 1654,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
@@ -3094,9 +2883,9 @@
           "text": "Qwen4 is here and we made someUnsloth Dynamic quants using a similar UD3.1 algo we did for Qwen3.8 &amp; DeepSeek-V4.1!\n\nWe also extended it to MLX 4bit having 87% lower KLD than generic MLX quants &amp; inline with UD. We also did some quick runs of MMLU Pro, MATH500, BFCL, RULER &amp; more https://t.co/umO8E91fBZ https://t.co/L3CRuJx4iv",
           "createdAt": "2026-12-04T06:48:18.000Z",
           "url": "https://x.com/danielhanchen/status/2128743179440767058",
-          "likes": 99,
+          "likes": 100,
           "replies": 24,
-          "views": 11296,
+          "views": 11302,
           "alreadyReplied": false,
           "alreadyLiked": false
         }
@@ -3172,7 +2961,7 @@
           "url": "https://x.com/_chenglou/status/2128782842754965573",
           "likes": 132,
           "replies": 8,
-          "views": 10182,
+          "views": 10186,
           "alreadyReplied": false,
           "alreadyLiked": false
         },
