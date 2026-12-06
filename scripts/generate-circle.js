@@ -27,11 +27,11 @@ import { existsSync } from 'fs';
 import { join } from 'path';
 import {
   aggregateInbound, rankCircle, tallyOutbound, pickTweets, classify, nextMove, buildTabs, oauth1Header,
+  snapshotStaleError,
 } from './circle-lib.js';
 
 const X_API_BASE = 'https://api.x.com/2';
 const DAY_MS = 86400 * 1000;
-const STALE_REACHBACK_DAYS = 3;
 const MAX_RATE_WAIT_MS = 16 * 60 * 1000;
 const MAX_FOLLOWER_LOOKUPS = 300;
 const MY_LIKES_PAGES = 3;
@@ -165,10 +165,11 @@ async function fetchMentions() {
   const rows = await sbAll(
     'twitter_reachbacks?select=tweet_id,author_handle,author_followers,text,created_at&order=created_at.desc',
   );
-  const newest = rows[0] ? Date.parse(rows[0].created_at) : 0;
-  if (NOW - newest > STALE_REACHBACK_DAYS * DAY_MS) {
-    errors.push(`Replies look stale: newest stored mention is ${rows[0]?.created_at || 'missing'}. Check the daily twitter-eval snapshot.`);
-  }
+  // Judge staleness by when the snapshot last ran, not by the newest mention:
+  // a quiet week with no mentions is real data, not a broken snapshot.
+  const [latest] = await sbAll('twitter_daily?select=captured_at&order=captured_at.desc');
+  const stale = snapshotStaleError(latest?.captured_at, NOW);
+  if (stale) errors.push(stale);
   return rows;
 }
 

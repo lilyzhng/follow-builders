@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { aggregateInbound, scorePerson, rankCircle, tallyOutbound, pickTweets, classify, nextMove, buildTabs, oauth1Header } from './circle-lib.js';
+import { aggregateInbound, scorePerson, rankCircle, tallyOutbound, pickTweets, classify, nextMove, buildTabs, oauth1Header, snapshotStaleError } from './circle-lib.js';
 
 const NOW = Date.parse('2026-11-30T00:00:00Z');
 const daysAgo = (n) => new Date(NOW - n * 86400 * 1000).toISOString();
@@ -148,4 +148,15 @@ test('oauth1Header is deterministic for a fixed nonce and signs the query string
   assert.equal(a, b);
   assert.notEqual(a, c);
   assert.match(a, /^OAuth oauth_consumer_key="ck", oauth_nonce="abc", oauth_signature_method="HMAC-SHA1", oauth_timestamp="1700000000", oauth_token="at", oauth_version="1.0", oauth_signature="[^"]+"$/);
+});
+
+test('snapshotStaleError: fresh snapshot is fine even with no recent mentions', () => {
+  assert.equal(snapshotStaleError(daysAgo(1), NOW), null);
+  assert.equal(snapshotStaleError(daysAgo(2), NOW), null);
+});
+
+test('snapshotStaleError: old, missing or unparseable snapshot warns', () => {
+  assert.match(snapshotStaleError(daysAgo(3), NOW), /last ran 2026-11-27/);
+  assert.match(snapshotStaleError(undefined, NOW), /last ran never/);
+  assert.match(snapshotStaleError('garbage', NOW), /last ran garbage/);
 });

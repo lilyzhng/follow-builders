@@ -184,3 +184,11 @@ export function oauth1Header(url, creds, { nonce, timestamp } = {}) {
   oauth.oauth_signature = createHmac('sha1', signingKey).update(base).digest('base64');
   return 'OAuth ' + Object.entries(oauth).map(([k, v]) => `${enc(k)}="${enc(v)}"`).join(', ');
 }
+
+// The daily twitter-eval snapshot fills twitter_reachbacks. Warn when it has not
+// run for more than maxDays (default 2: one missed night plus cron drift).
+export function snapshotStaleError(capturedAt, now, maxDays = 2) {
+  const at = capturedAt ? Date.parse(capturedAt) : NaN;
+  if (Number.isFinite(at) && now - at <= maxDays * 86400 * 1000) return null;
+  return `Replies may be missing: the daily twitter-eval snapshot last ran ${capturedAt || 'never'}.`;
+}
