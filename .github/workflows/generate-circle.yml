@@ -3,7 +3,8 @@ name: Generate Circle
 on:
   schedule:
     # Every day: refresh the posts of the people already on the page (cheap, timeline reads only).
-    # Mondays: also rebuild who is on the page (likes, reposts, quotes, relationship tabs).
+    # When the last full rebuild is 7+ days old: also rebuild who is on the page (likes, reposts,
+    # quotes, relationship tabs). Age-based, not weekday-based, because the cron drift can skip a weekday.
     # Nominal 15:23 UTC (7:23 AM PST); scheduled crons in this repo drift ~95 min late,
     # so it lands around 9 AM PT. Odd minute on purpose.
     - cron: '23 15 * * *'
@@ -48,17 +49,20 @@ jobs:
           CIRCLE_EXCLUDE: ${{ secrets.CIRCLE_EXCLUDE }}
           MODE: ${{ inputs.mode }}
         run: |
-          # Scheduled runs: full on Mondays (PT), posts only on other days.
+          # Scheduled runs: full when the last full rebuild (generatedAt) is missing or 7+ days old, else posts only.
           if [ -z "$MODE" ]; then
-            if [ "$(TZ=America/Los_Angeles date +%u)" = "1" ]; then MODE=full; else MODE=tweets; fi
+            AGE_DAYS=$(node -e "try{const g=require('./feed-circle.json').generatedAt;console.log(g?Math.floor((Date.now()-Date.parse(g))/864e5):999)}catch(e){console.log(999)}")
+            echo "last full rebuild: $AGE_DAYS days ago"
+            if [ "$AGE_DAYS" -ge 7 ]; then MODE=full; else MODE=tweets; fi
           fi
           echo "mode: $MODE"
+          echo "CIRCLE_MODE=$MODE" >> "$GITHUB_ENV"
           cd scripts
           if [ "$MODE" = "full" ]; then node generate-circle.js; else node generate-circle.js --tweets-only; fi
 
       - name: Commit and push the circle feed
         run: |
-          if [ "$(TZ=America/Los_Angeles date +%u)" = "1" ]; then
+          if [ "$CIRCLE_MODE" = "full" ]; then
             mkdir -p archive
             cp feed-circle.json "archive/circle-$(TZ=America/Los_Angeles date +%F).json"
           fi
