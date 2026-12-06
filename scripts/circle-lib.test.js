@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { aggregateInbound, scorePerson, rankCircle, tallyOutbound, pickTweets, classify, nextMove, buildTabs, oauth1Header, snapshotStaleError } from './circle-lib.js';
+import { aggregateInbound, scorePerson, rankCircle, tallyOutbound, pickTweets, classify, nextMove, buildTabs, oauth1Header, snapshotStaleError, isDriveBy } from './circle-lib.js';
 
 const NOW = Date.parse('2026-11-30T00:00:00Z');
 const daysAgo = (n) => new Date(NOW - n * 86400 * 1000).toISOString();
@@ -103,7 +103,7 @@ test('nextMove asks for words only when their words outnumber the words sent bac
 
 test('buildTabs caps each tab, applies the follower floor and orders each tab by its own rule', () => {
   const row = (handle, status, followers, o = {}) => ({
-    handle, status, followers, score: o.score || 0, history: o.history || 0, mutual: !!o.mutual,
+    handle, status, followers, score: o.score || 0, history: o.history || 0, mutual: !!o.mutual, followsYou: true,
     inbound: { reply: o.reply || 0, quote: 0, repost: 0, like: o.like || 0 }, outbound: { total: o.out || 0 }, myLikes: 0,
   });
   const rows = [
@@ -159,4 +159,33 @@ test('snapshotStaleError: old, missing or unparseable snapshot warns', () => {
   assert.match(snapshotStaleError(daysAgo(3), NOW), /last ran 2026-11-27/);
   assert.match(snapshotStaleError(undefined, NOW), /last ran never/);
   assert.match(snapshotStaleError('garbage', NOW), /last ran garbage/);
+});
+
+const row = (o) => ({
+  handle: 'x', status: 'owe', followers: 200000, score: 3, history: 0, followsYou: false, youFollow: false, mutual: false,
+  inbound: { reply: 0, quote: 1, repost: 0, like: 0, total: 1 }, outbound: { total: 0 }, myLikes: 0, ...o,
+});
+
+test('isDriveBy: a stranger with one touch is a drive-by', () => {
+  assert.equal(isDriveBy(row({})), true);
+  assert.equal(isDriveBy(row({ history: 1, inbound: { reply: 1, quote: 0, repost: 0, like: 0, total: 1 } })), true);
+});
+
+test('isDriveBy: any follow, earlier history, a second touch or my touch makes it real', () => {
+  assert.equal(isDriveBy(row({ followsYou: true })), false);
+  assert.equal(isDriveBy(row({ youFollow: true })), false);
+  assert.equal(isDriveBy(row({ history: 2 })), false);
+  assert.equal(isDriveBy(row({ inbound: { reply: 1, quote: 1, repost: 0, like: 0, total: 2 } })), false);
+  assert.equal(isDriveBy(row({ myLikes: 1 })), false);
+});
+
+test('buildTabs keeps drive-bys off Your turn and Big accounts', () => {
+  const opts = { listSize: 10, minFollowers: 1000, bigAccountFollowers: 10000 };
+  const { tabs, counts } = buildTabs([
+    row({ handle: 'hater' }),
+    row({ handle: 'friend', followsYou: true }),
+  ], opts);
+  assert.deepEqual(tabs.owe, ['friend']);
+  assert.deepEqual(tabs.big, ['friend']);
+  assert.equal(counts.owe, 1);
 });
