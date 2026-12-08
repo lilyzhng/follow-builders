@@ -1,9 +1,193 @@
 {
-  "generatedAt": "2026-12-07T09:44:29.090Z",
+  "generatedAt": "2026-12-08T11:48:59.363Z",
   "lookbackHours": 24,
-  "x": [],
+  "x": [
+    {
+      "source": "x",
+      "name": "Perplexity",
+      "handle": "perplexity_ai",
+      "bio": "Curiosity changes everything. Download our free app on iOS, Mac, Windows, and Android.",
+      "tweets": [
+        {
+          "id": "2130054246389404157",
+          "text": "Investigation is hard to automate because the same command can be benign or malicious depending on intent, and investigations often branch beyond playbooks.\n\nGiven an investigative question and scoped access to evidence, an agent runs queries and pursues multiple lines of inquiry.",
+          "createdAt": "2026-12-07T21:38:01.000Z",
+          "url": "https://x.com/perplexity_ai/status/2130054246389404157",
+          "likes": 12,
+          "retweets": 1,
+          "replies": 3,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2130054234397896732",
+          "text": "We're publishing how we use agents to triage alerts, patch vulnerabilities, and contain threats.\n\nAgents now perform nearly all our security operations work, with human approval enforced for consequential actions like quarantining a laptop.\n\nhttps://t.co/Sn6o9NhgIC",
+          "createdAt": "2026-12-07T21:37:58.000Z",
+          "url": "https://x.com/perplexity_ai/status/2130054234397896732",
+          "likes": 297,
+          "retweets": 24,
+          "replies": 64,
+          "isQuote": false,
+          "quotedTweetId": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Cognition (Devin)",
+      "handle": "cognition",
+      "bio": "Makers of Devin, the first AI software engineer. We are an applied AI lab building end-to-end software agents. Join us: https://t.co/4Ss9hvpjRG",
+      "tweets": [
+        {
+          "id": "2129981630974480859",
+          "text": "Here’s how Devin Red Teaming works:\n\n1. Authorize the target. Register the systems you own. Once verified, each scan reaches only those hosts.\n2. Map the attack surface. Devin enumerates subdomains, ports, and services, mapping every host to the repo behind it.\n3. Hunt in parallel. Using Agentic MapReduce, a swarm of agents simulates unauthenticated, authenticated, and internal attackers to catch cross-tenant lookups, privilege escalation, and lateral movement.\n4. Prove every finding. Every exploit is backed by a video reproduction and mapped directly to files in your codebase.\n5. Rapidly remediate. Devin Security Bot triages by root cause and blast radius so you clear findings instead of growing a backlog.\n6. Keep testing. Continuous monitoring as new code ships – plus a shareable red team report to track and audit your estate.\n\nFind it, prove it, fix it – before an adversary does.",
+          "createdAt": "2026-12-07T16:49:28.000Z",
+          "url": "https://x.com/cognition/status/2129981630974480859",
+          "likes": 99,
+          "retweets": 6,
+          "replies": 4,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2129979299029524481/img/nLe6qMF52tEAZNH1.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2129981625538576856",
+          "text": "Introducing Devin Red Teaming: an agent swarm that simulates attacks on your running apps, proves every vulnerability, and opens PRs to fix them.\n\nAvailable today in Devin Security – with $100M+ in free scans for defenders.\n\nSo you can only be in the news when you want to be.",
+          "createdAt": "2026-12-07T16:49:27.000Z",
+          "url": "https://x.com/cognition/status/2129981625538576856",
+          "likes": 988,
+          "retweets": 70,
+          "replies": 73,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HY80uNYWYAAuccR.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HY80uywXoAA1b_0.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Deedy Das",
+      "handle": "deedydas",
+      "bio": "Partner at @MenloVentures. Investor: Anthropic, OpenRouter, Modal, Wispr, Pangram, Greptile, Inception, Goodfire.\n\nprior: Glean, Google Search. Cornell CS.",
+      "tweets": [
+        {
+          "id": "2130150100483953059",
+          "text": "I have been informed (rather quickly) that my Instinct numbers may be off by ~10x overestimate. I was fairly open about methodology, so it's all there to see.\n\nFeel free to DM me if you have a better source on what Instinct's user base might look like",
+          "createdAt": "2026-12-08T03:58:54.000Z",
+          "url": "https://x.com/deedydas/status/2130150100483953059",
+          "likes": 11,
+          "retweets": 0,
+          "replies": 5,
+          "isQuote": false,
+          "quotedTweetId": null
+        },
+        {
+          "id": "2130132767841427810",
+          "text": "Muse vs Instinct: who is winning consumer AI agents? Here's a deep dive on metrics.\n\nMuse is currently the leader on users and its retention is best in the category, eclipsing ChatGPT. Instinct has about 1/3-1/2 of the users but is growing faster with unknown retention.\n\n1. Growth.\ntldr: Muse is ahead with ~30-40M MAUs growing >50% MoM, Instinct is likely 10-15M MAU growing >100% MoM.\n\n - SensorTower has Muse's MAU at ~26M from about ~34M downloads, with MAU growing ~69% last month.\n - Because Instinct is a text-based app only, we use SimilarWeb on the website as a proxy instead of app stats. On SW, Muse's MAU is ~15M growing ~20% last month and Instinct's is 7M growing ~105% last month.\n - It's very likely Muse's web numbers are mostly additive and not a subset of the mobile users given most of the traffic is desktop (~66%) and is an undercount.\n - Instinct on the other hand, is primarily mobile (~85%) because it primarily directs users to web links on occasion for things like password fault and certain connectors. Given that this does not happen at every task, it is also likely an undercount. I naively think the real MAU is 10-15M assuming 1 in ~2 interactions via text requires a visit to Instinct web.\n\n2. Retention:\ntldr: Muse's retention has improved significantly in the last 2mos and is at a D14 of 32%, surpassing ChatGPT and every other competitor. Instinct's retention is not known.\n\n - When I last posted about Muse 2mos ago, it had a D1 retention of 73.3%, held up likely from the various Meta surfaces and notifications which sharply fell to 22.5% D14, below ChatGPT.\n - Today, it has improved to 32%, eclipsing ChatGPT's now 27%. This is higher than X, Threads, Grok Bot, Gemini and Claude.\n- We have no public data about Instinct's retention.\n\n3. Demographics and Geo.\n- They're both ~60-65% male, which is considered pretty extremely male dominant in app world.\n- Muse is mostly dominant everywhere except UK, a lot of Western Europe, Scandinavia and parts of the Middle East.\n\nI personally prefer Instinct over Muse and it's remarkable what they've been able to achieve with zero distribution advantage of Meta.",
+          "createdAt": "2026-12-08T02:50:02.000Z",
+          "url": "https://x.com/deedydas/status/2130132767841427810",
+          "likes": 354,
+          "retweets": 20,
+          "replies": 89,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HY_AdhPagAAx7_x.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2130094471672893810",
+          "text": "Levent just claimed solutions to ~10 huge unsolved math problems in number theory with Claude.\n\nTo get a sense of the scale of importance, partial progress on some of these problems has led to 5 Fields medals.\n\nFable calls it \"Picture someone finding the single cause behind cancer, Alzheimer's and diabetes, and curing all three with one idea.\"",
+          "createdAt": "2026-12-08T00:17:51.000Z",
+          "url": "https://x.com/deedydas/status/2130094471672893810",
+          "likes": 1954,
+          "retweets": 164,
+          "replies": 82,
+          "isQuote": true,
+          "quotedTweetId": "2130080183470411888",
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HY-dnWaX0AAU4eQ.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "MiniMax",
+      "handle": "MiniMax_AI",
+      "bio": "Code: @MiniMax_Code \nMiniMax Design: @Hailuo_AI\nAPI: https://t.co/fHRdSV73Hr\nM Plan: https://t.co/XfJWSyauda",
+      "tweets": [
+        {
+          "id": "2130058860367159583",
+          "text": "Founder Mode and how we organize\n\nFounder Mode belongs to the whole company.\n\nBuilding M4 brought the whole company together around advancing model intelligence, changing how our teams worked and rebuilding the technology and infrastructure they depended on.\n\nDomain experts joined model training directly. We trained 28 specialist models and brought their capabilities together in M4 through distillation. How we organize people and expertise is part of how we scale.",
+          "createdAt": "2026-12-07T21:56:21.000Z",
+          "url": "https://x.com/MiniMax_AI/status/2130058860367159583",
+          "likes": 10,
+          "retweets": 0,
+          "replies": 1,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HY98gKgaAAANc-L.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2130058857825309068",
+          "text": "Highlights from MiniMax Open Day in Shanghai.\n\nAround 600 enterprise customers, developers, investors, and members of the media joined us, with speakers from @RadixArk, @inferact, @tenstorrent, @UtopaiStudios, @MachgenAI, @HSBC, @dbsbank and leading academic institutions.\n\nOur founder and CEO IO looked back at the journey to M4, and how we brought the whole company together around advancing model intelligence.\n\nHe shared the work behind that progress, from finding our own technical path through compute constraints to bringing domain experts directly into model training. Across architecture, infrastructure, and research, greater efficiency is helping us pursue higher intelligence.\n\nWith the H3 ecosystem now past 200 million cumulative downloads, we also celebrated what builders are creating and looked ahead to video as a visual layer for intelligence.\n\nThanks to everyone who joined us and everyone building with us.\n\nDare to Dream. Build in the Open.",
+          "createdAt": "2026-12-07T21:56:20.000Z",
+          "url": "https://x.com/MiniMax_AI/status/2130058857825309068",
+          "likes": 163,
+          "retweets": 7,
+          "replies": 10,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HY97vfCaUAAU9Hc.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HY97vfDbUAAHTsi.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HY97whHbQAA4jYh.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HY97xVua4AAlkLZ.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "stats": {
-    "xBuilders": 0,
-    "totalTweets": 0
+    "xBuilders": 4,
+    "totalTweets": 9
   }
 }
